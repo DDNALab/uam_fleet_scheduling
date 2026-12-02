@@ -1,0 +1,3341 @@
+scenario,request_period,destination,departure_period,class,passengers
+3,1,Dallas CBD,3,booked,1.0
+3,1,Dallas Love Field Airport,2,booked,2.0
+3,1,Arlington Municipal Airport,3,booked,1.0
+3,1,Fort Worth City Center,3,booked,1.0
+3,1,Dallas Executive Airport (RBD),3,booked,1.0
+3,1,Fort Worth Meacham International Airport,3,booked,1.0
+3,1,McKinney National Airport,3,booked,1.0
+3,2,Dallas CBD,3,booked,1.0
+3,2,Dallas Love Field Airport,2,booked,2.0
+3,2,Arlington Municipal Airport,4,booked,1.0
+3,2,Fort Worth City Center,3,booked,1.0
+3,2,Mesquite Metro Airport,3,booked,1.0
+3,2,Dallas Executive Airport (RBD),3,booked,1.0
+3,2,Fort Worth Meacham International Airport,3,booked,1.0
+3,2,McKinney National Airport,3,booked,1.0
+3,3,Dallas CBD,3,booked,1.0
+3,3,Dallas Love Field Airport,3,booked,3.0
+3,3,Arlington Municipal Airport,3,booked,2.0
+3,3,Fort Worth City Center,5,booked,1.0
+3,3,Mesquite Metro Airport,3,booked,1.0
+3,3,Dallas Executive Airport (RBD),3,booked,1.0
+3,3,Denton Municipal Airport,5,booked,1.0
+3,3,Fort Worth Meacham International Airport,5,booked,1.0
+3,3,McKinney National Airport,3,booked,1.0
+3,4,Dallas CBD,5,booked,1.0
+3,4,Dallas Love Field Airport,6,booked,4.0
+3,4,Arlington Municipal Airport,4,booked,1.0
+3,4,Arlington Municipal Airport,5,booked,1.0
+3,4,Fort Worth City Center,5,booked,1.0
+3,4,Fort Worth City Center,6,booked,1.0
+3,4,Mesquite Metro Airport,6,booked,1.0
+3,4,Dallas Executive Airport (RBD),5,booked,2.0
+3,4,Denton Municipal Airport,5,booked,1.0
+3,4,Fort Worth Meacham International Airport,5,booked,1.0
+3,4,McKinney National Airport,5,booked,1.0
+3,5,Dallas CBD,6,booked,2.0
+3,5,Dallas Love Field Airport,5,booked,5.0
+3,5,Arlington Municipal Airport,5,booked,3.0
+3,5,Fort Worth City Center,6,booked,2.0
+3,5,Mesquite Metro Airport,6,booked,1.0
+3,5,Dallas Executive Airport (RBD),6,booked,2.0
+3,5,Denton Municipal Airport,7,booked,1.0
+3,5,Fort Worth Meacham International Airport,5,booked,2.0
+3,5,McKinney National Airport,5,booked,2.0
+3,6,Dallas CBD,7,booked,2.0
+3,6,Dallas Love Field Airport,6,booked,6.0
+3,6,Arlington Municipal Airport,6,booked,4.0
+3,6,Fort Worth City Center,6,booked,1.0
+3,6,Fort Worth City Center,8,booked,2.0
+3,6,Mesquite Metro Airport,6,booked,1.0
+3,6,Mesquite Metro Airport,7,booked,1.0
+3,6,Dallas Executive Airport (RBD),6,booked,2.0
+3,6,Denton Municipal Airport,7,booked,1.0
+3,6,Fort Worth Meacham International Airport,6,booked,2.0
+3,6,McKinney National Airport,7,booked,2.0
+3,7,Dallas CBD,7,booked,3.0
+3,7,Dallas Love Field Airport,7,booked,8.0
+3,7,Arlington Municipal Airport,7,booked,2.0
+3,7,Arlington Municipal Airport,8,booked,2.0
+3,7,Fort Worth City Center,9,booked,3.0
+3,7,Mesquite Metro Airport,8,booked,2.0
+3,7,Dallas Executive Airport (RBD),7,booked,1.0
+3,7,Dallas Executive Airport (RBD),9,booked,2.0
+3,7,Denton Municipal Airport,9,booked,2.0
+3,7,Fort Worth Meacham International Airport,7,booked,3.0
+3,7,McKinney National Airport,7,booked,3.0
+3,8,Dallas CBD,8,booked,3.0
+3,8,Dallas Love Field Airport,8,booked,8.0
+3,8,Arlington Municipal Airport,9,booked,4.0
+3,8,Fort Worth City Center,8,booked,4.0
+3,8,Mesquite Metro Airport,8,booked,2.0
+3,8,Dallas Executive Airport (RBD),9,booked,1.0
+3,8,Dallas Executive Airport (RBD),10,booked,2.0
+3,8,Denton Municipal Airport,10,booked,1.0
+3,8,Fort Worth Meacham International Airport,9,booked,3.0
+3,8,McKinney National Airport,9,booked,1.0
+3,8,McKinney National Airport,10,booked,2.0
+3,9,Dallas CBD,9,booked,3.0
+3,9,Dallas Love Field Airport,10,booked,8.0
+3,9,Arlington Municipal Airport,9,booked,5.0
+3,9,Fort Worth City Center,11,booked,4.0
+3,9,Mesquite Metro Airport,11,booked,2.0
+3,9,Dallas Executive Airport (RBD),11,booked,3.0
+3,9,Denton Municipal Airport,10,booked,1.0
+3,9,Denton Municipal Airport,11,booked,1.0
+3,9,Fort Worth Meacham International Airport,10,booked,1.0
+3,9,Fort Worth Meacham International Airport,11,booked,2.0
+3,9,McKinney National Airport,9,booked,3.0
+3,10,Dallas CBD,11,booked,2.0
+3,10,Dallas CBD,12,booked,1.0
+3,10,Dallas Love Field Airport,11,booked,8.0
+3,10,Arlington Municipal Airport,12,booked,4.0
+3,10,Fort Worth City Center,11,booked,4.0
+3,10,Mesquite Metro Airport,11,booked,2.0
+3,10,Dallas Executive Airport (RBD),10,booked,3.0
+3,10,Denton Municipal Airport,11,booked,1.0
+3,10,Denton Municipal Airport,12,booked,1.0
+3,10,Fort Worth Meacham International Airport,12,booked,3.0
+3,10,McKinney National Airport,11,booked,3.0
+3,11,Dallas CBD,12,booked,3.0
+3,11,Dallas Love Field Airport,12,booked,6.0
+3,11,Dallas Love Field Airport,13,booked,2.0
+3,11,Arlington Municipal Airport,11,booked,4.0
+3,11,Fort Worth City Center,13,booked,3.0
+3,11,Mesquite Metro Airport,13,booked,2.0
+3,11,Dallas Executive Airport (RBD),11,booked,1.0
+3,11,Dallas Executive Airport (RBD),12,booked,1.0
+3,11,Dallas Executive Airport (RBD),13,booked,1.0
+3,11,Denton Municipal Airport,13,booked,2.0
+3,11,Fort Worth Meacham International Airport,11,booked,2.0
+3,11,Fort Worth Meacham International Airport,13,booked,1.0
+3,11,McKinney National Airport,12,booked,3.0
+3,12,Dallas CBD,13,booked,2.0
+3,12,Dallas Love Field Airport,12,booked,6.0
+3,12,Arlington Municipal Airport,14,booked,4.0
+3,12,Fort Worth City Center,12,booked,2.0
+3,12,Fort Worth City Center,14,booked,1.0
+3,12,Mesquite Metro Airport,12,booked,1.0
+3,12,Mesquite Metro Airport,13,booked,1.0
+3,12,Dallas Executive Airport (RBD),12,booked,2.0
+3,12,Denton Municipal Airport,13,booked,1.0
+3,12,Fort Worth Meacham International Airport,13,booked,2.0
+3,12,McKinney National Airport,14,booked,2.0
+3,13,Dallas CBD,13,booked,1.0
+3,13,Dallas CBD,15,booked,1.0
+3,13,Dallas Love Field Airport,14,booked,5.0
+3,13,Arlington Municipal Airport,15,booked,3.0
+3,13,Fort Worth City Center,15,booked,2.0
+3,13,Mesquite Metro Airport,13,booked,1.0
+3,13,Dallas Executive Airport (RBD),13,booked,2.0
+3,13,Denton Municipal Airport,15,booked,1.0
+3,13,Fort Worth Meacham International Airport,15,booked,2.0
+3,13,McKinney National Airport,15,booked,2.0
+3,14,Dallas CBD,15,booked,1.0
+3,14,Dallas Love Field Airport,16,booked,4.0
+3,14,Arlington Municipal Airport,15,booked,2.0
+3,14,Fort Worth City Center,16,booked,2.0
+3,14,Mesquite Metro Airport,14,booked,1.0
+3,14,Dallas Executive Airport (RBD),15,booked,2.0
+3,14,Denton Municipal Airport,15,booked,1.0
+3,14,Fort Worth Meacham International Airport,16,booked,1.0
+3,14,McKinney National Airport,15,booked,1.0
+3,15,Dallas CBD,16,booked,1.0
+3,15,Dallas Love Field Airport,16,booked,3.0
+3,15,Arlington Municipal Airport,17,booked,2.0
+3,15,Fort Worth City Center,16,booked,1.0
+3,15,Mesquite Metro Airport,17,booked,1.0
+3,15,Dallas Executive Airport (RBD),17,booked,1.0
+3,15,Denton Municipal Airport,15,booked,1.0
+3,15,Fort Worth Meacham International Airport,16,booked,1.0
+3,15,McKinney National Airport,17,booked,1.0
+3,16,Dallas CBD,18,booked,1.0
+3,16,Dallas Love Field Airport,16,booked,1.0
+3,16,Dallas Love Field Airport,17,booked,1.0
+3,16,Arlington Municipal Airport,17,booked,1.0
+3,16,Fort Worth City Center,16,booked,1.0
+3,16,Mesquite Metro Airport,17,booked,1.0
+3,16,Dallas Executive Airport (RBD),16,booked,1.0
+3,16,Denton Municipal Airport,17,booked,1.0
+3,16,Fort Worth Meacham International Airport,18,booked,1.0
+3,16,McKinney National Airport,17,booked,1.0
+3,17,Dallas CBD,18,booked,1.0
+3,17,Dallas Love Field Airport,18,booked,2.0
+3,17,Arlington Municipal Airport,18,booked,1.0
+3,17,Fort Worth City Center,19,booked,1.0
+3,17,Dallas Executive Airport (RBD),17,booked,1.0
+3,17,Fort Worth Meacham International Airport,18,booked,1.0
+3,17,McKinney National Airport,18,booked,1.0
+3,18,Dallas Love Field Airport,18,booked,1.0
+3,18,Arlington Municipal Airport,18,booked,1.0
+3,19,Dallas Love Field Airport,21,booked,1.0
+3,20,Dallas Love Field Airport,21,booked,1.0
+3,21,Dallas Love Field Airport,22,booked,1.0
+3,25,Dallas Love Field Airport,27,booked,1.0
+3,26,Dallas Love Field Airport,28,booked,1.0
+3,27,Dallas Love Field Airport,28,booked,1.0
+3,28,Dallas Love Field Airport,30,booked,1.0
+3,29,Dallas Love Field Airport,30,booked,1.0
+3,29,Arlington Municipal Airport,29,booked,1.0
+3,30,Dallas Love Field Airport,31,booked,1.0
+3,30,Arlington Municipal Airport,32,booked,1.0
+3,30,Fort Worth City Center,31,booked,1.0
+3,30,Dallas Executive Airport (RBD),31,booked,1.0
+3,31,Dallas CBD,32,booked,1.0
+3,31,Dallas Love Field Airport,33,booked,2.0
+3,31,Arlington Municipal Airport,31,booked,1.0
+3,31,Fort Worth City Center,31,booked,1.0
+3,31,Mesquite Metro Airport,32,booked,1.0
+3,31,Dallas Executive Airport (RBD),31,booked,1.0
+3,31,Fort Worth Meacham International Airport,33,booked,1.0
+3,31,McKinney National Airport,33,booked,1.0
+3,32,Dallas CBD,32,booked,1.0
+3,32,Dallas Love Field Airport,34,booked,2.0
+3,32,Arlington Municipal Airport,34,booked,1.0
+3,32,Fort Worth City Center,34,booked,1.0
+3,32,Mesquite Metro Airport,32,booked,1.0
+3,32,Dallas Executive Airport (RBD),33,booked,1.0
+3,32,Denton Municipal Airport,34,booked,1.0
+3,32,Fort Worth Meacham International Airport,34,booked,1.0
+3,32,McKinney National Airport,34,booked,1.0
+3,33,Dallas CBD,35,booked,1.0
+3,33,Dallas Love Field Airport,35,booked,3.0
+3,33,Arlington Municipal Airport,35,booked,2.0
+3,33,Fort Worth City Center,35,booked,1.0
+3,33,Mesquite Metro Airport,33,booked,1.0
+3,33,Dallas Executive Airport (RBD),33,booked,1.0
+3,33,Denton Municipal Airport,34,booked,1.0
+3,33,Fort Worth Meacham International Airport,33,booked,1.0
+3,33,McKinney National Airport,34,booked,1.0
+3,34,Dallas CBD,36,booked,1.0
+3,34,Dallas Love Field Airport,36,booked,4.0
+3,34,Arlington Municipal Airport,36,booked,2.0
+3,34,Fort Worth City Center,34,booked,2.0
+3,34,Mesquite Metro Airport,36,booked,1.0
+3,34,Dallas Executive Airport (RBD),35,booked,2.0
+3,34,Denton Municipal Airport,34,booked,1.0
+3,34,Fort Worth Meacham International Airport,34,booked,1.0
+3,34,McKinney National Airport,34,booked,1.0
+3,35,Dallas CBD,35,booked,2.0
+3,35,Dallas Love Field Airport,36,booked,5.0
+3,35,Arlington Municipal Airport,35,booked,2.0
+3,35,Arlington Municipal Airport,36,booked,1.0
+3,35,Fort Worth City Center,35,booked,2.0
+3,35,Mesquite Metro Airport,35,booked,1.0
+3,35,Dallas Executive Airport (RBD),35,booked,2.0
+3,35,Denton Municipal Airport,36,booked,1.0
+3,35,Fort Worth Meacham International Airport,35,booked,2.0
+3,35,McKinney National Airport,36,booked,2.0
+3,36,Dallas CBD,36,booked,1.0
+3,36,Dallas CBD,37,booked,1.0
+3,36,Dallas Love Field Airport,37,booked,6.0
+3,36,Arlington Municipal Airport,37,booked,1.0
+3,36,Arlington Municipal Airport,38,booked,2.0
+3,36,Fort Worth City Center,38,booked,2.0
+3,36,Mesquite Metro Airport,36,booked,2.0
+3,36,Dallas Executive Airport (RBD),37,booked,2.0
+3,36,Denton Municipal Airport,38,booked,1.0
+3,36,Fort Worth Meacham International Airport,36,booked,1.0
+3,36,Fort Worth Meacham International Airport,38,booked,1.0
+3,36,McKinney National Airport,36,booked,1.0
+3,36,McKinney National Airport,37,booked,1.0
+3,37,Dallas CBD,37,booked,2.0
+3,37,Dallas Love Field Airport,37,booked,6.0
+3,37,Arlington Municipal Airport,39,booked,4.0
+3,37,Fort Worth City Center,39,booked,3.0
+3,37,Mesquite Metro Airport,37,booked,2.0
+3,37,Dallas Executive Airport (RBD),37,booked,2.0
+3,37,Denton Municipal Airport,38,booked,1.0
+3,37,Fort Worth Meacham International Airport,37,booked,2.0
+3,37,McKinney National Airport,37,booked,2.0
+3,38,Dallas CBD,38,booked,3.0
+3,38,Dallas Love Field Airport,39,booked,7.0
+3,38,Arlington Municipal Airport,38,booked,1.0
+3,38,Arlington Municipal Airport,39,booked,2.0
+3,38,Arlington Municipal Airport,40,booked,1.0
+3,38,Fort Worth City Center,38,booked,3.0
+3,38,Mesquite Metro Airport,38,booked,2.0
+3,38,Dallas Executive Airport (RBD),38,booked,2.0
+3,38,Dallas Executive Airport (RBD),40,booked,1.0
+3,38,Denton Municipal Airport,40,booked,2.0
+3,38,Fort Worth Meacham International Airport,38,booked,2.0
+3,38,Fort Worth Meacham International Airport,40,booked,1.0
+3,38,McKinney National Airport,38,booked,1.0
+3,38,McKinney National Airport,40,booked,2.0
+3,39,Dallas CBD,39,booked,2.0
+3,39,Dallas CBD,40,booked,1.0
+3,39,Dallas Love Field Airport,39,booked,8.0
+3,39,Arlington Municipal Airport,39,booked,4.0
+3,39,Fort Worth City Center,39,booked,3.0
+3,39,Mesquite Metro Airport,40,booked,1.0
+3,39,Mesquite Metro Airport,41,booked,1.0
+3,39,Dallas Executive Airport (RBD),39,booked,3.0
+3,39,Denton Municipal Airport,41,booked,2.0
+3,39,Fort Worth Meacham International Airport,40,booked,3.0
+3,39,McKinney National Airport,39,booked,3.0
+3,40,Dallas CBD,40,booked,1.0
+3,40,Dallas CBD,42,booked,2.0
+3,40,Dallas Love Field Airport,40,booked,8.0
+3,40,Arlington Municipal Airport,40,booked,5.0
+3,40,Fort Worth City Center,40,booked,3.0
+3,40,Fort Worth City Center,42,booked,1.0
+3,40,Mesquite Metro Airport,40,booked,2.0
+3,40,Dallas Executive Airport (RBD),40,booked,2.0
+3,40,Dallas Executive Airport (RBD),42,booked,1.0
+3,40,Denton Municipal Airport,40,booked,1.0
+3,40,Denton Municipal Airport,41,booked,1.0
+3,40,Fort Worth Meacham International Airport,40,booked,1.0
+3,40,Fort Worth Meacham International Airport,41,booked,2.0
+3,40,McKinney National Airport,41,booked,3.0
+3,41,Dallas CBD,41,booked,3.0
+3,41,Dallas Love Field Airport,41,booked,4.0
+3,41,Dallas Love Field Airport,43,booked,4.0
+3,41,Arlington Municipal Airport,41,booked,5.0
+3,41,Fort Worth City Center,41,booked,4.0
+3,41,Mesquite Metro Airport,41,booked,2.0
+3,41,Dallas Executive Airport (RBD),41,booked,3.0
+3,41,Denton Municipal Airport,42,booked,1.0
+3,41,Denton Municipal Airport,43,booked,1.0
+3,41,Fort Worth Meacham International Airport,43,booked,3.0
+3,41,McKinney National Airport,42,booked,1.0
+3,41,McKinney National Airport,43,booked,2.0
+3,42,Dallas CBD,42,booked,3.0
+3,42,Dallas Love Field Airport,42,booked,5.0
+3,42,Dallas Love Field Airport,43,booked,3.0
+3,42,Arlington Municipal Airport,42,booked,2.0
+3,42,Arlington Municipal Airport,43,booked,2.0
+3,42,Fort Worth City Center,43,booked,2.0
+3,42,Fort Worth City Center,44,booked,2.0
+3,42,Mesquite Metro Airport,42,booked,2.0
+3,42,Dallas Executive Airport (RBD),44,booked,3.0
+3,42,Denton Municipal Airport,44,booked,1.0
+3,42,Fort Worth Meacham International Airport,44,booked,3.0
+3,42,McKinney National Airport,44,booked,3.0
+3,43,Dallas CBD,45,booked,3.0
+3,43,Dallas Love Field Airport,44,booked,8.0
+3,43,Arlington Municipal Airport,44,booked,4.0
+3,43,Fort Worth City Center,45,booked,3.0
+3,43,Mesquite Metro Airport,43,booked,2.0
+3,43,Dallas Executive Airport (RBD),43,booked,3.0
+3,43,Denton Municipal Airport,45,booked,2.0
+3,43,Fort Worth Meacham International Airport,45,booked,3.0
+3,43,McKinney National Airport,44,booked,3.0
+3,44,Dallas CBD,45,booked,2.0
+3,44,Dallas Love Field Airport,46,booked,7.0
+3,44,Arlington Municipal Airport,46,booked,4.0
+3,44,Fort Worth City Center,44,booked,3.0
+3,44,Mesquite Metro Airport,45,booked,2.0
+3,44,Dallas Executive Airport (RBD),46,booked,3.0
+3,44,Denton Municipal Airport,46,booked,2.0
+3,44,Fort Worth Meacham International Airport,46,booked,2.0
+3,44,McKinney National Airport,44,booked,2.0
+3,45,Dallas CBD,47,booked,2.0
+3,45,Dallas Love Field Airport,47,booked,6.0
+3,45,Arlington Municipal Airport,46,booked,1.0
+3,45,Arlington Municipal Airport,47,booked,3.0
+3,45,Fort Worth City Center,47,booked,3.0
+3,45,Mesquite Metro Airport,47,booked,2.0
+3,45,Dallas Executive Airport (RBD),47,booked,2.0
+3,45,Denton Municipal Airport,45,booked,1.0
+3,45,Fort Worth Meacham International Airport,46,booked,1.0
+3,45,Fort Worth Meacham International Airport,47,booked,1.0
+3,45,McKinney National Airport,45,booked,2.0
+3,46,Dallas CBD,47,booked,2.0
+3,46,Dallas Love Field Airport,46,booked,6.0
+3,46,Arlington Municipal Airport,48,booked,3.0
+3,46,Fort Worth City Center,46,booked,1.0
+3,46,Fort Worth City Center,47,booked,1.0
+3,46,Mesquite Metro Airport,48,booked,1.0
+3,46,Dallas Executive Airport (RBD),48,booked,2.0
+3,46,Denton Municipal Airport,48,booked,1.0
+3,46,Fort Worth Meacham International Airport,47,booked,1.0
+3,46,Fort Worth Meacham International Airport,48,booked,1.0
+3,46,McKinney National Airport,47,booked,2.0
+3,47,Dallas CBD,48,booked,2.0
+3,47,Dallas Love Field Airport,47,booked,5.0
+3,47,Arlington Municipal Airport,47,booked,1.0
+3,47,Arlington Municipal Airport,49,booked,2.0
+3,47,Fort Worth City Center,47,booked,2.0
+3,47,Mesquite Metro Airport,48,booked,1.0
+3,47,Dallas Executive Airport (RBD),48,booked,2.0
+3,47,Denton Municipal Airport,48,booked,1.0
+3,47,Fort Worth Meacham International Airport,47,booked,2.0
+3,47,McKinney National Airport,49,booked,2.0
+3,48,Dallas CBD,48,booked,1.0
+3,48,Dallas Love Field Airport,48,booked,4.0
+3,48,Arlington Municipal Airport,50,booked,2.0
+3,48,Fort Worth City Center,48,booked,2.0
+3,48,Mesquite Metro Airport,48,booked,1.0
+3,48,Dallas Executive Airport (RBD),48,booked,2.0
+3,48,Denton Municipal Airport,50,booked,1.0
+3,48,Fort Worth Meacham International Airport,48,booked,1.0
+3,48,McKinney National Airport,50,booked,1.0
+3,49,Dallas CBD,50,booked,1.0
+3,49,Dallas Love Field Airport,49,booked,3.0
+3,49,Arlington Municipal Airport,49,booked,1.0
+3,49,Arlington Municipal Airport,51,booked,1.0
+3,49,Fort Worth City Center,50,booked,1.0
+3,49,Mesquite Metro Airport,50,booked,1.0
+3,49,Dallas Executive Airport (RBD),50,booked,1.0
+3,49,Denton Municipal Airport,50,booked,1.0
+3,49,Fort Worth Meacham International Airport,51,booked,1.0
+3,49,McKinney National Airport,51,booked,1.0
+3,50,Dallas CBD,52,booked,1.0
+3,50,Dallas Love Field Airport,50,booked,2.0
+3,50,Arlington Municipal Airport,50,booked,1.0
+3,50,Fort Worth City Center,52,booked,1.0
+3,50,Mesquite Metro Airport,50,booked,1.0
+3,50,Dallas Executive Airport (RBD),50,booked,1.0
+3,50,Denton Municipal Airport,50,booked,1.0
+3,50,Fort Worth Meacham International Airport,52,booked,1.0
+3,50,McKinney National Airport,51,booked,1.0
+3,51,Dallas CBD,52,booked,1.0
+3,51,Dallas Love Field Airport,51,booked,2.0
+3,51,Arlington Municipal Airport,53,booked,1.0
+3,51,Fort Worth City Center,52,booked,1.0
+3,51,Mesquite Metro Airport,52,booked,1.0
+3,51,Dallas Executive Airport (RBD),53,booked,1.0
+3,51,Fort Worth Meacham International Airport,53,booked,1.0
+3,51,McKinney National Airport,53,booked,1.0
+3,52,Dallas Love Field Airport,52,booked,1.0
+3,52,Arlington Municipal Airport,54,booked,1.0
+3,52,Fort Worth City Center,52,booked,1.0
+3,52,Dallas Executive Airport (RBD),53,booked,1.0
+3,53,Dallas Love Field Airport,54,booked,1.0
+3,53,Arlington Municipal Airport,54,booked,1.0
+3,54,Dallas Love Field Airport,54,booked,1.0
+3,55,Dallas Love Field Airport,56,booked,1.0
+3,56,Dallas Love Field Airport,56,booked,1.0
+14,1,Dallas CBD,3,booked,1.0
+14,1,Dallas Love Field Airport,2,booked,2.0
+14,1,Arlington Municipal Airport,2,booked,1.0
+14,1,Fort Worth City Center,3,booked,1.0
+14,1,Dallas Executive Airport (RBD),3,booked,1.0
+14,1,Fort Worth Meacham International Airport,3,booked,1.0
+14,1,McKinney National Airport,3,booked,1.0
+14,2,Dallas CBD,3,booked,1.0
+14,2,Dallas Love Field Airport,3,booked,1.0
+14,2,Dallas Love Field Airport,4,booked,1.0
+14,2,Arlington Municipal Airport,4,booked,1.0
+14,2,Fort Worth City Center,3,booked,1.0
+14,2,Mesquite Metro Airport,3,booked,1.0
+14,2,Dallas Executive Airport (RBD),3,booked,1.0
+14,2,Fort Worth Meacham International Airport,3,booked,1.0
+14,2,McKinney National Airport,3,booked,1.0
+14,3,Dallas CBD,5,booked,1.0
+14,3,Dallas Love Field Airport,3,booked,3.0
+14,3,Arlington Municipal Airport,3,booked,1.0
+14,3,Arlington Municipal Airport,4,booked,1.0
+14,3,Fort Worth City Center,3,booked,1.0
+14,3,Mesquite Metro Airport,3,booked,1.0
+14,3,Dallas Executive Airport (RBD),3,booked,1.0
+14,3,Denton Municipal Airport,3,booked,1.0
+14,3,Fort Worth Meacham International Airport,3,booked,1.0
+14,3,McKinney National Airport,5,booked,1.0
+14,4,Dallas CBD,6,booked,1.0
+14,4,Dallas Love Field Airport,6,booked,4.0
+14,4,Arlington Municipal Airport,5,booked,2.0
+14,4,Fort Worth City Center,5,booked,2.0
+14,4,Mesquite Metro Airport,5,booked,1.0
+14,4,Dallas Executive Airport (RBD),6,booked,2.0
+14,4,Denton Municipal Airport,5,booked,1.0
+14,4,McKinney National Airport,5,booked,1.0
+14,5,Dallas CBD,5,booked,2.0
+14,5,Dallas Love Field Airport,5,booked,5.0
+14,5,Arlington Municipal Airport,6,booked,3.0
+14,5,Fort Worth City Center,6,booked,2.0
+14,5,Mesquite Metro Airport,5,booked,1.0
+14,5,Dallas Executive Airport (RBD),6,booked,2.0
+14,5,Denton Municipal Airport,5,booked,1.0
+14,5,Fort Worth Meacham International Airport,5,booked,2.0
+14,5,McKinney National Airport,7,booked,2.0
+14,6,Dallas CBD,7,booked,2.0
+14,6,Dallas Love Field Airport,6,booked,4.0
+14,6,Dallas Love Field Airport,7,booked,2.0
+14,6,Arlington Municipal Airport,7,booked,2.0
+14,6,Arlington Municipal Airport,8,booked,2.0
+14,6,Fort Worth City Center,8,booked,3.0
+14,6,Mesquite Metro Airport,7,booked,2.0
+14,6,Dallas Executive Airport (RBD),7,booked,2.0
+14,6,Denton Municipal Airport,7,booked,1.0
+14,6,Fort Worth Meacham International Airport,6,booked,2.0
+14,6,McKinney National Airport,7,booked,2.0
+14,7,Dallas CBD,8,booked,3.0
+14,7,Dallas Love Field Airport,7,booked,8.0
+14,7,Arlington Municipal Airport,7,booked,4.0
+14,7,Fort Worth City Center,9,booked,3.0
+14,7,Mesquite Metro Airport,9,booked,2.0
+14,7,Dallas Executive Airport (RBD),7,booked,1.0
+14,7,Dallas Executive Airport (RBD),9,booked,2.0
+14,7,Denton Municipal Airport,9,booked,2.0
+14,7,Fort Worth Meacham International Airport,8,booked,1.0
+14,7,Fort Worth Meacham International Airport,9,booked,2.0
+14,7,McKinney National Airport,9,booked,3.0
+14,8,Dallas CBD,9,booked,3.0
+14,8,Dallas Love Field Airport,9,booked,8.0
+14,8,Arlington Municipal Airport,8,booked,4.0
+14,8,Fort Worth City Center,8,booked,1.0
+14,8,Fort Worth City Center,9,booked,3.0
+14,8,Mesquite Metro Airport,8,booked,2.0
+14,8,Dallas Executive Airport (RBD),10,booked,3.0
+14,8,Denton Municipal Airport,8,booked,2.0
+14,8,Fort Worth Meacham International Airport,9,booked,3.0
+14,8,McKinney National Airport,10,booked,3.0
+14,9,Dallas CBD,10,booked,1.0
+14,9,Dallas CBD,11,booked,2.0
+14,9,Dallas Love Field Airport,11,booked,8.0
+14,9,Arlington Municipal Airport,11,booked,5.0
+14,9,Fort Worth City Center,11,booked,4.0
+14,9,Mesquite Metro Airport,11,booked,2.0
+14,9,Dallas Executive Airport (RBD),11,booked,3.0
+14,9,Denton Municipal Airport,9,booked,1.0
+14,9,Denton Municipal Airport,10,booked,1.0
+14,9,Fort Worth Meacham International Airport,9,booked,3.0
+14,9,McKinney National Airport,9,booked,1.0
+14,9,McKinney National Airport,11,booked,2.0
+14,10,Dallas CBD,12,booked,3.0
+14,10,Dallas Love Field Airport,12,booked,6.0
+14,10,Arlington Municipal Airport,11,booked,3.0
+14,10,Arlington Municipal Airport,12,booked,1.0
+14,10,Fort Worth City Center,10,booked,3.0
+14,10,Fort Worth City Center,11,booked,1.0
+14,10,Mesquite Metro Airport,12,booked,2.0
+14,10,Dallas Executive Airport (RBD),10,booked,3.0
+14,10,Denton Municipal Airport,12,booked,2.0
+14,10,Fort Worth Meacham International Airport,12,booked,3.0
+14,10,McKinney National Airport,11,booked,3.0
+14,11,Dallas CBD,13,booked,3.0
+14,11,Dallas Love Field Airport,13,booked,8.0
+14,11,Arlington Municipal Airport,13,booked,4.0
+14,11,Fort Worth City Center,13,booked,3.0
+14,11,Mesquite Metro Airport,12,booked,2.0
+14,11,Dallas Executive Airport (RBD),13,booked,3.0
+14,11,Denton Municipal Airport,11,booked,1.0
+14,11,Denton Municipal Airport,12,booked,1.0
+14,11,Fort Worth Meacham International Airport,12,booked,3.0
+14,11,McKinney National Airport,13,booked,3.0
+14,12,Dallas CBD,12,booked,1.0
+14,12,Dallas CBD,14,booked,1.0
+14,12,Dallas Love Field Airport,14,booked,6.0
+14,12,Arlington Municipal Airport,14,booked,4.0
+14,12,Fort Worth City Center,14,booked,3.0
+14,12,Mesquite Metro Airport,12,booked,2.0
+14,12,Dallas Executive Airport (RBD),14,booked,2.0
+14,12,Denton Municipal Airport,12,booked,1.0
+14,12,Fort Worth Meacham International Airport,14,booked,2.0
+14,12,McKinney National Airport,13,booked,2.0
+14,13,Dallas CBD,15,booked,2.0
+14,13,Dallas Love Field Airport,13,booked,4.0
+14,13,Dallas Love Field Airport,14,booked,1.0
+14,13,Arlington Municipal Airport,15,booked,3.0
+14,13,Fort Worth City Center,15,booked,2.0
+14,13,Mesquite Metro Airport,14,booked,1.0
+14,13,Dallas Executive Airport (RBD),14,booked,1.0
+14,13,Dallas Executive Airport (RBD),15,booked,1.0
+14,13,Denton Municipal Airport,13,booked,1.0
+14,13,Fort Worth Meacham International Airport,13,booked,2.0
+14,13,McKinney National Airport,14,booked,2.0
+14,14,Dallas CBD,15,booked,1.0
+14,14,Dallas Love Field Airport,14,booked,4.0
+14,14,Arlington Municipal Airport,15,booked,2.0
+14,14,Fort Worth City Center,16,booked,2.0
+14,14,Mesquite Metro Airport,14,booked,1.0
+14,14,Dallas Executive Airport (RBD),15,booked,2.0
+14,14,Denton Municipal Airport,15,booked,1.0
+14,14,Fort Worth Meacham International Airport,16,booked,1.0
+14,14,McKinney National Airport,15,booked,1.0
+14,15,Dallas CBD,15,booked,1.0
+14,15,Dallas Love Field Airport,15,booked,3.0
+14,15,Arlington Municipal Airport,17,booked,2.0
+14,15,Fort Worth City Center,15,booked,1.0
+14,15,Mesquite Metro Airport,17,booked,1.0
+14,15,Dallas Executive Airport (RBD),17,booked,1.0
+14,15,Denton Municipal Airport,15,booked,1.0
+14,15,Fort Worth Meacham International Airport,16,booked,1.0
+14,15,McKinney National Airport,15,booked,1.0
+14,16,Dallas CBD,18,booked,1.0
+14,16,Dallas Love Field Airport,17,booked,1.0
+14,16,Dallas Love Field Airport,18,booked,1.0
+14,16,Arlington Municipal Airport,18,booked,1.0
+14,16,Fort Worth City Center,16,booked,1.0
+14,16,Mesquite Metro Airport,17,booked,1.0
+14,16,Dallas Executive Airport (RBD),17,booked,1.0
+14,16,Denton Municipal Airport,18,booked,1.0
+14,16,Fort Worth Meacham International Airport,18,booked,1.0
+14,16,McKinney National Airport,18,booked,1.0
+14,17,Dallas CBD,18,booked,1.0
+14,17,Dallas Love Field Airport,19,booked,2.0
+14,17,Arlington Municipal Airport,19,booked,1.0
+14,17,Fort Worth City Center,17,booked,1.0
+14,17,Dallas Executive Airport (RBD),17,booked,1.0
+14,17,Fort Worth Meacham International Airport,18,booked,1.0
+14,17,McKinney National Airport,18,booked,1.0
+14,18,Dallas Love Field Airport,19,booked,1.0
+14,18,Arlington Municipal Airport,18,booked,1.0
+14,19,Dallas Love Field Airport,19,booked,1.0
+14,20,Dallas Love Field Airport,21,booked,1.0
+14,21,Dallas Love Field Airport,21,booked,1.0
+14,25,Dallas Love Field Airport,25,booked,1.0
+14,26,Dallas Love Field Airport,27,booked,1.0
+14,27,Dallas Love Field Airport,27,booked,1.0
+14,28,Dallas Love Field Airport,30,booked,1.0
+14,29,Dallas Love Field Airport,31,booked,1.0
+14,29,Arlington Municipal Airport,31,booked,1.0
+14,30,Dallas Love Field Airport,30,booked,1.0
+14,30,Arlington Municipal Airport,31,booked,1.0
+14,30,Fort Worth City Center,31,booked,1.0
+14,30,Dallas Executive Airport (RBD),31,booked,1.0
+14,31,Dallas CBD,32,booked,1.0
+14,31,Dallas Love Field Airport,31,booked,1.0
+14,31,Dallas Love Field Airport,32,booked,1.0
+14,31,Arlington Municipal Airport,31,booked,1.0
+14,31,Fort Worth City Center,31,booked,1.0
+14,31,Mesquite Metro Airport,32,booked,1.0
+14,31,Dallas Executive Airport (RBD),33,booked,1.0
+14,31,Fort Worth Meacham International Airport,33,booked,1.0
+14,31,McKinney National Airport,33,booked,1.0
+14,32,Dallas CBD,32,booked,1.0
+14,32,Dallas Love Field Airport,32,booked,2.0
+14,32,Arlington Municipal Airport,32,booked,1.0
+14,32,Fort Worth City Center,33,booked,1.0
+14,32,Mesquite Metro Airport,32,booked,1.0
+14,32,Dallas Executive Airport (RBD),33,booked,1.0
+14,32,Denton Municipal Airport,34,booked,1.0
+14,32,Fort Worth Meacham International Airport,34,booked,1.0
+14,32,McKinney National Airport,34,booked,1.0
+14,33,Dallas CBD,35,booked,1.0
+14,33,Dallas Love Field Airport,33,booked,3.0
+14,33,Arlington Municipal Airport,34,booked,2.0
+14,33,Fort Worth City Center,35,booked,1.0
+14,33,Mesquite Metro Airport,35,booked,1.0
+14,33,Dallas Executive Airport (RBD),33,booked,1.0
+14,33,Denton Municipal Airport,34,booked,1.0
+14,33,Fort Worth Meacham International Airport,34,booked,1.0
+14,33,McKinney National Airport,34,booked,1.0
+14,34,Dallas CBD,36,booked,1.0
+14,34,Dallas Love Field Airport,35,booked,1.0
+14,34,Dallas Love Field Airport,36,booked,3.0
+14,34,Arlington Municipal Airport,34,booked,1.0
+14,34,Arlington Municipal Airport,35,booked,1.0
+14,34,Fort Worth City Center,34,booked,1.0
+14,34,Fort Worth City Center,35,booked,1.0
+14,34,Mesquite Metro Airport,36,booked,1.0
+14,34,Dallas Executive Airport (RBD),34,booked,2.0
+14,34,Denton Municipal Airport,36,booked,1.0
+14,34,Fort Worth Meacham International Airport,34,booked,1.0
+14,34,McKinney National Airport,36,booked,1.0
+14,35,Dallas CBD,35,booked,2.0
+14,35,Dallas Love Field Airport,35,booked,5.0
+14,35,Arlington Municipal Airport,35,booked,3.0
+14,35,Fort Worth City Center,35,booked,2.0
+14,35,Mesquite Metro Airport,35,booked,1.0
+14,35,Dallas Executive Airport (RBD),35,booked,1.0
+14,35,Dallas Executive Airport (RBD),37,booked,1.0
+14,35,Denton Municipal Airport,36,booked,1.0
+14,35,Fort Worth Meacham International Airport,35,booked,2.0
+14,35,McKinney National Airport,36,booked,2.0
+14,36,Dallas CBD,36,booked,1.0
+14,36,Dallas CBD,37,booked,1.0
+14,36,Dallas Love Field Airport,36,booked,6.0
+14,36,Arlington Municipal Airport,36,booked,3.0
+14,36,Fort Worth City Center,37,booked,2.0
+14,36,Mesquite Metro Airport,36,booked,2.0
+14,36,Dallas Executive Airport (RBD),36,booked,2.0
+14,36,Denton Municipal Airport,36,booked,1.0
+14,36,Fort Worth Meacham International Airport,36,booked,2.0
+14,36,McKinney National Airport,36,booked,2.0
+14,37,Dallas CBD,37,booked,2.0
+14,37,Dallas Love Field Airport,37,booked,6.0
+14,37,Arlington Municipal Airport,37,booked,4.0
+14,37,Fort Worth City Center,37,booked,3.0
+14,37,Mesquite Metro Airport,37,booked,2.0
+14,37,Dallas Executive Airport (RBD),37,booked,2.0
+14,37,Denton Municipal Airport,38,booked,1.0
+14,37,Fort Worth Meacham International Airport,37,booked,2.0
+14,37,McKinney National Airport,37,booked,2.0
+14,38,Dallas CBD,38,booked,3.0
+14,38,Dallas Love Field Airport,38,booked,7.0
+14,38,Arlington Municipal Airport,39,booked,4.0
+14,38,Fort Worth City Center,38,booked,3.0
+14,38,Mesquite Metro Airport,38,booked,2.0
+14,38,Dallas Executive Airport (RBD),39,booked,3.0
+14,38,Denton Municipal Airport,38,booked,1.0
+14,38,Denton Municipal Airport,39,booked,1.0
+14,38,Fort Worth Meacham International Airport,38,booked,3.0
+14,38,McKinney National Airport,38,booked,3.0
+14,39,Dallas CBD,39,booked,3.0
+14,39,Dallas Love Field Airport,39,booked,8.0
+14,39,Arlington Municipal Airport,41,booked,4.0
+14,39,Fort Worth City Center,40,booked,3.0
+14,39,Mesquite Metro Airport,41,booked,2.0
+14,39,Dallas Executive Airport (RBD),41,booked,3.0
+14,39,Denton Municipal Airport,40,booked,2.0
+14,39,Fort Worth Meacham International Airport,41,booked,3.0
+14,39,McKinney National Airport,39,booked,1.0
+14,39,McKinney National Airport,41,booked,2.0
+14,40,Dallas CBD,40,booked,1.0
+14,40,Dallas CBD,41,booked,1.0
+14,40,Dallas CBD,42,booked,1.0
+14,40,Dallas Love Field Airport,41,booked,8.0
+14,40,Arlington Municipal Airport,40,booked,4.0
+14,40,Arlington Municipal Airport,42,booked,1.0
+14,40,Fort Worth City Center,40,booked,1.0
+14,40,Fort Worth City Center,41,booked,3.0
+14,40,Mesquite Metro Airport,41,booked,2.0
+14,40,Dallas Executive Airport (RBD),40,booked,3.0
+14,40,Denton Municipal Airport,41,booked,2.0
+14,40,Fort Worth Meacham International Airport,40,booked,3.0
+14,40,McKinney National Airport,40,booked,3.0
+14,41,Dallas CBD,41,booked,2.0
+14,41,Dallas CBD,43,booked,1.0
+14,41,Dallas Love Field Airport,43,booked,8.0
+14,41,Arlington Municipal Airport,43,booked,5.0
+14,41,Fort Worth City Center,43,booked,4.0
+14,41,Mesquite Metro Airport,41,booked,2.0
+14,41,Dallas Executive Airport (RBD),42,booked,3.0
+14,41,Denton Municipal Airport,41,booked,1.0
+14,41,Denton Municipal Airport,43,booked,1.0
+14,41,Fort Worth Meacham International Airport,43,booked,3.0
+14,41,McKinney National Airport,41,booked,1.0
+14,41,McKinney National Airport,42,booked,2.0
+14,42,Dallas CBD,43,booked,2.0
+14,42,Dallas CBD,44,booked,1.0
+14,42,Dallas Love Field Airport,42,booked,5.0
+14,42,Dallas Love Field Airport,44,booked,3.0
+14,42,Arlington Municipal Airport,43,booked,3.0
+14,42,Arlington Municipal Airport,44,booked,1.0
+14,42,Fort Worth City Center,44,booked,4.0
+14,42,Mesquite Metro Airport,44,booked,2.0
+14,42,Dallas Executive Airport (RBD),43,booked,3.0
+14,42,Denton Municipal Airport,43,booked,2.0
+14,42,Fort Worth Meacham International Airport,43,booked,3.0
+14,42,McKinney National Airport,42,booked,1.0
+14,42,McKinney National Airport,43,booked,1.0
+14,42,McKinney National Airport,44,booked,1.0
+14,43,Dallas CBD,45,booked,3.0
+14,43,Dallas Love Field Airport,45,booked,8.0
+14,43,Arlington Municipal Airport,45,booked,4.0
+14,43,Fort Worth City Center,44,booked,1.0
+14,43,Fort Worth City Center,45,booked,2.0
+14,43,Mesquite Metro Airport,45,booked,2.0
+14,43,Dallas Executive Airport (RBD),43,booked,1.0
+14,43,Dallas Executive Airport (RBD),45,booked,2.0
+14,43,Denton Municipal Airport,44,booked,1.0
+14,43,Denton Municipal Airport,45,booked,1.0
+14,43,Fort Worth Meacham International Airport,45,booked,3.0
+14,43,McKinney National Airport,44,booked,2.0
+14,43,McKinney National Airport,45,booked,1.0
+14,44,Dallas CBD,46,booked,2.0
+14,44,Dallas Love Field Airport,46,booked,7.0
+14,44,Arlington Municipal Airport,46,booked,4.0
+14,44,Fort Worth City Center,44,booked,1.0
+14,44,Fort Worth City Center,46,booked,2.0
+14,44,Mesquite Metro Airport,46,booked,2.0
+14,44,Dallas Executive Airport (RBD),46,booked,3.0
+14,44,Denton Municipal Airport,45,booked,2.0
+14,44,Fort Worth Meacham International Airport,46,booked,2.0
+14,44,McKinney National Airport,46,booked,2.0
+14,45,Dallas CBD,47,booked,2.0
+14,45,Dallas Love Field Airport,47,booked,6.0
+14,45,Arlington Municipal Airport,47,booked,4.0
+14,45,Fort Worth City Center,47,booked,3.0
+14,45,Mesquite Metro Airport,47,booked,2.0
+14,45,Dallas Executive Airport (RBD),47,booked,2.0
+14,45,Denton Municipal Airport,47,booked,1.0
+14,45,Fort Worth Meacham International Airport,47,booked,2.0
+14,45,McKinney National Airport,47,booked,2.0
+14,46,Dallas CBD,47,booked,1.0
+14,46,Dallas CBD,48,booked,1.0
+14,46,Dallas Love Field Airport,48,booked,6.0
+14,46,Arlington Municipal Airport,47,booked,1.0
+14,46,Arlington Municipal Airport,48,booked,2.0
+14,46,Fort Worth City Center,47,booked,1.0
+14,46,Fort Worth City Center,48,booked,1.0
+14,46,Mesquite Metro Airport,47,booked,1.0
+14,46,Dallas Executive Airport (RBD),48,booked,2.0
+14,46,Denton Municipal Airport,47,booked,1.0
+14,46,Fort Worth Meacham International Airport,47,booked,1.0
+14,46,Fort Worth Meacham International Airport,48,booked,1.0
+14,46,McKinney National Airport,47,booked,1.0
+14,46,McKinney National Airport,48,booked,1.0
+14,47,Dallas CBD,48,booked,1.0
+14,47,Dallas CBD,49,booked,1.0
+14,47,Dallas Love Field Airport,48,booked,2.0
+14,47,Dallas Love Field Airport,49,booked,3.0
+14,47,Arlington Municipal Airport,49,booked,3.0
+14,47,Fort Worth City Center,48,booked,2.0
+14,47,Mesquite Metro Airport,47,booked,1.0
+14,47,Dallas Executive Airport (RBD),47,booked,2.0
+14,47,Denton Municipal Airport,48,booked,1.0
+14,47,Fort Worth Meacham International Airport,48,booked,2.0
+14,47,McKinney National Airport,48,booked,2.0
+14,48,Dallas CBD,49,booked,1.0
+14,48,Dallas Love Field Airport,50,booked,4.0
+14,48,Arlington Municipal Airport,49,booked,2.0
+14,48,Fort Worth City Center,50,booked,2.0
+14,48,Mesquite Metro Airport,50,booked,1.0
+14,48,Dallas Executive Airport (RBD),48,booked,1.0
+14,48,Dallas Executive Airport (RBD),50,booked,1.0
+14,48,Denton Municipal Airport,48,booked,1.0
+14,48,Fort Worth Meacham International Airport,48,booked,1.0
+14,48,McKinney National Airport,48,booked,1.0
+14,49,Dallas CBD,50,booked,1.0
+14,49,Dallas Love Field Airport,50,booked,2.0
+14,49,Dallas Love Field Airport,51,booked,1.0
+14,49,Arlington Municipal Airport,50,booked,2.0
+14,49,Fort Worth City Center,50,booked,1.0
+14,49,Mesquite Metro Airport,50,booked,1.0
+14,49,Dallas Executive Airport (RBD),50,booked,1.0
+14,49,Denton Municipal Airport,50,booked,1.0
+14,49,Fort Worth Meacham International Airport,51,booked,1.0
+14,49,McKinney National Airport,51,booked,1.0
+14,50,Dallas CBD,50,booked,1.0
+14,50,Dallas Love Field Airport,51,booked,2.0
+14,50,Arlington Municipal Airport,51,booked,1.0
+14,50,Fort Worth City Center,52,booked,1.0
+14,50,Mesquite Metro Airport,50,booked,1.0
+14,50,Dallas Executive Airport (RBD),50,booked,1.0
+14,50,Denton Municipal Airport,50,booked,1.0
+14,50,Fort Worth Meacham International Airport,51,booked,1.0
+14,50,McKinney National Airport,51,booked,1.0
+14,51,Dallas CBD,52,booked,1.0
+14,51,Dallas Love Field Airport,52,booked,2.0
+14,51,Arlington Municipal Airport,53,booked,1.0
+14,51,Fort Worth City Center,52,booked,1.0
+14,51,Mesquite Metro Airport,52,booked,1.0
+14,51,Dallas Executive Airport (RBD),53,booked,1.0
+14,51,Fort Worth Meacham International Airport,51,booked,1.0
+14,51,McKinney National Airport,53,booked,1.0
+14,52,Dallas Love Field Airport,54,booked,1.0
+14,52,Arlington Municipal Airport,53,booked,1.0
+14,52,Fort Worth City Center,52,booked,1.0
+14,52,Dallas Executive Airport (RBD),53,booked,1.0
+14,53,Dallas Love Field Airport,54,booked,1.0
+14,53,Arlington Municipal Airport,53,booked,1.0
+14,54,Dallas Love Field Airport,54,booked,1.0
+14,55,Dallas Love Field Airport,56,booked,1.0
+14,56,Dallas Love Field Airport,56,booked,1.0
+27,1,Dallas CBD,3,booked,1.0
+27,1,Dallas Love Field Airport,2,booked,2.0
+27,1,Arlington Municipal Airport,3,booked,1.0
+27,1,Fort Worth City Center,3,booked,1.0
+27,1,Dallas Executive Airport (RBD),3,booked,1.0
+27,1,Fort Worth Meacham International Airport,3,booked,1.0
+27,1,McKinney National Airport,3,booked,1.0
+27,2,Dallas CBD,3,booked,1.0
+27,2,Dallas Love Field Airport,2,booked,1.0
+27,2,Dallas Love Field Airport,3,booked,1.0
+27,2,Arlington Municipal Airport,3,booked,1.0
+27,2,Fort Worth City Center,3,booked,1.0
+27,2,Mesquite Metro Airport,3,booked,1.0
+27,2,Dallas Executive Airport (RBD),4,booked,1.0
+27,2,Fort Worth Meacham International Airport,3,booked,1.0
+27,2,McKinney National Airport,3,booked,1.0
+27,3,Dallas CBD,3,booked,1.0
+27,3,Dallas Love Field Airport,3,booked,3.0
+27,3,Arlington Municipal Airport,5,booked,2.0
+27,3,Fort Worth City Center,5,booked,1.0
+27,3,Mesquite Metro Airport,5,booked,1.0
+27,3,Dallas Executive Airport (RBD),4,booked,1.0
+27,3,Denton Municipal Airport,5,booked,1.0
+27,3,Fort Worth Meacham International Airport,3,booked,1.0
+27,3,McKinney National Airport,3,booked,1.0
+27,4,Dallas CBD,5,booked,1.0
+27,4,Dallas Love Field Airport,4,booked,4.0
+27,4,Arlington Municipal Airport,6,booked,2.0
+27,4,Fort Worth City Center,5,booked,2.0
+27,4,Mesquite Metro Airport,5,booked,1.0
+27,4,Dallas Executive Airport (RBD),5,booked,2.0
+27,4,Denton Municipal Airport,5,booked,1.0
+27,4,Fort Worth Meacham International Airport,6,booked,1.0
+27,4,McKinney National Airport,6,booked,1.0
+27,5,Dallas CBD,6,booked,2.0
+27,5,Dallas Love Field Airport,6,booked,5.0
+27,5,Arlington Municipal Airport,7,booked,3.0
+27,5,Fort Worth City Center,6,booked,2.0
+27,5,Mesquite Metro Airport,6,booked,1.0
+27,5,Dallas Executive Airport (RBD),6,booked,2.0
+27,5,Denton Municipal Airport,7,booked,1.0
+27,5,Fort Worth Meacham International Airport,7,booked,2.0
+27,5,McKinney National Airport,6,booked,2.0
+27,6,Dallas CBD,8,booked,2.0
+27,6,Dallas Love Field Airport,6,booked,2.0
+27,6,Dallas Love Field Airport,7,booked,4.0
+27,6,Arlington Municipal Airport,7,booked,4.0
+27,6,Fort Worth City Center,7,booked,3.0
+27,6,Mesquite Metro Airport,7,booked,2.0
+27,6,Dallas Executive Airport (RBD),6,booked,2.0
+27,6,Denton Municipal Airport,8,booked,1.0
+27,6,Fort Worth Meacham International Airport,6,booked,1.0
+27,6,Fort Worth Meacham International Airport,7,booked,1.0
+27,6,McKinney National Airport,7,booked,2.0
+27,7,Dallas CBD,7,booked,1.0
+27,7,Dallas CBD,9,booked,2.0
+27,7,Dallas Love Field Airport,8,booked,8.0
+27,7,Arlington Municipal Airport,8,booked,1.0
+27,7,Arlington Municipal Airport,9,booked,3.0
+27,7,Fort Worth City Center,8,booked,1.0
+27,7,Fort Worth City Center,9,booked,2.0
+27,7,Mesquite Metro Airport,7,booked,2.0
+27,7,Dallas Executive Airport (RBD),7,booked,3.0
+27,7,Denton Municipal Airport,9,booked,2.0
+27,7,Fort Worth Meacham International Airport,8,booked,1.0
+27,7,Fort Worth Meacham International Airport,9,booked,2.0
+27,7,McKinney National Airport,7,booked,1.0
+27,7,McKinney National Airport,9,booked,2.0
+27,8,Dallas CBD,8,booked,3.0
+27,8,Dallas Love Field Airport,9,booked,8.0
+27,8,Arlington Municipal Airport,9,booked,4.0
+27,8,Fort Worth City Center,9,booked,4.0
+27,8,Mesquite Metro Airport,8,booked,2.0
+27,8,Dallas Executive Airport (RBD),10,booked,3.0
+27,8,Denton Municipal Airport,9,booked,2.0
+27,8,Fort Worth Meacham International Airport,8,booked,3.0
+27,8,McKinney National Airport,9,booked,2.0
+27,8,McKinney National Airport,10,booked,1.0
+27,9,Dallas CBD,9,booked,2.0
+27,9,Dallas CBD,10,booked,1.0
+27,9,Dallas Love Field Airport,10,booked,8.0
+27,9,Arlington Municipal Airport,11,booked,5.0
+27,9,Fort Worth City Center,10,booked,3.0
+27,9,Fort Worth City Center,11,booked,1.0
+27,9,Mesquite Metro Airport,10,booked,1.0
+27,9,Mesquite Metro Airport,11,booked,1.0
+27,9,Dallas Executive Airport (RBD),9,booked,1.0
+27,9,Dallas Executive Airport (RBD),10,booked,2.0
+27,9,Denton Municipal Airport,10,booked,2.0
+27,9,Fort Worth Meacham International Airport,9,booked,3.0
+27,9,McKinney National Airport,11,booked,3.0
+27,10,Dallas CBD,12,booked,3.0
+27,10,Dallas Love Field Airport,10,booked,8.0
+27,10,Arlington Municipal Airport,11,booked,2.0
+27,10,Arlington Municipal Airport,12,booked,2.0
+27,10,Fort Worth City Center,11,booked,4.0
+27,10,Mesquite Metro Airport,10,booked,2.0
+27,10,Dallas Executive Airport (RBD),10,booked,3.0
+27,10,Denton Municipal Airport,11,booked,2.0
+27,10,Fort Worth Meacham International Airport,10,booked,2.0
+27,10,Fort Worth Meacham International Airport,12,booked,1.0
+27,10,McKinney National Airport,11,booked,3.0
+27,11,Dallas CBD,11,booked,2.0
+27,11,Dallas CBD,12,booked,1.0
+27,11,Dallas Love Field Airport,11,booked,4.0
+27,11,Dallas Love Field Airport,12,booked,4.0
+27,11,Arlington Municipal Airport,12,booked,4.0
+27,11,Fort Worth City Center,11,booked,3.0
+27,11,Mesquite Metro Airport,13,booked,2.0
+27,11,Dallas Executive Airport (RBD),11,booked,2.0
+27,11,Dallas Executive Airport (RBD),13,booked,1.0
+27,11,Denton Municipal Airport,13,booked,2.0
+27,11,Fort Worth Meacham International Airport,13,booked,3.0
+27,11,McKinney National Airport,11,booked,3.0
+27,12,Dallas CBD,12,booked,2.0
+27,12,Dallas Love Field Airport,12,booked,5.0
+27,12,Dallas Love Field Airport,13,booked,1.0
+27,12,Arlington Municipal Airport,14,booked,4.0
+27,12,Fort Worth City Center,13,booked,3.0
+27,12,Mesquite Metro Airport,12,booked,2.0
+27,12,Dallas Executive Airport (RBD),13,booked,1.0
+27,12,Dallas Executive Airport (RBD),14,booked,1.0
+27,12,Denton Municipal Airport,13,booked,1.0
+27,12,Fort Worth Meacham International Airport,12,booked,2.0
+27,12,McKinney National Airport,13,booked,2.0
+27,13,Dallas CBD,13,booked,1.0
+27,13,Dallas CBD,14,booked,1.0
+27,13,Dallas Love Field Airport,13,booked,1.0
+27,13,Dallas Love Field Airport,14,booked,4.0
+27,13,Arlington Municipal Airport,13,booked,3.0
+27,13,Fort Worth City Center,13,booked,2.0
+27,13,Mesquite Metro Airport,15,booked,1.0
+27,13,Dallas Executive Airport (RBD),15,booked,2.0
+27,13,Denton Municipal Airport,15,booked,1.0
+27,13,Fort Worth Meacham International Airport,14,booked,2.0
+27,13,McKinney National Airport,15,booked,2.0
+27,14,Dallas CBD,16,booked,1.0
+27,14,Dallas Love Field Airport,15,booked,4.0
+27,14,Arlington Municipal Airport,14,booked,2.0
+27,14,Fort Worth City Center,14,booked,2.0
+27,14,Mesquite Metro Airport,15,booked,1.0
+27,14,Dallas Executive Airport (RBD),15,booked,2.0
+27,14,Denton Municipal Airport,15,booked,1.0
+27,14,Fort Worth Meacham International Airport,16,booked,1.0
+27,14,McKinney National Airport,15,booked,1.0
+27,15,Dallas CBD,16,booked,1.0
+27,15,Dallas Love Field Airport,15,booked,3.0
+27,15,Arlington Municipal Airport,15,booked,2.0
+27,15,Fort Worth City Center,16,booked,1.0
+27,15,Mesquite Metro Airport,17,booked,1.0
+27,15,Dallas Executive Airport (RBD),17,booked,1.0
+27,15,Denton Municipal Airport,15,booked,1.0
+27,15,Fort Worth Meacham International Airport,15,booked,1.0
+27,15,McKinney National Airport,15,booked,1.0
+27,16,Dallas CBD,18,booked,1.0
+27,16,Dallas Love Field Airport,16,booked,2.0
+27,16,Arlington Municipal Airport,18,booked,1.0
+27,16,Fort Worth City Center,17,booked,1.0
+27,16,Mesquite Metro Airport,17,booked,1.0
+27,16,Dallas Executive Airport (RBD),17,booked,1.0
+27,16,Denton Municipal Airport,17,booked,1.0
+27,16,Fort Worth Meacham International Airport,18,booked,1.0
+27,16,McKinney National Airport,18,booked,1.0
+27,17,Dallas CBD,18,booked,1.0
+27,17,Dallas Love Field Airport,18,booked,2.0
+27,17,Arlington Municipal Airport,18,booked,1.0
+27,17,Fort Worth City Center,17,booked,1.0
+27,17,Dallas Executive Airport (RBD),17,booked,1.0
+27,17,Fort Worth Meacham International Airport,18,booked,1.0
+27,17,McKinney National Airport,18,booked,1.0
+27,18,Dallas Love Field Airport,19,booked,1.0
+27,18,Arlington Municipal Airport,18,booked,1.0
+27,19,Dallas Love Field Airport,19,booked,1.0
+27,20,Dallas Love Field Airport,22,booked,1.0
+27,21,Dallas Love Field Airport,21,booked,1.0
+27,25,Dallas Love Field Airport,27,booked,1.0
+27,26,Dallas Love Field Airport,27,booked,1.0
+27,27,Dallas Love Field Airport,27,booked,1.0
+27,28,Dallas Love Field Airport,29,booked,1.0
+27,29,Dallas Love Field Airport,30,booked,1.0
+27,29,Arlington Municipal Airport,30,booked,1.0
+27,30,Dallas Love Field Airport,30,booked,1.0
+27,30,Arlington Municipal Airport,32,booked,1.0
+27,30,Fort Worth City Center,31,booked,1.0
+27,30,Dallas Executive Airport (RBD),31,booked,1.0
+27,31,Dallas CBD,33,booked,1.0
+27,31,Dallas Love Field Airport,33,booked,2.0
+27,31,Arlington Municipal Airport,32,booked,1.0
+27,31,Fort Worth City Center,31,booked,1.0
+27,31,Mesquite Metro Airport,32,booked,1.0
+27,31,Dallas Executive Airport (RBD),31,booked,1.0
+27,31,Fort Worth Meacham International Airport,33,booked,1.0
+27,31,McKinney National Airport,33,booked,1.0
+27,32,Dallas CBD,33,booked,1.0
+27,32,Dallas Love Field Airport,33,booked,2.0
+27,32,Arlington Municipal Airport,34,booked,1.0
+27,32,Fort Worth City Center,34,booked,1.0
+27,32,Mesquite Metro Airport,34,booked,1.0
+27,32,Dallas Executive Airport (RBD),33,booked,1.0
+27,32,Denton Municipal Airport,33,booked,1.0
+27,32,Fort Worth Meacham International Airport,33,booked,1.0
+27,32,McKinney National Airport,34,booked,1.0
+27,33,Dallas CBD,33,booked,1.0
+27,33,Dallas Love Field Airport,34,booked,3.0
+27,33,Arlington Municipal Airport,34,booked,1.0
+27,33,Arlington Municipal Airport,35,booked,1.0
+27,33,Fort Worth City Center,34,booked,1.0
+27,33,Mesquite Metro Airport,34,booked,1.0
+27,33,Dallas Executive Airport (RBD),33,booked,1.0
+27,33,Denton Municipal Airport,34,booked,1.0
+27,33,Fort Worth Meacham International Airport,33,booked,1.0
+27,33,McKinney National Airport,33,booked,1.0
+27,34,Dallas CBD,36,booked,1.0
+27,34,Dallas Love Field Airport,34,booked,1.0
+27,34,Dallas Love Field Airport,36,booked,3.0
+27,34,Arlington Municipal Airport,36,booked,2.0
+27,34,Fort Worth City Center,35,booked,2.0
+27,34,Mesquite Metro Airport,35,booked,1.0
+27,34,Dallas Executive Airport (RBD),35,booked,2.0
+27,34,Denton Municipal Airport,34,booked,1.0
+27,34,Fort Worth Meacham International Airport,34,booked,1.0
+27,34,McKinney National Airport,36,booked,1.0
+27,35,Dallas CBD,36,booked,2.0
+27,35,Dallas Love Field Airport,36,booked,5.0
+27,35,Arlington Municipal Airport,35,booked,3.0
+27,35,Fort Worth City Center,36,booked,2.0
+27,35,Mesquite Metro Airport,36,booked,1.0
+27,35,Dallas Executive Airport (RBD),35,booked,2.0
+27,35,Denton Municipal Airport,36,booked,1.0
+27,35,Fort Worth Meacham International Airport,37,booked,2.0
+27,35,McKinney National Airport,36,booked,2.0
+27,36,Dallas CBD,36,booked,1.0
+27,36,Dallas CBD,37,booked,1.0
+27,36,Dallas Love Field Airport,38,booked,6.0
+27,36,Arlington Municipal Airport,36,booked,2.0
+27,36,Arlington Municipal Airport,37,booked,1.0
+27,36,Fort Worth City Center,37,booked,2.0
+27,36,Mesquite Metro Airport,36,booked,2.0
+27,36,Dallas Executive Airport (RBD),36,booked,2.0
+27,36,Denton Municipal Airport,38,booked,1.0
+27,36,Fort Worth Meacham International Airport,36,booked,2.0
+27,36,McKinney National Airport,38,booked,2.0
+27,37,Dallas CBD,37,booked,2.0
+27,37,Dallas Love Field Airport,37,booked,6.0
+27,37,Arlington Municipal Airport,38,booked,1.0
+27,37,Arlington Municipal Airport,39,booked,3.0
+27,37,Fort Worth City Center,37,booked,1.0
+27,37,Fort Worth City Center,38,booked,2.0
+27,37,Mesquite Metro Airport,37,booked,2.0
+27,37,Dallas Executive Airport (RBD),37,booked,1.0
+27,37,Dallas Executive Airport (RBD),39,booked,1.0
+27,37,Denton Municipal Airport,39,booked,1.0
+27,37,Fort Worth Meacham International Airport,38,booked,2.0
+27,37,McKinney National Airport,37,booked,2.0
+27,38,Dallas CBD,38,booked,1.0
+27,38,Dallas CBD,39,booked,2.0
+27,38,Dallas Love Field Airport,38,booked,4.0
+27,38,Dallas Love Field Airport,39,booked,3.0
+27,38,Arlington Municipal Airport,38,booked,4.0
+27,38,Fort Worth City Center,38,booked,2.0
+27,38,Fort Worth City Center,40,booked,1.0
+27,38,Mesquite Metro Airport,38,booked,2.0
+27,38,Dallas Executive Airport (RBD),38,booked,2.0
+27,38,Dallas Executive Airport (RBD),40,booked,1.0
+27,38,Denton Municipal Airport,39,booked,2.0
+27,38,Fort Worth Meacham International Airport,38,booked,1.0
+27,38,Fort Worth Meacham International Airport,40,booked,2.0
+27,38,McKinney National Airport,38,booked,1.0
+27,38,McKinney National Airport,40,booked,2.0
+27,39,Dallas CBD,40,booked,1.0
+27,39,Dallas CBD,41,booked,2.0
+27,39,Dallas Love Field Airport,39,booked,2.0
+27,39,Dallas Love Field Airport,40,booked,6.0
+27,39,Arlington Municipal Airport,40,booked,4.0
+27,39,Fort Worth City Center,39,booked,2.0
+27,39,Fort Worth City Center,41,booked,1.0
+27,39,Mesquite Metro Airport,41,booked,2.0
+27,39,Dallas Executive Airport (RBD),39,booked,2.0
+27,39,Dallas Executive Airport (RBD),41,booked,1.0
+27,39,Denton Municipal Airport,40,booked,2.0
+27,39,Fort Worth Meacham International Airport,40,booked,3.0
+27,39,McKinney National Airport,41,booked,3.0
+27,40,Dallas CBD,40,booked,3.0
+27,40,Dallas Love Field Airport,42,booked,8.0
+27,40,Arlington Municipal Airport,40,booked,4.0
+27,40,Arlington Municipal Airport,41,booked,1.0
+27,40,Fort Worth City Center,42,booked,4.0
+27,40,Mesquite Metro Airport,40,booked,1.0
+27,40,Mesquite Metro Airport,42,booked,1.0
+27,40,Dallas Executive Airport (RBD),41,booked,3.0
+27,40,Denton Municipal Airport,40,booked,1.0
+27,40,Denton Municipal Airport,42,booked,1.0
+27,40,Fort Worth Meacham International Airport,41,booked,3.0
+27,40,McKinney National Airport,40,booked,1.0
+27,40,McKinney National Airport,42,booked,2.0
+27,41,Dallas CBD,41,booked,1.0
+27,41,Dallas CBD,43,booked,2.0
+27,41,Dallas Love Field Airport,41,booked,8.0
+27,41,Arlington Municipal Airport,42,booked,5.0
+27,41,Fort Worth City Center,42,booked,4.0
+27,41,Mesquite Metro Airport,41,booked,2.0
+27,41,Dallas Executive Airport (RBD),42,booked,1.0
+27,41,Dallas Executive Airport (RBD),43,booked,2.0
+27,41,Denton Municipal Airport,42,booked,2.0
+27,41,Fort Worth Meacham International Airport,42,booked,1.0
+27,41,Fort Worth Meacham International Airport,43,booked,2.0
+27,41,McKinney National Airport,43,booked,3.0
+27,42,Dallas CBD,43,booked,2.0
+27,42,Dallas CBD,44,booked,1.0
+27,42,Dallas Love Field Airport,44,booked,8.0
+27,42,Arlington Municipal Airport,44,booked,4.0
+27,42,Fort Worth City Center,44,booked,4.0
+27,42,Mesquite Metro Airport,42,booked,2.0
+27,42,Dallas Executive Airport (RBD),42,booked,3.0
+27,42,Denton Municipal Airport,43,booked,2.0
+27,42,Fort Worth Meacham International Airport,42,booked,3.0
+27,42,McKinney National Airport,44,booked,3.0
+27,43,Dallas CBD,45,booked,3.0
+27,43,Dallas Love Field Airport,44,booked,7.0
+27,43,Dallas Love Field Airport,45,booked,1.0
+27,43,Arlington Municipal Airport,45,booked,4.0
+27,43,Fort Worth City Center,44,booked,2.0
+27,43,Fort Worth City Center,45,booked,1.0
+27,43,Mesquite Metro Airport,45,booked,2.0
+27,43,Dallas Executive Airport (RBD),44,booked,3.0
+27,43,Denton Municipal Airport,45,booked,2.0
+27,43,Fort Worth Meacham International Airport,45,booked,3.0
+27,43,McKinney National Airport,44,booked,1.0
+27,43,McKinney National Airport,45,booked,2.0
+27,44,Dallas CBD,46,booked,2.0
+27,44,Dallas Love Field Airport,44,booked,1.0
+27,44,Dallas Love Field Airport,46,booked,6.0
+27,44,Arlington Municipal Airport,45,booked,1.0
+27,44,Arlington Municipal Airport,46,booked,3.0
+27,44,Fort Worth City Center,45,booked,3.0
+27,44,Mesquite Metro Airport,44,booked,2.0
+27,44,Dallas Executive Airport (RBD),44,booked,1.0
+27,44,Dallas Executive Airport (RBD),46,booked,2.0
+27,44,Denton Municipal Airport,46,booked,2.0
+27,44,Fort Worth Meacham International Airport,46,booked,2.0
+27,44,McKinney National Airport,44,booked,2.0
+27,45,Dallas CBD,45,booked,2.0
+27,45,Dallas Love Field Airport,47,booked,6.0
+27,45,Arlington Municipal Airport,47,booked,4.0
+27,45,Fort Worth City Center,47,booked,3.0
+27,45,Mesquite Metro Airport,47,booked,2.0
+27,45,Dallas Executive Airport (RBD),46,booked,2.0
+27,45,Denton Municipal Airport,47,booked,1.0
+27,45,Fort Worth Meacham International Airport,46,booked,2.0
+27,45,McKinney National Airport,45,booked,2.0
+27,46,Dallas CBD,46,booked,1.0
+27,46,Dallas CBD,47,booked,1.0
+27,46,Dallas Love Field Airport,48,booked,6.0
+27,46,Arlington Municipal Airport,46,booked,1.0
+27,46,Arlington Municipal Airport,48,booked,2.0
+27,46,Fort Worth City Center,48,booked,2.0
+27,46,Mesquite Metro Airport,46,booked,1.0
+27,46,Dallas Executive Airport (RBD),47,booked,1.0
+27,46,Dallas Executive Airport (RBD),48,booked,1.0
+27,46,Denton Municipal Airport,46,booked,1.0
+27,46,Fort Worth Meacham International Airport,46,booked,1.0
+27,46,Fort Worth Meacham International Airport,48,booked,1.0
+27,46,McKinney National Airport,46,booked,2.0
+27,47,Dallas CBD,47,booked,2.0
+27,47,Dallas Love Field Airport,47,booked,4.0
+27,47,Dallas Love Field Airport,48,booked,1.0
+27,47,Arlington Municipal Airport,47,booked,1.0
+27,47,Arlington Municipal Airport,49,booked,2.0
+27,47,Fort Worth City Center,47,booked,1.0
+27,47,Fort Worth City Center,48,booked,1.0
+27,47,Mesquite Metro Airport,47,booked,1.0
+27,47,Dallas Executive Airport (RBD),47,booked,1.0
+27,47,Dallas Executive Airport (RBD),48,booked,1.0
+27,47,Denton Municipal Airport,47,booked,1.0
+27,47,Fort Worth Meacham International Airport,47,booked,2.0
+27,47,McKinney National Airport,47,booked,2.0
+27,48,Dallas CBD,50,booked,1.0
+27,48,Dallas Love Field Airport,49,booked,4.0
+27,48,Arlington Municipal Airport,50,booked,2.0
+27,48,Fort Worth City Center,48,booked,1.0
+27,48,Fort Worth City Center,50,booked,1.0
+27,48,Mesquite Metro Airport,50,booked,1.0
+27,48,Dallas Executive Airport (RBD),48,booked,1.0
+27,48,Dallas Executive Airport (RBD),50,booked,1.0
+27,48,Denton Municipal Airport,50,booked,1.0
+27,48,Fort Worth Meacham International Airport,48,booked,1.0
+27,48,McKinney National Airport,48,booked,1.0
+27,49,Dallas CBD,49,booked,1.0
+27,49,Dallas Love Field Airport,50,booked,3.0
+27,49,Arlington Municipal Airport,49,booked,2.0
+27,49,Fort Worth City Center,50,booked,1.0
+27,49,Mesquite Metro Airport,50,booked,1.0
+27,49,Dallas Executive Airport (RBD),50,booked,1.0
+27,49,Denton Municipal Airport,50,booked,1.0
+27,49,Fort Worth Meacham International Airport,49,booked,1.0
+27,49,McKinney National Airport,51,booked,1.0
+27,50,Dallas CBD,50,booked,1.0
+27,50,Dallas Love Field Airport,50,booked,2.0
+27,50,Arlington Municipal Airport,50,booked,1.0
+27,50,Fort Worth City Center,52,booked,1.0
+27,50,Mesquite Metro Airport,52,booked,1.0
+27,50,Dallas Executive Airport (RBD),50,booked,1.0
+27,50,Denton Municipal Airport,50,booked,1.0
+27,50,Fort Worth Meacham International Airport,52,booked,1.0
+27,50,McKinney National Airport,51,booked,1.0
+27,51,Dallas CBD,52,booked,1.0
+27,51,Dallas Love Field Airport,52,booked,2.0
+27,51,Arlington Municipal Airport,51,booked,1.0
+27,51,Fort Worth City Center,53,booked,1.0
+27,51,Mesquite Metro Airport,51,booked,1.0
+27,51,Dallas Executive Airport (RBD),53,booked,1.0
+27,51,Fort Worth Meacham International Airport,53,booked,1.0
+27,51,McKinney National Airport,51,booked,1.0
+27,52,Dallas Love Field Airport,52,booked,1.0
+27,52,Arlington Municipal Airport,53,booked,1.0
+27,52,Fort Worth City Center,52,booked,1.0
+27,52,Dallas Executive Airport (RBD),53,booked,1.0
+27,53,Dallas Love Field Airport,55,booked,1.0
+27,53,Arlington Municipal Airport,53,booked,1.0
+27,54,Dallas Love Field Airport,56,booked,1.0
+27,55,Dallas Love Field Airport,55,booked,1.0
+27,56,Dallas Love Field Airport,56,booked,1.0
+29,1,Dallas CBD,3,booked,1.0
+29,1,Dallas Love Field Airport,3,booked,2.0
+29,1,Arlington Municipal Airport,3,booked,1.0
+29,1,Fort Worth City Center,3,booked,1.0
+29,1,Dallas Executive Airport (RBD),3,booked,1.0
+29,1,Fort Worth Meacham International Airport,3,booked,1.0
+29,1,McKinney National Airport,3,booked,1.0
+29,2,Dallas CBD,3,booked,1.0
+29,2,Dallas Love Field Airport,3,booked,2.0
+29,2,Arlington Municipal Airport,4,booked,1.0
+29,2,Fort Worth City Center,3,booked,1.0
+29,2,Mesquite Metro Airport,3,booked,1.0
+29,2,Dallas Executive Airport (RBD),3,booked,1.0
+29,2,Fort Worth Meacham International Airport,3,booked,1.0
+29,2,McKinney National Airport,3,booked,1.0
+29,3,Dallas CBD,5,booked,1.0
+29,3,Dallas Love Field Airport,3,booked,2.0
+29,3,Dallas Love Field Airport,4,booked,1.0
+29,3,Arlington Municipal Airport,5,booked,2.0
+29,3,Fort Worth City Center,5,booked,1.0
+29,3,Mesquite Metro Airport,3,booked,1.0
+29,3,Dallas Executive Airport (RBD),5,booked,1.0
+29,3,Denton Municipal Airport,5,booked,1.0
+29,3,Fort Worth Meacham International Airport,5,booked,1.0
+29,3,McKinney National Airport,3,booked,1.0
+29,4,Dallas CBD,6,booked,1.0
+29,4,Dallas Love Field Airport,4,booked,3.0
+29,4,Dallas Love Field Airport,6,booked,1.0
+29,4,Arlington Municipal Airport,6,booked,2.0
+29,4,Fort Worth City Center,5,booked,2.0
+29,4,Mesquite Metro Airport,5,booked,1.0
+29,4,Dallas Executive Airport (RBD),5,booked,1.0
+29,4,Dallas Executive Airport (RBD),6,booked,1.0
+29,4,Denton Municipal Airport,5,booked,1.0
+29,4,Fort Worth Meacham International Airport,6,booked,1.0
+29,4,McKinney National Airport,5,booked,1.0
+29,5,Dallas CBD,5,booked,1.0
+29,5,Dallas CBD,7,booked,1.0
+29,5,Dallas Love Field Airport,6,booked,5.0
+29,5,Arlington Municipal Airport,5,booked,2.0
+29,5,Arlington Municipal Airport,7,booked,1.0
+29,5,Fort Worth City Center,6,booked,1.0
+29,5,Fort Worth City Center,7,booked,1.0
+29,5,Mesquite Metro Airport,5,booked,1.0
+29,5,Dallas Executive Airport (RBD),5,booked,2.0
+29,5,Denton Municipal Airport,5,booked,1.0
+29,5,Fort Worth Meacham International Airport,6,booked,2.0
+29,5,McKinney National Airport,5,booked,2.0
+29,6,Dallas CBD,7,booked,1.0
+29,6,Dallas CBD,8,booked,1.0
+29,6,Dallas Love Field Airport,6,booked,4.0
+29,6,Dallas Love Field Airport,7,booked,2.0
+29,6,Arlington Municipal Airport,8,booked,4.0
+29,6,Fort Worth City Center,6,booked,3.0
+29,6,Mesquite Metro Airport,6,booked,1.0
+29,6,Mesquite Metro Airport,8,booked,1.0
+29,6,Dallas Executive Airport (RBD),6,booked,1.0
+29,6,Dallas Executive Airport (RBD),7,booked,1.0
+29,6,Denton Municipal Airport,7,booked,1.0
+29,6,Fort Worth Meacham International Airport,8,booked,2.0
+29,6,McKinney National Airport,7,booked,2.0
+29,7,Dallas CBD,8,booked,3.0
+29,7,Dallas Love Field Airport,7,booked,7.0
+29,7,Dallas Love Field Airport,8,booked,1.0
+29,7,Arlington Municipal Airport,7,booked,4.0
+29,7,Fort Worth City Center,9,booked,3.0
+29,7,Mesquite Metro Airport,7,booked,2.0
+29,7,Dallas Executive Airport (RBD),8,booked,3.0
+29,7,Denton Municipal Airport,7,booked,2.0
+29,7,Fort Worth Meacham International Airport,7,booked,1.0
+29,7,Fort Worth Meacham International Airport,9,booked,2.0
+29,7,McKinney National Airport,8,booked,3.0
+29,8,Dallas CBD,8,booked,3.0
+29,8,Dallas Love Field Airport,8,booked,8.0
+29,8,Arlington Municipal Airport,9,booked,4.0
+29,8,Fort Worth City Center,8,booked,2.0
+29,8,Fort Worth City Center,10,booked,2.0
+29,8,Mesquite Metro Airport,10,booked,2.0
+29,8,Dallas Executive Airport (RBD),8,booked,1.0
+29,8,Dallas Executive Airport (RBD),10,booked,2.0
+29,8,Denton Municipal Airport,9,booked,2.0
+29,8,Fort Worth Meacham International Airport,9,booked,3.0
+29,8,McKinney National Airport,9,booked,1.0
+29,8,McKinney National Airport,10,booked,2.0
+29,9,Dallas CBD,9,booked,3.0
+29,9,Dallas Love Field Airport,10,booked,8.0
+29,9,Arlington Municipal Airport,9,booked,4.0
+29,9,Arlington Municipal Airport,11,booked,1.0
+29,9,Fort Worth City Center,9,booked,1.0
+29,9,Fort Worth City Center,11,booked,3.0
+29,9,Mesquite Metro Airport,10,booked,2.0
+29,9,Dallas Executive Airport (RBD),9,booked,2.0
+29,9,Dallas Executive Airport (RBD),10,booked,1.0
+29,9,Denton Municipal Airport,9,booked,1.0
+29,9,Denton Municipal Airport,11,booked,1.0
+29,9,Fort Worth Meacham International Airport,10,booked,3.0
+29,9,McKinney National Airport,11,booked,3.0
+29,10,Dallas CBD,10,booked,1.0
+29,10,Dallas CBD,11,booked,2.0
+29,10,Dallas Love Field Airport,11,booked,6.0
+29,10,Dallas Love Field Airport,12,booked,2.0
+29,10,Arlington Municipal Airport,11,booked,2.0
+29,10,Arlington Municipal Airport,12,booked,2.0
+29,10,Fort Worth City Center,12,booked,4.0
+29,10,Mesquite Metro Airport,12,booked,2.0
+29,10,Dallas Executive Airport (RBD),11,booked,3.0
+29,10,Denton Municipal Airport,12,booked,2.0
+29,10,Fort Worth Meacham International Airport,12,booked,3.0
+29,10,McKinney National Airport,10,booked,2.0
+29,10,McKinney National Airport,11,booked,1.0
+29,11,Dallas CBD,13,booked,3.0
+29,11,Dallas Love Field Airport,13,booked,8.0
+29,11,Arlington Municipal Airport,11,booked,4.0
+29,11,Fort Worth City Center,12,booked,3.0
+29,11,Mesquite Metro Airport,11,booked,2.0
+29,11,Dallas Executive Airport (RBD),13,booked,3.0
+29,11,Denton Municipal Airport,12,booked,2.0
+29,11,Fort Worth Meacham International Airport,11,booked,1.0
+29,11,Fort Worth Meacham International Airport,13,booked,2.0
+29,11,McKinney National Airport,13,booked,3.0
+29,12,Dallas CBD,14,booked,2.0
+29,12,Dallas Love Field Airport,12,booked,5.0
+29,12,Dallas Love Field Airport,13,booked,1.0
+29,12,Arlington Municipal Airport,12,booked,2.0
+29,12,Arlington Municipal Airport,14,booked,2.0
+29,12,Fort Worth City Center,14,booked,3.0
+29,12,Mesquite Metro Airport,12,booked,2.0
+29,12,Dallas Executive Airport (RBD),13,booked,2.0
+29,12,Denton Municipal Airport,13,booked,1.0
+29,12,Fort Worth Meacham International Airport,14,booked,2.0
+29,12,McKinney National Airport,14,booked,2.0
+29,13,Dallas CBD,14,booked,2.0
+29,13,Dallas Love Field Airport,15,booked,5.0
+29,13,Arlington Municipal Airport,14,booked,3.0
+29,13,Fort Worth City Center,14,booked,2.0
+29,13,Mesquite Metro Airport,14,booked,1.0
+29,13,Dallas Executive Airport (RBD),14,booked,2.0
+29,13,Denton Municipal Airport,13,booked,1.0
+29,13,Fort Worth Meacham International Airport,13,booked,1.0
+29,13,Fort Worth Meacham International Airport,15,booked,1.0
+29,13,McKinney National Airport,15,booked,2.0
+29,14,Dallas CBD,15,booked,1.0
+29,14,Dallas Love Field Airport,16,booked,4.0
+29,14,Arlington Municipal Airport,14,booked,2.0
+29,14,Fort Worth City Center,15,booked,2.0
+29,14,Mesquite Metro Airport,14,booked,1.0
+29,14,Dallas Executive Airport (RBD),14,booked,2.0
+29,14,Denton Municipal Airport,15,booked,1.0
+29,14,Fort Worth Meacham International Airport,14,booked,1.0
+29,14,McKinney National Airport,14,booked,1.0
+29,15,Dallas CBD,16,booked,1.0
+29,15,Dallas Love Field Airport,15,booked,3.0
+29,15,Arlington Municipal Airport,17,booked,2.0
+29,15,Fort Worth City Center,16,booked,1.0
+29,15,Mesquite Metro Airport,17,booked,1.0
+29,15,Dallas Executive Airport (RBD),17,booked,1.0
+29,15,Denton Municipal Airport,15,booked,1.0
+29,15,Fort Worth Meacham International Airport,16,booked,1.0
+29,15,McKinney National Airport,15,booked,1.0
+29,16,Dallas CBD,16,booked,1.0
+29,16,Dallas Love Field Airport,17,booked,2.0
+29,16,Arlington Municipal Airport,18,booked,1.0
+29,16,Fort Worth City Center,17,booked,1.0
+29,16,Mesquite Metro Airport,17,booked,1.0
+29,16,Dallas Executive Airport (RBD),18,booked,1.0
+29,16,Denton Municipal Airport,18,booked,1.0
+29,16,Fort Worth Meacham International Airport,18,booked,1.0
+29,16,McKinney National Airport,18,booked,1.0
+29,17,Dallas CBD,18,booked,1.0
+29,17,Dallas Love Field Airport,19,booked,2.0
+29,17,Arlington Municipal Airport,17,booked,1.0
+29,17,Fort Worth City Center,17,booked,1.0
+29,17,Dallas Executive Airport (RBD),18,booked,1.0
+29,17,Fort Worth Meacham International Airport,18,booked,1.0
+29,17,McKinney National Airport,18,booked,1.0
+29,18,Dallas Love Field Airport,19,booked,1.0
+29,18,Arlington Municipal Airport,18,booked,1.0
+29,19,Dallas Love Field Airport,21,booked,1.0
+29,20,Dallas Love Field Airport,21,booked,1.0
+29,21,Dallas Love Field Airport,21,booked,1.0
+29,25,Dallas Love Field Airport,27,booked,1.0
+29,26,Dallas Love Field Airport,27,booked,1.0
+29,27,Dallas Love Field Airport,27,booked,1.0
+29,28,Dallas Love Field Airport,30,booked,1.0
+29,29,Dallas Love Field Airport,30,booked,1.0
+29,29,Arlington Municipal Airport,31,booked,1.0
+29,30,Dallas Love Field Airport,32,booked,1.0
+29,30,Arlington Municipal Airport,32,booked,1.0
+29,30,Fort Worth City Center,30,booked,1.0
+29,30,Dallas Executive Airport (RBD),31,booked,1.0
+29,31,Dallas CBD,32,booked,1.0
+29,31,Dallas Love Field Airport,32,booked,2.0
+29,31,Arlington Municipal Airport,31,booked,1.0
+29,31,Fort Worth City Center,31,booked,1.0
+29,31,Mesquite Metro Airport,32,booked,1.0
+29,31,Dallas Executive Airport (RBD),31,booked,1.0
+29,31,Fort Worth Meacham International Airport,31,booked,1.0
+29,31,McKinney National Airport,33,booked,1.0
+29,32,Dallas CBD,33,booked,1.0
+29,32,Dallas Love Field Airport,33,booked,2.0
+29,32,Arlington Municipal Airport,33,booked,1.0
+29,32,Fort Worth City Center,34,booked,1.0
+29,32,Mesquite Metro Airport,32,booked,1.0
+29,32,Dallas Executive Airport (RBD),34,booked,1.0
+29,32,Denton Municipal Airport,34,booked,1.0
+29,32,Fort Worth Meacham International Airport,34,booked,1.0
+29,32,McKinney National Airport,34,booked,1.0
+29,33,Dallas CBD,33,booked,1.0
+29,33,Dallas Love Field Airport,33,booked,1.0
+29,33,Dallas Love Field Airport,34,booked,2.0
+29,33,Arlington Municipal Airport,34,booked,2.0
+29,33,Fort Worth City Center,34,booked,1.0
+29,33,Mesquite Metro Airport,35,booked,1.0
+29,33,Dallas Executive Airport (RBD),35,booked,1.0
+29,33,Denton Municipal Airport,34,booked,1.0
+29,33,Fort Worth Meacham International Airport,34,booked,1.0
+29,33,McKinney National Airport,34,booked,1.0
+29,34,Dallas CBD,36,booked,1.0
+29,34,Dallas Love Field Airport,36,booked,4.0
+29,34,Arlington Municipal Airport,36,booked,2.0
+29,34,Fort Worth City Center,34,booked,1.0
+29,34,Fort Worth City Center,35,booked,1.0
+29,34,Mesquite Metro Airport,35,booked,1.0
+29,34,Dallas Executive Airport (RBD),35,booked,2.0
+29,34,Denton Municipal Airport,36,booked,1.0
+29,34,Fort Worth Meacham International Airport,35,booked,1.0
+29,34,McKinney National Airport,34,booked,1.0
+29,35,Dallas CBD,37,booked,2.0
+29,35,Dallas Love Field Airport,35,booked,4.0
+29,35,Dallas Love Field Airport,36,booked,1.0
+29,35,Arlington Municipal Airport,35,booked,1.0
+29,35,Arlington Municipal Airport,36,booked,2.0
+29,35,Fort Worth City Center,35,booked,2.0
+29,35,Mesquite Metro Airport,36,booked,1.0
+29,35,Dallas Executive Airport (RBD),37,booked,2.0
+29,35,Denton Municipal Airport,36,booked,1.0
+29,35,Fort Worth Meacham International Airport,35,booked,2.0
+29,35,McKinney National Airport,36,booked,2.0
+29,36,Dallas CBD,37,booked,1.0
+29,36,Dallas CBD,38,booked,1.0
+29,36,Dallas Love Field Airport,36,booked,5.0
+29,36,Dallas Love Field Airport,37,booked,1.0
+29,36,Arlington Municipal Airport,36,booked,3.0
+29,36,Fort Worth City Center,36,booked,2.0
+29,36,Mesquite Metro Airport,36,booked,1.0
+29,36,Mesquite Metro Airport,37,booked,1.0
+29,36,Dallas Executive Airport (RBD),37,booked,2.0
+29,36,Denton Municipal Airport,38,booked,1.0
+29,36,Fort Worth Meacham International Airport,36,booked,1.0
+29,36,Fort Worth Meacham International Airport,37,booked,1.0
+29,36,McKinney National Airport,36,booked,2.0
+29,37,Dallas CBD,37,booked,2.0
+29,37,Dallas Love Field Airport,37,booked,6.0
+29,37,Arlington Municipal Airport,37,booked,3.0
+29,37,Arlington Municipal Airport,39,booked,1.0
+29,37,Fort Worth City Center,37,booked,1.0
+29,37,Fort Worth City Center,38,booked,2.0
+29,37,Mesquite Metro Airport,37,booked,2.0
+29,37,Dallas Executive Airport (RBD),38,booked,2.0
+29,37,Denton Municipal Airport,38,booked,1.0
+29,37,Fort Worth Meacham International Airport,37,booked,2.0
+29,37,McKinney National Airport,37,booked,2.0
+29,38,Dallas CBD,38,booked,2.0
+29,38,Dallas CBD,39,booked,1.0
+29,38,Dallas Love Field Airport,38,booked,7.0
+29,38,Arlington Municipal Airport,38,booked,3.0
+29,38,Arlington Municipal Airport,39,booked,1.0
+29,38,Fort Worth City Center,38,booked,3.0
+29,38,Mesquite Metro Airport,38,booked,2.0
+29,38,Dallas Executive Airport (RBD),38,booked,3.0
+29,38,Denton Municipal Airport,38,booked,1.0
+29,38,Denton Municipal Airport,39,booked,1.0
+29,38,Fort Worth Meacham International Airport,38,booked,3.0
+29,38,McKinney National Airport,38,booked,1.0
+29,38,McKinney National Airport,40,booked,2.0
+29,39,Dallas CBD,39,booked,2.0
+29,39,Dallas CBD,41,booked,1.0
+29,39,Dallas Love Field Airport,39,booked,8.0
+29,39,Arlington Municipal Airport,39,booked,4.0
+29,39,Fort Worth City Center,39,booked,3.0
+29,39,Mesquite Metro Airport,40,booked,2.0
+29,39,Dallas Executive Airport (RBD),39,booked,3.0
+29,39,Denton Municipal Airport,41,booked,2.0
+29,39,Fort Worth Meacham International Airport,39,booked,3.0
+29,39,McKinney National Airport,39,booked,1.0
+29,39,McKinney National Airport,40,booked,2.0
+29,40,Dallas CBD,42,booked,3.0
+29,40,Dallas Love Field Airport,40,booked,8.0
+29,40,Arlington Municipal Airport,40,booked,5.0
+29,40,Fort Worth City Center,40,booked,3.0
+29,40,Fort Worth City Center,41,booked,1.0
+29,40,Mesquite Metro Airport,40,booked,2.0
+29,40,Dallas Executive Airport (RBD),40,booked,3.0
+29,40,Denton Municipal Airport,40,booked,2.0
+29,40,Fort Worth Meacham International Airport,40,booked,3.0
+29,40,McKinney National Airport,42,booked,3.0
+29,41,Dallas CBD,43,booked,3.0
+29,41,Dallas Love Field Airport,41,booked,8.0
+29,41,Arlington Municipal Airport,41,booked,5.0
+29,41,Fort Worth City Center,41,booked,2.0
+29,41,Fort Worth City Center,43,booked,2.0
+29,41,Mesquite Metro Airport,43,booked,2.0
+29,41,Dallas Executive Airport (RBD),41,booked,3.0
+29,41,Denton Municipal Airport,41,booked,1.0
+29,41,Denton Municipal Airport,43,booked,1.0
+29,41,Fort Worth Meacham International Airport,41,booked,1.0
+29,41,Fort Worth Meacham International Airport,42,booked,2.0
+29,41,McKinney National Airport,42,booked,3.0
+29,42,Dallas CBD,44,booked,3.0
+29,42,Dallas Love Field Airport,44,booked,8.0
+29,42,Arlington Municipal Airport,44,booked,4.0
+29,42,Fort Worth City Center,42,booked,2.0
+29,42,Fort Worth City Center,43,booked,2.0
+29,42,Mesquite Metro Airport,44,booked,2.0
+29,42,Dallas Executive Airport (RBD),42,booked,3.0
+29,42,Denton Municipal Airport,42,booked,1.0
+29,42,Denton Municipal Airport,43,booked,1.0
+29,42,Fort Worth Meacham International Airport,42,booked,2.0
+29,42,Fort Worth Meacham International Airport,43,booked,1.0
+29,42,McKinney National Airport,42,booked,1.0
+29,42,McKinney National Airport,43,booked,2.0
+29,43,Dallas CBD,43,booked,1.0
+29,43,Dallas CBD,45,booked,2.0
+29,43,Dallas Love Field Airport,44,booked,5.0
+29,43,Dallas Love Field Airport,45,booked,3.0
+29,43,Arlington Municipal Airport,43,booked,1.0
+29,43,Arlington Municipal Airport,45,booked,3.0
+29,43,Fort Worth City Center,44,booked,2.0
+29,43,Fort Worth City Center,45,booked,1.0
+29,43,Mesquite Metro Airport,45,booked,2.0
+29,43,Dallas Executive Airport (RBD),44,booked,1.0
+29,43,Dallas Executive Airport (RBD),45,booked,2.0
+29,43,Denton Municipal Airport,43,booked,2.0
+29,43,Fort Worth Meacham International Airport,43,booked,1.0
+29,43,Fort Worth Meacham International Airport,45,booked,2.0
+29,43,McKinney National Airport,43,booked,2.0
+29,43,McKinney National Airport,44,booked,1.0
+29,44,Dallas CBD,46,booked,2.0
+29,44,Dallas Love Field Airport,46,booked,7.0
+29,44,Arlington Municipal Airport,46,booked,4.0
+29,44,Fort Worth City Center,45,booked,3.0
+29,44,Mesquite Metro Airport,46,booked,2.0
+29,44,Dallas Executive Airport (RBD),44,booked,1.0
+29,44,Dallas Executive Airport (RBD),46,booked,2.0
+29,44,Denton Municipal Airport,46,booked,2.0
+29,44,Fort Worth Meacham International Airport,46,booked,2.0
+29,44,McKinney National Airport,46,booked,2.0
+29,45,Dallas CBD,45,booked,2.0
+29,45,Dallas Love Field Airport,47,booked,6.0
+29,45,Arlington Municipal Airport,47,booked,4.0
+29,45,Fort Worth City Center,47,booked,3.0
+29,45,Mesquite Metro Airport,46,booked,2.0
+29,45,Dallas Executive Airport (RBD),46,booked,1.0
+29,45,Dallas Executive Airport (RBD),47,booked,1.0
+29,45,Denton Municipal Airport,45,booked,1.0
+29,45,Fort Worth Meacham International Airport,46,booked,2.0
+29,45,McKinney National Airport,47,booked,2.0
+29,46,Dallas CBD,47,booked,2.0
+29,46,Dallas Love Field Airport,48,booked,6.0
+29,46,Arlington Municipal Airport,48,booked,3.0
+29,46,Fort Worth City Center,48,booked,2.0
+29,46,Mesquite Metro Airport,48,booked,1.0
+29,46,Dallas Executive Airport (RBD),47,booked,1.0
+29,46,Dallas Executive Airport (RBD),48,booked,1.0
+29,46,Denton Municipal Airport,47,booked,1.0
+29,46,Fort Worth Meacham International Airport,48,booked,2.0
+29,46,McKinney National Airport,48,booked,2.0
+29,47,Dallas CBD,49,booked,2.0
+29,47,Dallas Love Field Airport,49,booked,5.0
+29,47,Arlington Municipal Airport,47,booked,1.0
+29,47,Arlington Municipal Airport,48,booked,1.0
+29,47,Arlington Municipal Airport,49,booked,1.0
+29,47,Fort Worth City Center,48,booked,2.0
+29,47,Mesquite Metro Airport,49,booked,1.0
+29,47,Dallas Executive Airport (RBD),48,booked,2.0
+29,47,Denton Municipal Airport,47,booked,1.0
+29,47,Fort Worth Meacham International Airport,49,booked,2.0
+29,47,McKinney National Airport,48,booked,1.0
+29,47,McKinney National Airport,49,booked,1.0
+29,48,Dallas CBD,49,booked,1.0
+29,48,Dallas Love Field Airport,50,booked,4.0
+29,48,Arlington Municipal Airport,49,booked,2.0
+29,48,Fort Worth City Center,50,booked,2.0
+29,48,Mesquite Metro Airport,50,booked,1.0
+29,48,Dallas Executive Airport (RBD),48,booked,1.0
+29,48,Dallas Executive Airport (RBD),50,booked,1.0
+29,48,Denton Municipal Airport,50,booked,1.0
+29,48,Fort Worth Meacham International Airport,49,booked,1.0
+29,48,McKinney National Airport,49,booked,1.0
+29,49,Dallas CBD,49,booked,1.0
+29,49,Dallas Love Field Airport,49,booked,1.0
+29,49,Dallas Love Field Airport,51,booked,2.0
+29,49,Arlington Municipal Airport,49,booked,1.0
+29,49,Arlington Municipal Airport,50,booked,1.0
+29,49,Fort Worth City Center,50,booked,1.0
+29,49,Mesquite Metro Airport,51,booked,1.0
+29,49,Dallas Executive Airport (RBD),50,booked,1.0
+29,49,Denton Municipal Airport,51,booked,1.0
+29,49,Fort Worth Meacham International Airport,49,booked,1.0
+29,49,McKinney National Airport,51,booked,1.0
+29,50,Dallas CBD,50,booked,1.0
+29,50,Dallas Love Field Airport,52,booked,2.0
+29,50,Arlington Municipal Airport,50,booked,1.0
+29,50,Fort Worth City Center,52,booked,1.0
+29,50,Mesquite Metro Airport,52,booked,1.0
+29,50,Dallas Executive Airport (RBD),50,booked,1.0
+29,50,Denton Municipal Airport,51,booked,1.0
+29,50,Fort Worth Meacham International Airport,51,booked,1.0
+29,50,McKinney National Airport,51,booked,1.0
+29,51,Dallas CBD,52,booked,1.0
+29,51,Dallas Love Field Airport,51,booked,2.0
+29,51,Arlington Municipal Airport,51,booked,1.0
+29,51,Fort Worth City Center,52,booked,1.0
+29,51,Mesquite Metro Airport,52,booked,1.0
+29,51,Dallas Executive Airport (RBD),53,booked,1.0
+29,51,Fort Worth Meacham International Airport,51,booked,1.0
+29,51,McKinney National Airport,52,booked,1.0
+29,52,Dallas Love Field Airport,54,booked,1.0
+29,52,Arlington Municipal Airport,53,booked,1.0
+29,52,Fort Worth City Center,52,booked,1.0
+29,52,Dallas Executive Airport (RBD),53,booked,1.0
+29,53,Dallas Love Field Airport,54,booked,1.0
+29,53,Arlington Municipal Airport,55,booked,1.0
+29,54,Dallas Love Field Airport,56,booked,1.0
+29,55,Dallas Love Field Airport,56,booked,1.0
+29,56,Dallas Love Field Airport,56,booked,1.0
+3,1,Dallas Love Field Airport,3,ondemand,1.0
+3,1,Mesquite Metro Airport,3,ondemand,1.0
+3,1,Fort Worth Meacham International Airport,1,ondemand,1.0
+3,1,Fort Worth Meacham International Airport,3,ondemand,1.0
+3,2,Dallas Love Field Airport,4,ondemand,3.0
+3,2,Arlington Municipal Airport,4,ondemand,1.0
+3,2,Fort Worth City Center,3,ondemand,2.0
+3,2,Fort Worth Meacham International Airport,3,ondemand,1.0
+3,3,Dallas CBD,5,ondemand,3.0
+3,3,Dallas Love Field Airport,3,ondemand,4.0
+3,3,Dallas Love Field Airport,4,ondemand,1.0
+3,3,Arlington Municipal Airport,3,ondemand,1.0
+3,3,Arlington Municipal Airport,4,ondemand,1.0
+3,3,Fort Worth City Center,5,ondemand,1.0
+3,3,Dallas Executive Airport (RBD),3,ondemand,1.0
+3,4,Dallas Love Field Airport,5,ondemand,3.0
+3,4,Arlington Municipal Airport,6,ondemand,2.0
+3,4,Fort Worth City Center,5,ondemand,1.0
+3,4,Dallas Executive Airport (RBD),5,ondemand,2.0
+3,4,Denton Municipal Airport,5,ondemand,2.0
+3,4,McKinney National Airport,6,ondemand,1.0
+3,5,Dallas CBD,7,ondemand,1.0
+3,5,Dallas Love Field Airport,7,ondemand,2.0
+3,5,Arlington Municipal Airport,6,ondemand,1.0
+3,5,Fort Worth City Center,6,ondemand,2.0
+3,5,Mesquite Metro Airport,6,ondemand,1.0
+3,5,Dallas Executive Airport (RBD),7,ondemand,1.0
+3,5,McKinney National Airport,5,ondemand,1.0
+3,6,Dallas CBD,7,ondemand,2.0
+3,6,Dallas Love Field Airport,6,ondemand,6.0
+3,6,Arlington Municipal Airport,6,ondemand,1.0
+3,6,Fort Worth City Center,6,ondemand,2.0
+3,6,Dallas Executive Airport (RBD),6,ondemand,3.0
+3,6,Denton Municipal Airport,7,ondemand,2.0
+3,6,Fort Worth Meacham International Airport,6,ondemand,1.0
+3,6,McKinney National Airport,6,ondemand,3.0
+3,6,McKinney National Airport,7,ondemand,2.0
+3,7,Dallas CBD,8,ondemand,1.0
+3,7,Dallas Love Field Airport,7,ondemand,10.0
+3,7,Arlington Municipal Airport,7,ondemand,6.0
+3,7,Fort Worth City Center,8,ondemand,3.0
+3,7,Mesquite Metro Airport,7,ondemand,3.0
+3,7,Mesquite Metro Airport,9,ondemand,1.0
+3,7,Dallas Executive Airport (RBD),8,ondemand,3.0
+3,7,Denton Municipal Airport,9,ondemand,1.0
+3,7,Fort Worth Meacham International Airport,7,ondemand,1.0
+3,7,Fort Worth Meacham International Airport,8,ondemand,2.0
+3,7,McKinney National Airport,7,ondemand,1.0
+3,7,McKinney National Airport,8,ondemand,2.0
+3,8,Dallas CBD,8,ondemand,4.0
+3,8,Dallas CBD,9,ondemand,1.0
+3,8,Dallas CBD,10,ondemand,1.0
+3,8,Dallas Love Field Airport,9,ondemand,1.0
+3,8,Dallas Love Field Airport,10,ondemand,14.0
+3,8,Arlington Municipal Airport,8,ondemand,1.0
+3,8,Arlington Municipal Airport,9,ondemand,6.0
+3,8,Fort Worth City Center,8,ondemand,2.0
+3,8,Fort Worth City Center,10,ondemand,3.0
+3,8,Mesquite Metro Airport,10,ondemand,4.0
+3,8,Dallas Executive Airport (RBD),8,ondemand,1.0
+3,8,Dallas Executive Airport (RBD),9,ondemand,5.0
+3,8,Denton Municipal Airport,9,ondemand,1.0
+3,8,Denton Municipal Airport,10,ondemand,2.0
+3,8,Fort Worth Meacham International Airport,8,ondemand,6.0
+3,8,McKinney National Airport,8,ondemand,6.0
+3,9,Dallas CBD,10,ondemand,7.0
+3,9,Dallas Love Field Airport,9,ondemand,11.0
+3,9,Arlington Municipal Airport,9,ondemand,1.0
+3,9,Arlington Municipal Airport,11,ondemand,8.0
+3,9,Fort Worth City Center,9,ondemand,4.0
+3,9,Mesquite Metro Airport,9,ondemand,3.0
+3,9,Dallas Executive Airport (RBD),10,ondemand,4.0
+3,9,Denton Municipal Airport,11,ondemand,2.0
+3,9,Fort Worth Meacham International Airport,9,ondemand,5.0
+3,9,McKinney National Airport,11,ondemand,6.0
+3,10,Dallas CBD,11,ondemand,1.0
+3,10,Dallas CBD,12,ondemand,2.0
+3,10,Dallas Love Field Airport,10,ondemand,6.0
+3,10,Arlington Municipal Airport,12,ondemand,9.0
+3,10,Fort Worth City Center,10,ondemand,1.0
+3,10,Fort Worth City Center,11,ondemand,8.0
+3,10,Mesquite Metro Airport,12,ondemand,4.0
+3,10,Dallas Executive Airport (RBD),10,ondemand,3.0
+3,10,Dallas Executive Airport (RBD),12,ondemand,1.0
+3,10,Denton Municipal Airport,12,ondemand,3.0
+3,10,Fort Worth Meacham International Airport,10,ondemand,3.0
+3,10,Fort Worth Meacham International Airport,12,ondemand,1.0
+3,10,McKinney National Airport,10,ondemand,2.0
+3,10,McKinney National Airport,11,ondemand,3.0
+3,11,Dallas CBD,12,ondemand,1.0
+3,11,Dallas Love Field Airport,13,ondemand,9.0
+3,11,Arlington Municipal Airport,12,ondemand,3.0
+3,11,Arlington Municipal Airport,13,ondemand,7.0
+3,11,Fort Worth City Center,13,ondemand,5.0
+3,11,Mesquite Metro Airport,12,ondemand,2.0
+3,11,Dallas Executive Airport (RBD),13,ondemand,4.0
+3,11,Fort Worth Meacham International Airport,12,ondemand,4.0
+3,11,McKinney National Airport,13,ondemand,7.0
+3,12,Dallas CBD,12,ondemand,1.0
+3,12,Dallas CBD,13,ondemand,1.0
+3,12,Dallas Love Field Airport,13,ondemand,9.0
+3,12,Arlington Municipal Airport,13,ondemand,1.0
+3,12,Arlington Municipal Airport,14,ondemand,4.0
+3,12,Fort Worth City Center,14,ondemand,4.0
+3,12,Mesquite Metro Airport,14,ondemand,2.0
+3,12,Dallas Executive Airport (RBD),14,ondemand,4.0
+3,12,Denton Municipal Airport,13,ondemand,1.0
+3,12,Fort Worth Meacham International Airport,13,ondemand,1.0
+3,12,Fort Worth Meacham International Airport,14,ondemand,2.0
+3,13,Dallas CBD,14,ondemand,4.0
+3,13,Dallas Love Field Airport,14,ondemand,11.0
+3,13,Dallas Love Field Airport,15,ondemand,2.0
+3,13,Arlington Municipal Airport,14,ondemand,4.0
+3,13,Arlington Municipal Airport,15,ondemand,2.0
+3,13,Fort Worth City Center,14,ondemand,3.0
+3,13,Dallas Executive Airport (RBD),13,ondemand,1.0
+3,13,Dallas Executive Airport (RBD),15,ondemand,2.0
+3,13,McKinney National Airport,13,ondemand,1.0
+3,13,McKinney National Airport,14,ondemand,5.0
+3,14,Dallas CBD,15,ondemand,2.0
+3,14,Dallas Love Field Airport,15,ondemand,6.0
+3,14,Fort Worth City Center,15,ondemand,2.0
+3,14,Mesquite Metro Airport,14,ondemand,1.0
+3,14,Dallas Executive Airport (RBD),14,ondemand,2.0
+3,14,Dallas Executive Airport (RBD),16,ondemand,2.0
+3,14,Denton Municipal Airport,15,ondemand,1.0
+3,14,Fort Worth Meacham International Airport,16,ondemand,1.0
+3,14,McKinney National Airport,16,ondemand,2.0
+3,15,Dallas CBD,16,ondemand,3.0
+3,15,Dallas Love Field Airport,17,ondemand,3.0
+3,15,Arlington Municipal Airport,15,ondemand,1.0
+3,15,Fort Worth City Center,17,ondemand,1.0
+3,15,Mesquite Metro Airport,17,ondemand,1.0
+3,15,Dallas Executive Airport (RBD),17,ondemand,1.0
+3,15,Denton Municipal Airport,17,ondemand,2.0
+3,15,Fort Worth Meacham International Airport,15,ondemand,2.0
+3,15,Fort Worth Meacham International Airport,16,ondemand,1.0
+3,15,McKinney National Airport,16,ondemand,2.0
+3,16,Dallas CBD,18,ondemand,1.0
+3,16,Arlington Municipal Airport,18,ondemand,2.0
+3,16,Fort Worth City Center,17,ondemand,3.0
+3,16,Mesquite Metro Airport,17,ondemand,1.0
+3,16,Dallas Executive Airport (RBD),17,ondemand,1.0
+3,16,Fort Worth Meacham International Airport,18,ondemand,1.0
+3,16,McKinney National Airport,17,ondemand,1.0
+3,16,McKinney National Airport,18,ondemand,2.0
+3,17,Dallas Love Field Airport,19,ondemand,4.0
+3,17,Arlington Municipal Airport,17,ondemand,1.0
+3,17,Fort Worth City Center,19,ondemand,2.0
+3,17,Denton Municipal Airport,17,ondemand,1.0
+3,17,McKinney National Airport,17,ondemand,1.0
+3,18,Fort Worth City Center,19,ondemand,1.0
+3,18,McKinney National Airport,18,ondemand,1.0
+3,19,Dallas CBD,20,ondemand,1.0
+3,20,Dallas Love Field Airport,21,ondemand,1.0
+3,20,Denton Municipal Airport,22,ondemand,1.0
+3,21,Dallas CBD,23,ondemand,1.0
+3,21,Dallas Love Field Airport,22,ondemand,1.0
+3,22,Dallas CBD,23,ondemand,1.0
+3,22,Dallas Love Field Airport,22,ondemand,1.0
+3,22,Dallas Executive Airport (RBD),24,ondemand,1.0
+3,24,Dallas CBD,26,ondemand,1.0
+3,24,Fort Worth Meacham International Airport,25,ondemand,1.0
+3,24,McKinney National Airport,26,ondemand,1.0
+3,25,Dallas CBD,26,ondemand,1.0
+3,25,Dallas Love Field Airport,27,ondemand,3.0
+3,26,Dallas Love Field Airport,28,ondemand,1.0
+3,26,Dallas Executive Airport (RBD),26,ondemand,1.0
+3,27,Arlington Municipal Airport,29,ondemand,1.0
+3,27,Fort Worth Meacham International Airport,29,ondemand,1.0
+3,28,Dallas Love Field Airport,28,ondemand,1.0
+3,28,Dallas Love Field Airport,30,ondemand,1.0
+3,28,Denton Municipal Airport,30,ondemand,1.0
+3,28,McKinney National Airport,30,ondemand,1.0
+3,29,Dallas Love Field Airport,31,ondemand,1.0
+3,29,Arlington Municipal Airport,29,ondemand,1.0
+3,29,Fort Worth City Center,31,ondemand,1.0
+3,29,Fort Worth Meacham International Airport,29,ondemand,1.0
+3,30,Dallas Love Field Airport,30,ondemand,1.0
+3,30,Arlington Municipal Airport,32,ondemand,1.0
+3,30,Fort Worth City Center,31,ondemand,1.0
+3,30,Dallas Executive Airport (RBD),31,ondemand,1.0
+3,31,Dallas CBD,32,ondemand,1.0
+3,31,Dallas Love Field Airport,31,ondemand,2.0
+3,31,Dallas Love Field Airport,33,ondemand,2.0
+3,31,Arlington Municipal Airport,31,ondemand,3.0
+3,31,Fort Worth City Center,33,ondemand,1.0
+3,31,Mesquite Metro Airport,32,ondemand,2.0
+3,31,Dallas Executive Airport (RBD),31,ondemand,1.0
+3,31,Dallas Executive Airport (RBD),33,ondemand,1.0
+3,31,Denton Municipal Airport,33,ondemand,1.0
+3,31,McKinney National Airport,33,ondemand,1.0
+3,32,Dallas CBD,32,ondemand,1.0
+3,32,Dallas Love Field Airport,32,ondemand,4.0
+3,32,Arlington Municipal Airport,32,ondemand,2.0
+3,32,Arlington Municipal Airport,34,ondemand,3.0
+3,32,Fort Worth City Center,33,ondemand,2.0
+3,32,Fort Worth City Center,34,ondemand,1.0
+3,32,Mesquite Metro Airport,33,ondemand,3.0
+3,32,Fort Worth Meacham International Airport,33,ondemand,2.0
+3,32,Fort Worth Meacham International Airport,34,ondemand,1.0
+3,32,McKinney National Airport,34,ondemand,1.0
+3,33,Dallas CBD,35,ondemand,1.0
+3,33,Dallas Love Field Airport,34,ondemand,6.0
+3,33,Dallas Love Field Airport,35,ondemand,3.0
+3,33,Arlington Municipal Airport,35,ondemand,3.0
+3,33,Dallas Executive Airport (RBD),33,ondemand,1.0
+3,33,Denton Municipal Airport,33,ondemand,2.0
+3,33,Fort Worth Meacham International Airport,34,ondemand,1.0
+3,33,McKinney National Airport,33,ondemand,1.0
+3,34,Dallas CBD,36,ondemand,2.0
+3,34,Dallas Love Field Airport,35,ondemand,1.0
+3,34,Dallas Love Field Airport,36,ondemand,3.0
+3,34,Arlington Municipal Airport,35,ondemand,1.0
+3,34,Fort Worth City Center,36,ondemand,1.0
+3,35,Dallas CBD,37,ondemand,1.0
+3,35,Dallas Love Field Airport,35,ondemand,1.0
+3,35,Dallas Love Field Airport,37,ondemand,3.0
+3,35,Arlington Municipal Airport,37,ondemand,3.0
+3,35,Fort Worth City Center,35,ondemand,1.0
+3,35,Mesquite Metro Airport,35,ondemand,2.0
+3,35,Mesquite Metro Airport,37,ondemand,1.0
+3,35,Denton Municipal Airport,36,ondemand,1.0
+3,35,Fort Worth Meacham International Airport,35,ondemand,2.0
+3,35,Fort Worth Meacham International Airport,36,ondemand,1.0
+3,36,Dallas CBD,37,ondemand,1.0
+3,36,Dallas CBD,38,ondemand,3.0
+3,36,Dallas Love Field Airport,38,ondemand,8.0
+3,36,Arlington Municipal Airport,36,ondemand,1.0
+3,36,Arlington Municipal Airport,38,ondemand,1.0
+3,36,Fort Worth City Center,36,ondemand,3.0
+3,36,Mesquite Metro Airport,37,ondemand,1.0
+3,36,Dallas Executive Airport (RBD),36,ondemand,3.0
+3,36,Dallas Executive Airport (RBD),38,ondemand,1.0
+3,36,Denton Municipal Airport,36,ondemand,2.0
+3,36,Denton Municipal Airport,38,ondemand,2.0
+3,36,McKinney National Airport,36,ondemand,1.0
+3,37,Dallas CBD,37,ondemand,3.0
+3,37,Dallas Love Field Airport,37,ondemand,1.0
+3,37,Dallas Love Field Airport,39,ondemand,4.0
+3,37,Arlington Municipal Airport,37,ondemand,4.0
+3,37,Fort Worth City Center,39,ondemand,1.0
+3,37,Mesquite Metro Airport,38,ondemand,1.0
+3,37,Dallas Executive Airport (RBD),38,ondemand,1.0
+3,37,Denton Municipal Airport,39,ondemand,3.0
+3,37,Fort Worth Meacham International Airport,37,ondemand,2.0
+3,37,McKinney National Airport,37,ondemand,1.0
+3,38,Dallas CBD,38,ondemand,2.0
+3,38,Dallas CBD,39,ondemand,1.0
+3,38,Dallas Love Field Airport,39,ondemand,1.0
+3,38,Arlington Municipal Airport,40,ondemand,2.0
+3,38,Fort Worth City Center,38,ondemand,3.0
+3,38,Fort Worth City Center,40,ondemand,1.0
+3,38,Mesquite Metro Airport,38,ondemand,1.0
+3,38,Denton Municipal Airport,39,ondemand,1.0
+3,38,Fort Worth Meacham International Airport,38,ondemand,1.0
+3,38,McKinney National Airport,38,ondemand,3.0
+3,39,Dallas CBD,39,ondemand,1.0
+3,39,Dallas Love Field Airport,40,ondemand,4.0
+3,39,Dallas Love Field Airport,41,ondemand,2.0
+3,39,Arlington Municipal Airport,39,ondemand,2.0
+3,39,Arlington Municipal Airport,41,ondemand,2.0
+3,39,Fort Worth City Center,39,ondemand,1.0
+3,39,Mesquite Metro Airport,40,ondemand,1.0
+3,39,Dallas Executive Airport (RBD),39,ondemand,1.0
+3,39,Dallas Executive Airport (RBD),40,ondemand,4.0
+3,39,Denton Municipal Airport,40,ondemand,1.0
+3,39,Fort Worth Meacham International Airport,40,ondemand,2.0
+3,39,McKinney National Airport,39,ondemand,1.0
+3,39,McKinney National Airport,40,ondemand,2.0
+3,40,Dallas CBD,40,ondemand,2.0
+3,40,Dallas Love Field Airport,40,ondemand,4.0
+3,40,Arlington Municipal Airport,41,ondemand,1.0
+3,40,Arlington Municipal Airport,42,ondemand,1.0
+3,40,Mesquite Metro Airport,40,ondemand,4.0
+3,40,Mesquite Metro Airport,41,ondemand,1.0
+3,40,Dallas Executive Airport (RBD),42,ondemand,1.0
+3,40,Denton Municipal Airport,42,ondemand,3.0
+3,40,Fort Worth Meacham International Airport,40,ondemand,1.0
+3,40,Fort Worth Meacham International Airport,42,ondemand,4.0
+3,40,McKinney National Airport,41,ondemand,1.0
+3,41,Dallas CBD,41,ondemand,1.0
+3,41,Dallas Love Field Airport,41,ondemand,18.0
+3,41,Arlington Municipal Airport,43,ondemand,6.0
+3,41,Fort Worth City Center,42,ondemand,3.0
+3,41,Mesquite Metro Airport,41,ondemand,2.0
+3,41,Dallas Executive Airport (RBD),41,ondemand,5.0
+3,41,Denton Municipal Airport,41,ondemand,1.0
+3,41,Denton Municipal Airport,43,ondemand,2.0
+3,41,Fort Worth Meacham International Airport,41,ondemand,2.0
+3,41,Fort Worth Meacham International Airport,43,ondemand,2.0
+3,41,McKinney National Airport,43,ondemand,2.0
+3,42,Dallas CBD,42,ondemand,3.0
+3,42,Dallas CBD,43,ondemand,1.0
+3,42,Dallas CBD,44,ondemand,4.0
+3,42,Dallas Love Field Airport,42,ondemand,7.0
+3,42,Dallas Love Field Airport,44,ondemand,8.0
+3,42,Arlington Municipal Airport,42,ondemand,9.0
+3,42,Fort Worth City Center,42,ondemand,8.0
+3,42,Fort Worth City Center,43,ondemand,2.0
+3,42,Mesquite Metro Airport,42,ondemand,2.0
+3,42,Mesquite Metro Airport,44,ondemand,4.0
+3,42,Dallas Executive Airport (RBD),42,ondemand,2.0
+3,42,Dallas Executive Airport (RBD),44,ondemand,1.0
+3,42,Denton Municipal Airport,44,ondemand,3.0
+3,42,Fort Worth Meacham International Airport,43,ondemand,4.0
+3,42,Fort Worth Meacham International Airport,44,ondemand,1.0
+3,42,McKinney National Airport,42,ondemand,7.0
+3,42,McKinney National Airport,44,ondemand,5.0
+3,43,Dallas CBD,43,ondemand,7.0
+3,43,Dallas Love Field Airport,43,ondemand,5.0
+3,43,Dallas Love Field Airport,45,ondemand,9.0
+3,43,Arlington Municipal Airport,44,ondemand,3.0
+3,43,Arlington Municipal Airport,45,ondemand,12.0
+3,43,Fort Worth City Center,44,ondemand,2.0
+3,43,Fort Worth City Center,45,ondemand,4.0
+3,43,Mesquite Metro Airport,43,ondemand,2.0
+3,43,Dallas Executive Airport (RBD),43,ondemand,5.0
+3,43,Denton Municipal Airport,43,ondemand,1.0
+3,43,Denton Municipal Airport,45,ondemand,1.0
+3,43,Fort Worth Meacham International Airport,43,ondemand,3.0
+3,43,McKinney National Airport,44,ondemand,1.0
+3,43,McKinney National Airport,45,ondemand,2.0
+3,44,Dallas CBD,45,ondemand,1.0
+3,44,Dallas CBD,46,ondemand,4.0
+3,44,Dallas Love Field Airport,45,ondemand,3.0
+3,44,Dallas Love Field Airport,46,ondemand,3.0
+3,44,Arlington Municipal Airport,44,ondemand,1.0
+3,44,Arlington Municipal Airport,46,ondemand,3.0
+3,44,Fort Worth City Center,44,ondemand,1.0
+3,44,Fort Worth City Center,46,ondemand,3.0
+3,44,Mesquite Metro Airport,45,ondemand,1.0
+3,44,Mesquite Metro Airport,46,ondemand,3.0
+3,44,Dallas Executive Airport (RBD),45,ondemand,3.0
+3,44,Dallas Executive Airport (RBD),46,ondemand,4.0
+3,44,Fort Worth Meacham International Airport,46,ondemand,4.0
+3,44,McKinney National Airport,44,ondemand,2.0
+3,44,McKinney National Airport,46,ondemand,5.0
+3,45,Dallas CBD,45,ondemand,2.0
+3,45,Dallas Love Field Airport,46,ondemand,4.0
+3,45,Dallas Love Field Airport,47,ondemand,3.0
+3,45,Arlington Municipal Airport,47,ondemand,4.0
+3,45,Fort Worth City Center,45,ondemand,1.0
+3,45,Fort Worth City Center,47,ondemand,2.0
+3,45,Mesquite Metro Airport,45,ondemand,1.0
+3,45,Mesquite Metro Airport,47,ondemand,1.0
+3,45,Dallas Executive Airport (RBD),46,ondemand,1.0
+3,45,Fort Worth Meacham International Airport,45,ondemand,1.0
+3,45,Fort Worth Meacham International Airport,46,ondemand,1.0
+3,45,McKinney National Airport,46,ondemand,2.0
+3,46,Dallas Love Field Airport,47,ondemand,6.0
+3,46,Arlington Municipal Airport,48,ondemand,4.0
+3,46,Fort Worth City Center,48,ondemand,3.0
+3,46,Denton Municipal Airport,47,ondemand,2.0
+3,46,McKinney National Airport,47,ondemand,1.0
+3,47,Dallas Love Field Airport,48,ondemand,4.0
+3,47,Dallas Love Field Airport,49,ondemand,5.0
+3,47,Arlington Municipal Airport,48,ondemand,5.0
+3,47,Arlington Municipal Airport,49,ondemand,3.0
+3,47,Mesquite Metro Airport,47,ondemand,1.0
+3,47,Dallas Executive Airport (RBD),47,ondemand,2.0
+3,47,Denton Municipal Airport,47,ondemand,2.0
+3,47,Fort Worth Meacham International Airport,48,ondemand,1.0
+3,47,McKinney National Airport,47,ondemand,1.0
+3,47,McKinney National Airport,49,ondemand,1.0
+3,48,Dallas CBD,48,ondemand,1.0
+3,48,Dallas CBD,49,ondemand,3.0
+3,48,Dallas CBD,50,ondemand,2.0
+3,48,Dallas Love Field Airport,48,ondemand,4.0
+3,48,Arlington Municipal Airport,49,ondemand,6.0
+3,48,Fort Worth City Center,48,ondemand,3.0
+3,48,Fort Worth City Center,50,ondemand,1.0
+3,48,Mesquite Metro Airport,48,ondemand,1.0
+3,48,Dallas Executive Airport (RBD),48,ondemand,1.0
+3,48,Dallas Executive Airport (RBD),50,ondemand,1.0
+3,48,McKinney National Airport,48,ondemand,4.0
+3,48,McKinney National Airport,50,ondemand,2.0
+3,49,Dallas CBD,51,ondemand,3.0
+3,49,Dallas Love Field Airport,50,ondemand,6.0
+3,49,Dallas Love Field Airport,51,ondemand,2.0
+3,49,Arlington Municipal Airport,49,ondemand,4.0
+3,49,Arlington Municipal Airport,50,ondemand,1.0
+3,49,Arlington Municipal Airport,51,ondemand,2.0
+3,49,Fort Worth City Center,50,ondemand,2.0
+3,49,Mesquite Metro Airport,50,ondemand,2.0
+3,49,Dallas Executive Airport (RBD),50,ondemand,1.0
+3,49,Fort Worth Meacham International Airport,51,ondemand,3.0
+3,49,McKinney National Airport,51,ondemand,1.0
+3,50,Dallas CBD,50,ondemand,1.0
+3,50,Dallas CBD,51,ondemand,1.0
+3,50,Dallas CBD,52,ondemand,1.0
+3,50,Dallas Love Field Airport,52,ondemand,3.0
+3,50,Arlington Municipal Airport,50,ondemand,4.0
+3,50,Fort Worth City Center,52,ondemand,1.0
+3,50,Mesquite Metro Airport,52,ondemand,2.0
+3,50,Denton Municipal Airport,50,ondemand,1.0
+3,50,Fort Worth Meacham International Airport,52,ondemand,1.0
+3,50,McKinney National Airport,50,ondemand,1.0
+3,50,McKinney National Airport,51,ondemand,1.0
+3,51,Arlington Municipal Airport,51,ondemand,1.0
+3,51,Arlington Municipal Airport,53,ondemand,1.0
+3,51,Mesquite Metro Airport,52,ondemand,1.0
+3,52,Dallas CBD,52,ondemand,1.0
+3,52,Dallas Love Field Airport,54,ondemand,1.0
+3,52,Arlington Municipal Airport,54,ondemand,2.0
+3,52,Fort Worth Meacham International Airport,52,ondemand,2.0
+3,52,Fort Worth Meacham International Airport,53,ondemand,1.0
+3,52,McKinney National Airport,53,ondemand,1.0
+3,53,Arlington Municipal Airport,53,ondemand,2.0
+3,53,Fort Worth City Center,55,ondemand,2.0
+3,53,Fort Worth Meacham International Airport,55,ondemand,1.0
+3,55,Dallas CBD,56,ondemand,2.0
+3,55,Dallas Love Field Airport,56,ondemand,1.0
+3,55,Fort Worth Meacham International Airport,55,ondemand,1.0
+3,56,Dallas CBD,56,ondemand,1.0
+3,56,Arlington Municipal Airport,56,ondemand,1.0
+14,1,Dallas CBD,3,ondemand,1.0
+14,1,Dallas Love Field Airport,2,ondemand,2.0
+14,1,Mesquite Metro Airport,3,ondemand,1.0
+14,1,Denton Municipal Airport,3,ondemand,1.0
+14,1,Fort Worth Meacham International Airport,3,ondemand,1.0
+14,1,McKinney National Airport,3,ondemand,2.0
+14,2,Dallas Love Field Airport,3,ondemand,4.0
+14,2,Arlington Municipal Airport,3,ondemand,2.0
+14,3,Dallas CBD,3,ondemand,1.0
+14,3,Dallas CBD,5,ondemand,1.0
+14,3,Dallas Love Field Airport,4,ondemand,3.0
+14,3,Arlington Municipal Airport,3,ondemand,1.0
+14,3,Arlington Municipal Airport,4,ondemand,2.0
+14,3,Arlington Municipal Airport,5,ondemand,1.0
+14,3,Fort Worth City Center,3,ondemand,1.0
+14,3,Mesquite Metro Airport,5,ondemand,1.0
+14,3,Denton Municipal Airport,3,ondemand,2.0
+14,3,McKinney National Airport,5,ondemand,1.0
+14,4,Dallas CBD,6,ondemand,3.0
+14,4,Dallas Love Field Airport,5,ondemand,3.0
+14,4,Dallas Love Field Airport,6,ondemand,1.0
+14,4,Arlington Municipal Airport,5,ondemand,1.0
+14,4,Arlington Municipal Airport,6,ondemand,1.0
+14,4,Fort Worth City Center,6,ondemand,1.0
+14,4,Dallas Executive Airport (RBD),5,ondemand,1.0
+14,4,Fort Worth Meacham International Airport,6,ondemand,1.0
+14,4,McKinney National Airport,5,ondemand,1.0
+14,4,McKinney National Airport,6,ondemand,1.0
+14,5,Dallas CBD,7,ondemand,3.0
+14,5,Dallas Love Field Airport,6,ondemand,7.0
+14,5,Arlington Municipal Airport,6,ondemand,8.0
+14,5,Fort Worth City Center,6,ondemand,2.0
+14,5,Mesquite Metro Airport,5,ondemand,1.0
+14,5,Dallas Executive Airport (RBD),5,ondemand,2.0
+14,5,Dallas Executive Airport (RBD),7,ondemand,1.0
+14,5,Denton Municipal Airport,5,ondemand,2.0
+14,5,Fort Worth Meacham International Airport,5,ondemand,2.0
+14,5,Fort Worth Meacham International Airport,6,ondemand,1.0
+14,6,Dallas CBD,7,ondemand,3.0
+14,6,Dallas Love Field Airport,7,ondemand,10.0
+14,6,Arlington Municipal Airport,7,ondemand,10.0
+14,6,Fort Worth City Center,6,ondemand,3.0
+14,6,Mesquite Metro Airport,6,ondemand,2.0
+14,6,Dallas Executive Airport (RBD),6,ondemand,4.0
+14,6,Denton Municipal Airport,8,ondemand,2.0
+14,6,Fort Worth Meacham International Airport,7,ondemand,2.0
+14,6,Fort Worth Meacham International Airport,8,ondemand,2.0
+14,6,McKinney National Airport,6,ondemand,3.0
+14,7,Dallas CBD,8,ondemand,5.0
+14,7,Dallas Love Field Airport,8,ondemand,5.0
+14,7,Arlington Municipal Airport,8,ondemand,1.0
+14,7,Arlington Municipal Airport,9,ondemand,6.0
+14,7,Fort Worth City Center,9,ondemand,2.0
+14,7,Mesquite Metro Airport,7,ondemand,2.0
+14,7,Dallas Executive Airport (RBD),9,ondemand,5.0
+14,7,Denton Municipal Airport,7,ondemand,3.0
+14,7,Fort Worth Meacham International Airport,7,ondemand,2.0
+14,7,McKinney National Airport,7,ondemand,4.0
+14,7,McKinney National Airport,8,ondemand,1.0
+14,8,Dallas CBD,10,ondemand,3.0
+14,8,Dallas Love Field Airport,8,ondemand,3.0
+14,8,Dallas Love Field Airport,10,ondemand,7.0
+14,8,Arlington Municipal Airport,8,ondemand,5.0
+14,8,Fort Worth City Center,10,ondemand,1.0
+14,8,Mesquite Metro Airport,8,ondemand,2.0
+14,8,Mesquite Metro Airport,10,ondemand,4.0
+14,8,Dallas Executive Airport (RBD),10,ondemand,4.0
+14,8,Denton Municipal Airport,9,ondemand,1.0
+14,8,Fort Worth Meacham International Airport,8,ondemand,1.0
+14,8,Fort Worth Meacham International Airport,10,ondemand,4.0
+14,8,McKinney National Airport,8,ondemand,3.0
+14,9,Dallas CBD,11,ondemand,2.0
+14,9,Dallas Love Field Airport,9,ondemand,4.0
+14,9,Dallas Love Field Airport,10,ondemand,7.0
+14,9,Arlington Municipal Airport,9,ondemand,10.0
+14,9,Arlington Municipal Airport,11,ondemand,2.0
+14,9,Fort Worth City Center,11,ondemand,4.0
+14,9,Mesquite Metro Airport,9,ondemand,2.0
+14,9,Mesquite Metro Airport,11,ondemand,2.0
+14,9,Dallas Executive Airport (RBD),9,ondemand,1.0
+14,9,Dallas Executive Airport (RBD),10,ondemand,2.0
+14,9,Denton Municipal Airport,10,ondemand,3.0
+14,9,Fort Worth Meacham International Airport,11,ondemand,2.0
+14,9,McKinney National Airport,11,ondemand,2.0
+14,10,Dallas CBD,12,ondemand,3.0
+14,10,Dallas Love Field Airport,10,ondemand,10.0
+14,10,Arlington Municipal Airport,12,ondemand,7.0
+14,10,Fort Worth City Center,11,ondemand,3.0
+14,10,Mesquite Metro Airport,12,ondemand,1.0
+14,10,Dallas Executive Airport (RBD),11,ondemand,1.0
+14,10,Dallas Executive Airport (RBD),12,ondemand,1.0
+14,10,Fort Worth Meacham International Airport,11,ondemand,2.0
+14,10,McKinney National Airport,11,ondemand,5.0
+14,11,Dallas CBD,12,ondemand,1.0
+14,11,Dallas Love Field Airport,13,ondemand,6.0
+14,11,Arlington Municipal Airport,12,ondemand,4.0
+14,11,Fort Worth City Center,11,ondemand,2.0
+14,11,Fort Worth City Center,13,ondemand,1.0
+14,11,Mesquite Metro Airport,13,ondemand,3.0
+14,11,Dallas Executive Airport (RBD),12,ondemand,2.0
+14,11,Denton Municipal Airport,11,ondemand,2.0
+14,11,Fort Worth Meacham International Airport,13,ondemand,2.0
+14,11,McKinney National Airport,13,ondemand,3.0
+14,12,Dallas CBD,13,ondemand,1.0
+14,12,Dallas CBD,14,ondemand,2.0
+14,12,Dallas Love Field Airport,12,ondemand,6.0
+14,12,Dallas Love Field Airport,14,ondemand,1.0
+14,12,Arlington Municipal Airport,14,ondemand,5.0
+14,12,Fort Worth City Center,14,ondemand,3.0
+14,12,Mesquite Metro Airport,12,ondemand,1.0
+14,12,Dallas Executive Airport (RBD),13,ondemand,1.0
+14,12,Denton Municipal Airport,13,ondemand,1.0
+14,12,Fort Worth Meacham International Airport,12,ondemand,1.0
+14,12,McKinney National Airport,14,ondemand,1.0
+14,13,Dallas CBD,14,ondemand,1.0
+14,13,Dallas Love Field Airport,13,ondemand,2.0
+14,13,Dallas Love Field Airport,15,ondemand,5.0
+14,13,Arlington Municipal Airport,14,ondemand,3.0
+14,13,Fort Worth City Center,14,ondemand,2.0
+14,13,Fort Worth City Center,15,ondemand,1.0
+14,13,Mesquite Metro Airport,14,ondemand,2.0
+14,13,Mesquite Metro Airport,15,ondemand,1.0
+14,13,Denton Municipal Airport,13,ondemand,2.0
+14,13,Denton Municipal Airport,15,ondemand,2.0
+14,13,Fort Worth Meacham International Airport,15,ondemand,4.0
+14,13,McKinney National Airport,15,ondemand,1.0
+14,14,Dallas CBD,16,ondemand,3.0
+14,14,Dallas Love Field Airport,16,ondemand,5.0
+14,14,Arlington Municipal Airport,15,ondemand,2.0
+14,14,Fort Worth City Center,16,ondemand,1.0
+14,14,Mesquite Metro Airport,15,ondemand,1.0
+14,14,Dallas Executive Airport (RBD),14,ondemand,1.0
+14,14,Fort Worth Meacham International Airport,16,ondemand,1.0
+14,14,McKinney National Airport,14,ondemand,1.0
+14,15,Dallas Love Field Airport,17,ondemand,3.0
+14,15,Arlington Municipal Airport,15,ondemand,1.0
+14,15,Fort Worth City Center,17,ondemand,2.0
+14,15,Dallas Executive Airport (RBD),15,ondemand,1.0
+14,15,McKinney National Airport,15,ondemand,1.0
+14,16,Dallas Love Field Airport,18,ondemand,3.0
+14,16,Arlington Municipal Airport,17,ondemand,1.0
+14,16,Arlington Municipal Airport,18,ondemand,2.0
+14,16,Mesquite Metro Airport,17,ondemand,1.0
+14,16,Dallas Executive Airport (RBD),17,ondemand,1.0
+14,16,Denton Municipal Airport,18,ondemand,2.0
+14,16,Fort Worth Meacham International Airport,16,ondemand,1.0
+14,16,McKinney National Airport,18,ondemand,1.0
+14,17,Arlington Municipal Airport,17,ondemand,1.0
+14,17,Fort Worth City Center,17,ondemand,1.0
+14,17,Fort Worth Meacham International Airport,18,ondemand,1.0
+14,18,Dallas CBD,18,ondemand,1.0
+14,18,Arlington Municipal Airport,19,ondemand,2.0
+14,18,Mesquite Metro Airport,20,ondemand,1.0
+14,18,Fort Worth Meacham International Airport,18,ondemand,1.0
+14,18,McKinney National Airport,18,ondemand,1.0
+14,19,Arlington Municipal Airport,19,ondemand,1.0
+14,19,Arlington Municipal Airport,21,ondemand,1.0
+14,19,Mesquite Metro Airport,20,ondemand,2.0
+14,20,Dallas Love Field Airport,21,ondemand,2.0
+14,20,Arlington Municipal Airport,21,ondemand,2.0
+14,20,Fort Worth City Center,22,ondemand,1.0
+14,21,Dallas CBD,23,ondemand,1.0
+14,21,Arlington Municipal Airport,23,ondemand,1.0
+14,22,Dallas CBD,23,ondemand,1.0
+14,22,Fort Worth City Center,22,ondemand,1.0
+14,23,Dallas Love Field Airport,25,ondemand,1.0
+14,23,Arlington Municipal Airport,23,ondemand,1.0
+14,23,Fort Worth City Center,25,ondemand,1.0
+14,23,Dallas Executive Airport (RBD),24,ondemand,1.0
+14,24,Dallas CBD,25,ondemand,1.0
+14,24,Fort Worth City Center,25,ondemand,1.0
+14,24,Dallas Executive Airport (RBD),24,ondemand,1.0
+14,25,Dallas Love Field Airport,25,ondemand,2.0
+14,25,Fort Worth Meacham International Airport,25,ondemand,1.0
+14,26,Dallas Love Field Airport,27,ondemand,1.0
+14,27,Dallas Love Field Airport,27,ondemand,1.0
+14,27,Dallas Executive Airport (RBD),28,ondemand,1.0
+14,27,McKinney National Airport,27,ondemand,1.0
+14,28,Dallas CBD,29,ondemand,1.0
+14,28,Dallas Love Field Airport,30,ondemand,1.0
+14,28,Dallas Executive Airport (RBD),28,ondemand,3.0
+14,29,Fort Worth City Center,31,ondemand,1.0
+14,29,Dallas Executive Airport (RBD),31,ondemand,1.0
+14,30,Dallas Love Field Airport,31,ondemand,1.0
+14,30,Mesquite Metro Airport,32,ondemand,1.0
+14,30,McKinney National Airport,30,ondemand,1.0
+14,31,Dallas CBD,32,ondemand,1.0
+14,31,Dallas Love Field Airport,31,ondemand,1.0
+14,31,Fort Worth City Center,31,ondemand,1.0
+14,31,Fort Worth City Center,33,ondemand,1.0
+14,31,Fort Worth Meacham International Airport,33,ondemand,1.0
+14,31,McKinney National Airport,33,ondemand,2.0
+14,32,Dallas CBD,32,ondemand,1.0
+14,32,Dallas Love Field Airport,32,ondemand,1.0
+14,32,Dallas Love Field Airport,34,ondemand,5.0
+14,32,Arlington Municipal Airport,32,ondemand,1.0
+14,32,Fort Worth City Center,33,ondemand,3.0
+14,32,Mesquite Metro Airport,32,ondemand,1.0
+14,32,Fort Worth Meacham International Airport,33,ondemand,1.0
+14,32,McKinney National Airport,33,ondemand,1.0
+14,33,Dallas Love Field Airport,33,ondemand,5.0
+14,33,Arlington Municipal Airport,34,ondemand,1.0
+14,33,Fort Worth City Center,33,ondemand,3.0
+14,33,Fort Worth City Center,34,ondemand,1.0
+14,33,Mesquite Metro Airport,35,ondemand,1.0
+14,33,Dallas Executive Airport (RBD),33,ondemand,1.0
+14,33,McKinney National Airport,34,ondemand,2.0
+14,34,Dallas CBD,35,ondemand,1.0
+14,34,Dallas Love Field Airport,34,ondemand,3.0
+14,34,Dallas Love Field Airport,35,ondemand,2.0
+14,34,Fort Worth City Center,34,ondemand,2.0
+14,34,Dallas Executive Airport (RBD),34,ondemand,2.0
+14,34,Fort Worth Meacham International Airport,34,ondemand,1.0
+14,34,McKinney National Airport,36,ondemand,1.0
+14,35,Dallas Love Field Airport,36,ondemand,1.0
+14,35,Arlington Municipal Airport,36,ondemand,1.0
+14,35,Fort Worth City Center,35,ondemand,4.0
+14,35,Mesquite Metro Airport,36,ondemand,1.0
+14,35,Dallas Executive Airport (RBD),35,ondemand,2.0
+14,35,Dallas Executive Airport (RBD),36,ondemand,1.0
+14,35,Denton Municipal Airport,36,ondemand,1.0
+14,35,Fort Worth Meacham International Airport,35,ondemand,2.0
+14,35,McKinney National Airport,36,ondemand,1.0
+14,36,Dallas CBD,36,ondemand,2.0
+14,36,Dallas Love Field Airport,36,ondemand,2.0
+14,36,Dallas Love Field Airport,37,ondemand,2.0
+14,36,Arlington Municipal Airport,37,ondemand,1.0
+14,36,Fort Worth City Center,36,ondemand,4.0
+14,36,Mesquite Metro Airport,36,ondemand,3.0
+14,36,Mesquite Metro Airport,37,ondemand,1.0
+14,36,Dallas Executive Airport (RBD),36,ondemand,2.0
+14,36,Fort Worth Meacham International Airport,36,ondemand,6.0
+14,36,McKinney National Airport,36,ondemand,1.0
+14,37,Dallas CBD,37,ondemand,5.0
+14,37,Dallas Love Field Airport,37,ondemand,8.0
+14,37,Arlington Municipal Airport,37,ondemand,3.0
+14,37,Fort Worth City Center,37,ondemand,3.0
+14,37,Mesquite Metro Airport,37,ondemand,1.0
+14,37,Dallas Executive Airport (RBD),37,ondemand,9.0
+14,37,Denton Municipal Airport,38,ondemand,1.0
+14,37,Fort Worth Meacham International Airport,37,ondemand,2.0
+14,37,Fort Worth Meacham International Airport,38,ondemand,1.0
+14,37,McKinney National Airport,37,ondemand,6.0
+14,37,McKinney National Airport,38,ondemand,1.0
+14,38,Dallas CBD,38,ondemand,5.0
+14,38,Dallas CBD,39,ondemand,1.0
+14,38,Dallas Love Field Airport,38,ondemand,9.0
+14,38,Dallas Love Field Airport,39,ondemand,7.0
+14,38,Arlington Municipal Airport,38,ondemand,8.0
+14,38,Arlington Municipal Airport,39,ondemand,4.0
+14,38,Fort Worth City Center,38,ondemand,9.0
+14,38,Mesquite Metro Airport,38,ondemand,6.0
+14,38,Mesquite Metro Airport,40,ondemand,1.0
+14,38,Dallas Executive Airport (RBD),38,ondemand,4.0
+14,38,Dallas Executive Airport (RBD),39,ondemand,3.0
+14,38,Denton Municipal Airport,38,ondemand,1.0
+14,38,McKinney National Airport,39,ondemand,1.0
+14,38,McKinney National Airport,40,ondemand,3.0
+14,39,Dallas CBD,39,ondemand,3.0
+14,39,Dallas CBD,40,ondemand,3.0
+14,39,Dallas CBD,41,ondemand,1.0
+14,39,Dallas Love Field Airport,39,ondemand,5.0
+14,39,Dallas Love Field Airport,40,ondemand,3.0
+14,39,Dallas Love Field Airport,41,ondemand,14.0
+14,39,Arlington Municipal Airport,39,ondemand,4.0
+14,39,Arlington Municipal Airport,40,ondemand,4.0
+14,39,Fort Worth City Center,39,ondemand,8.0
+14,39,Mesquite Metro Airport,40,ondemand,6.0
+14,39,Dallas Executive Airport (RBD),39,ondemand,6.0
+14,39,Dallas Executive Airport (RBD),40,ondemand,4.0
+14,39,Denton Municipal Airport,39,ondemand,3.0
+14,39,Denton Municipal Airport,41,ondemand,1.0
+14,39,Fort Worth Meacham International Airport,40,ondemand,5.0
+14,39,Fort Worth Meacham International Airport,41,ondemand,1.0
+14,39,McKinney National Airport,40,ondemand,2.0
+14,40,Dallas CBD,42,ondemand,3.0
+14,40,Dallas Love Field Airport,40,ondemand,13.0
+14,40,Dallas Love Field Airport,41,ondemand,2.0
+14,40,Dallas Love Field Airport,42,ondemand,1.0
+14,40,Arlington Municipal Airport,42,ondemand,10.0
+14,40,Fort Worth City Center,41,ondemand,1.0
+14,40,Fort Worth City Center,42,ondemand,9.0
+14,40,Mesquite Metro Airport,40,ondemand,1.0
+14,40,Mesquite Metro Airport,42,ondemand,2.0
+14,40,Dallas Executive Airport (RBD),40,ondemand,1.0
+14,40,Dallas Executive Airport (RBD),41,ondemand,4.0
+14,40,Dallas Executive Airport (RBD),42,ondemand,1.0
+14,40,Denton Municipal Airport,40,ondemand,2.0
+14,40,Denton Municipal Airport,42,ondemand,1.0
+14,40,Fort Worth Meacham International Airport,42,ondemand,4.0
+14,40,McKinney National Airport,41,ondemand,1.0
+14,40,McKinney National Airport,42,ondemand,5.0
+14,41,Dallas CBD,43,ondemand,2.0
+14,41,Dallas Love Field Airport,42,ondemand,6.0
+14,41,Dallas Love Field Airport,43,ondemand,2.0
+14,41,Arlington Municipal Airport,41,ondemand,4.0
+14,41,Arlington Municipal Airport,42,ondemand,1.0
+14,41,Fort Worth City Center,42,ondemand,3.0
+14,41,Fort Worth City Center,43,ondemand,4.0
+14,41,Mesquite Metro Airport,43,ondemand,4.0
+14,41,Dallas Executive Airport (RBD),41,ondemand,1.0
+14,41,Dallas Executive Airport (RBD),43,ondemand,4.0
+14,41,Denton Municipal Airport,42,ondemand,3.0
+14,41,Fort Worth Meacham International Airport,43,ondemand,5.0
+14,41,McKinney National Airport,43,ondemand,3.0
+14,42,Dallas CBD,42,ondemand,4.0
+14,42,Dallas CBD,43,ondemand,3.0
+14,42,Dallas CBD,44,ondemand,1.0
+14,42,Dallas Love Field Airport,43,ondemand,2.0
+14,42,Dallas Love Field Airport,44,ondemand,2.0
+14,42,Arlington Municipal Airport,44,ondemand,6.0
+14,42,Fort Worth City Center,44,ondemand,2.0
+14,42,Mesquite Metro Airport,42,ondemand,1.0
+14,42,Mesquite Metro Airport,44,ondemand,2.0
+14,42,Dallas Executive Airport (RBD),44,ondemand,4.0
+14,42,Denton Municipal Airport,44,ondemand,3.0
+14,42,Fort Worth Meacham International Airport,44,ondemand,2.0
+14,42,McKinney National Airport,44,ondemand,6.0
+14,43,Dallas CBD,44,ondemand,2.0
+14,43,Dallas CBD,45,ondemand,7.0
+14,43,Dallas Love Field Airport,44,ondemand,11.0
+14,43,Dallas Love Field Airport,45,ondemand,2.0
+14,43,Arlington Municipal Airport,45,ondemand,8.0
+14,43,Fort Worth City Center,45,ondemand,6.0
+14,43,Mesquite Metro Airport,45,ondemand,2.0
+14,43,Dallas Executive Airport (RBD),45,ondemand,6.0
+14,43,Denton Municipal Airport,43,ondemand,1.0
+14,43,Fort Worth Meacham International Airport,43,ondemand,1.0
+14,43,Fort Worth Meacham International Airport,44,ondemand,2.0
+14,43,Fort Worth Meacham International Airport,45,ondemand,1.0
+14,43,McKinney National Airport,44,ondemand,7.0
+14,43,McKinney National Airport,45,ondemand,1.0
+14,44,Dallas CBD,45,ondemand,2.0
+14,44,Dallas CBD,46,ondemand,2.0
+14,44,Dallas Love Field Airport,45,ondemand,2.0
+14,44,Dallas Love Field Airport,46,ondemand,13.0
+14,44,Arlington Municipal Airport,46,ondemand,3.0
+14,44,Fort Worth City Center,46,ondemand,6.0
+14,44,Mesquite Metro Airport,46,ondemand,2.0
+14,44,Dallas Executive Airport (RBD),46,ondemand,4.0
+14,44,Denton Municipal Airport,45,ondemand,1.0
+14,44,Denton Municipal Airport,46,ondemand,4.0
+14,44,Fort Worth Meacham International Airport,46,ondemand,5.0
+14,44,McKinney National Airport,45,ondemand,2.0
+14,44,McKinney National Airport,46,ondemand,2.0
+14,45,Dallas CBD,47,ondemand,1.0
+14,45,Dallas Love Field Airport,47,ondemand,13.0
+14,45,Arlington Municipal Airport,46,ondemand,1.0
+14,45,Arlington Municipal Airport,47,ondemand,3.0
+14,45,Fort Worth City Center,47,ondemand,4.0
+14,45,Mesquite Metro Airport,47,ondemand,3.0
+14,45,Dallas Executive Airport (RBD),46,ondemand,1.0
+14,45,Dallas Executive Airport (RBD),47,ondemand,3.0
+14,45,Denton Municipal Airport,47,ondemand,1.0
+14,45,Fort Worth Meacham International Airport,46,ondemand,1.0
+14,45,Fort Worth Meacham International Airport,47,ondemand,1.0
+14,45,McKinney National Airport,47,ondemand,1.0
+14,46,Dallas Love Field Airport,47,ondemand,1.0
+14,46,Dallas Love Field Airport,48,ondemand,4.0
+14,46,Arlington Municipal Airport,48,ondemand,1.0
+14,46,Fort Worth City Center,48,ondemand,3.0
+14,46,Dallas Executive Airport (RBD),47,ondemand,1.0
+14,46,Dallas Executive Airport (RBD),48,ondemand,2.0
+14,46,Denton Municipal Airport,48,ondemand,2.0
+14,47,Dallas CBD,48,ondemand,1.0
+14,47,Dallas Love Field Airport,49,ondemand,3.0
+14,47,Arlington Municipal Airport,48,ondemand,1.0
+14,47,Arlington Municipal Airport,49,ondemand,1.0
+14,47,Fort Worth City Center,48,ondemand,1.0
+14,47,Mesquite Metro Airport,47,ondemand,1.0
+14,48,Dallas CBD,48,ondemand,1.0
+14,48,Dallas Love Field Airport,49,ondemand,2.0
+14,48,Dallas Love Field Airport,50,ondemand,2.0
+14,48,Arlington Municipal Airport,49,ondemand,2.0
+14,48,Arlington Municipal Airport,50,ondemand,1.0
+14,48,Fort Worth City Center,48,ondemand,1.0
+14,48,Fort Worth City Center,50,ondemand,1.0
+14,48,Dallas Executive Airport (RBD),48,ondemand,2.0
+14,48,Denton Municipal Airport,50,ondemand,1.0
+14,49,Dallas CBD,49,ondemand,1.0
+14,49,Dallas Love Field Airport,51,ondemand,1.0
+14,49,Arlington Municipal Airport,50,ondemand,3.0
+14,49,Arlington Municipal Airport,51,ondemand,1.0
+14,49,Mesquite Metro Airport,50,ondemand,1.0
+14,49,Dallas Executive Airport (RBD),50,ondemand,1.0
+14,49,Fort Worth Meacham International Airport,51,ondemand,1.0
+14,49,McKinney National Airport,51,ondemand,1.0
+14,50,Dallas CBD,52,ondemand,1.0
+14,50,Dallas Love Field Airport,52,ondemand,1.0
+14,50,Mesquite Metro Airport,52,ondemand,1.0
+14,50,Denton Municipal Airport,50,ondemand,1.0
+14,51,Arlington Municipal Airport,51,ondemand,1.0
+14,51,Arlington Municipal Airport,53,ondemand,1.0
+14,51,Mesquite Metro Airport,52,ondemand,1.0
+14,51,McKinney National Airport,53,ondemand,1.0
+14,52,Dallas CBD,52,ondemand,2.0
+14,52,Dallas Love Field Airport,52,ondemand,1.0
+14,52,Dallas Love Field Airport,54,ondemand,1.0
+14,52,Mesquite Metro Airport,54,ondemand,1.0
+14,52,Dallas Executive Airport (RBD),53,ondemand,1.0
+14,53,McKinney National Airport,53,ondemand,2.0
+14,54,Dallas Love Field Airport,56,ondemand,1.0
+14,54,Arlington Municipal Airport,56,ondemand,1.0
+14,54,Mesquite Metro Airport,54,ondemand,1.0
+14,54,Dallas Executive Airport (RBD),56,ondemand,1.0
+14,55,Denton Municipal Airport,55,ondemand,1.0
+14,55,McKinney National Airport,56,ondemand,3.0
+14,56,Dallas Love Field Airport,56,ondemand,1.0
+14,56,Arlington Municipal Airport,56,ondemand,1.0
+14,56,Dallas Executive Airport (RBD),56,ondemand,2.0
+14,56,McKinney National Airport,56,ondemand,1.0
+27,1,Dallas CBD,3,ondemand,1.0
+27,1,Dallas Love Field Airport,3,ondemand,1.0
+27,1,Arlington Municipal Airport,3,ondemand,1.0
+27,1,Mesquite Metro Airport,3,ondemand,1.0
+27,1,Dallas Executive Airport (RBD),3,ondemand,1.0
+27,2,Dallas Love Field Airport,2,ondemand,1.0
+27,2,Arlington Municipal Airport,3,ondemand,1.0
+27,2,Arlington Municipal Airport,4,ondemand,2.0
+27,2,Fort Worth City Center,3,ondemand,1.0
+27,2,Fort Worth City Center,4,ondemand,4.0
+27,2,Mesquite Metro Airport,3,ondemand,2.0
+27,2,Dallas Executive Airport (RBD),3,ondemand,2.0
+27,2,Dallas Executive Airport (RBD),4,ondemand,1.0
+27,2,Denton Municipal Airport,4,ondemand,4.0
+27,2,McKinney National Airport,3,ondemand,1.0
+27,3,Dallas CBD,5,ondemand,3.0
+27,3,Dallas Love Field Airport,3,ondemand,3.0
+27,3,Arlington Municipal Airport,4,ondemand,1.0
+27,3,Arlington Municipal Airport,5,ondemand,1.0
+27,3,Fort Worth City Center,3,ondemand,1.0
+27,3,Fort Worth City Center,5,ondemand,1.0
+27,3,Mesquite Metro Airport,5,ondemand,1.0
+27,3,Dallas Executive Airport (RBD),4,ondemand,1.0
+27,3,Denton Municipal Airport,5,ondemand,1.0
+27,3,Fort Worth Meacham International Airport,3,ondemand,1.0
+27,3,Fort Worth Meacham International Airport,5,ondemand,1.0
+27,3,McKinney National Airport,5,ondemand,1.0
+27,4,Dallas CBD,6,ondemand,1.0
+27,4,Dallas Love Field Airport,5,ondemand,2.0
+27,4,Dallas Love Field Airport,6,ondemand,4.0
+27,4,Arlington Municipal Airport,6,ondemand,4.0
+27,4,Fort Worth City Center,6,ondemand,5.0
+27,4,Mesquite Metro Airport,6,ondemand,2.0
+27,4,Dallas Executive Airport (RBD),6,ondemand,1.0
+27,4,Denton Municipal Airport,5,ondemand,1.0
+27,4,Fort Worth Meacham International Airport,5,ondemand,3.0
+27,4,Fort Worth Meacham International Airport,6,ondemand,1.0
+27,4,McKinney National Airport,5,ondemand,3.0
+27,5,Dallas CBD,6,ondemand,1.0
+27,5,Dallas CBD,7,ondemand,1.0
+27,5,Dallas Love Field Airport,5,ondemand,6.0
+27,5,Arlington Municipal Airport,6,ondemand,2.0
+27,5,Fort Worth City Center,7,ondemand,1.0
+27,5,Mesquite Metro Airport,5,ondemand,1.0
+27,5,Dallas Executive Airport (RBD),5,ondemand,2.0
+27,5,Fort Worth Meacham International Airport,6,ondemand,1.0
+27,5,McKinney National Airport,6,ondemand,1.0
+27,5,McKinney National Airport,7,ondemand,1.0
+27,6,Dallas CBD,7,ondemand,2.0
+27,6,Dallas CBD,8,ondemand,1.0
+27,6,Dallas Love Field Airport,6,ondemand,5.0
+27,6,Arlington Municipal Airport,8,ondemand,3.0
+27,6,Fort Worth City Center,6,ondemand,1.0
+27,6,Mesquite Metro Airport,6,ondemand,1.0
+27,6,Mesquite Metro Airport,8,ondemand,1.0
+27,6,Dallas Executive Airport (RBD),6,ondemand,3.0
+27,6,Denton Municipal Airport,8,ondemand,1.0
+27,6,McKinney National Airport,7,ondemand,1.0
+27,7,Dallas CBD,8,ondemand,2.0
+27,7,Dallas Love Field Airport,7,ondemand,3.0
+27,7,Arlington Municipal Airport,7,ondemand,1.0
+27,7,Fort Worth City Center,9,ondemand,1.0
+27,7,Dallas Executive Airport (RBD),9,ondemand,2.0
+27,7,Denton Municipal Airport,7,ondemand,1.0
+27,7,Fort Worth Meacham International Airport,7,ondemand,1.0
+27,7,Fort Worth Meacham International Airport,9,ondemand,1.0
+27,7,McKinney National Airport,7,ondemand,2.0
+27,8,Dallas Love Field Airport,10,ondemand,8.0
+27,8,Arlington Municipal Airport,9,ondemand,3.0
+27,8,Fort Worth City Center,8,ondemand,3.0
+27,8,Dallas Executive Airport (RBD),9,ondemand,1.0
+27,8,Denton Municipal Airport,8,ondemand,2.0
+27,8,Fort Worth Meacham International Airport,9,ondemand,1.0
+27,8,McKinney National Airport,10,ondemand,1.0
+27,9,Dallas Love Field Airport,9,ondemand,4.0
+27,9,Arlington Municipal Airport,9,ondemand,2.0
+27,9,Arlington Municipal Airport,11,ondemand,1.0
+27,9,Fort Worth City Center,11,ondemand,2.0
+27,9,Mesquite Metro Airport,9,ondemand,4.0
+27,9,Mesquite Metro Airport,10,ondemand,1.0
+27,9,Dallas Executive Airport (RBD),10,ondemand,2.0
+27,9,Denton Municipal Airport,11,ondemand,1.0
+27,9,Fort Worth Meacham International Airport,9,ondemand,1.0
+27,9,McKinney National Airport,10,ondemand,2.0
+27,10,Dallas CBD,10,ondemand,3.0
+27,10,Dallas Love Field Airport,12,ondemand,3.0
+27,10,Arlington Municipal Airport,12,ondemand,2.0
+27,10,Fort Worth City Center,11,ondemand,3.0
+27,10,Mesquite Metro Airport,12,ondemand,1.0
+27,10,Dallas Executive Airport (RBD),10,ondemand,1.0
+27,10,Dallas Executive Airport (RBD),11,ondemand,2.0
+27,10,Denton Municipal Airport,10,ondemand,2.0
+27,10,Fort Worth Meacham International Airport,10,ondemand,2.0
+27,10,Fort Worth Meacham International Airport,11,ondemand,3.0
+27,10,McKinney National Airport,11,ondemand,3.0
+27,11,Dallas CBD,11,ondemand,2.0
+27,11,Dallas Love Field Airport,13,ondemand,6.0
+27,11,Arlington Municipal Airport,12,ondemand,4.0
+27,11,Fort Worth City Center,11,ondemand,3.0
+27,11,Fort Worth City Center,13,ondemand,1.0
+27,11,Mesquite Metro Airport,11,ondemand,3.0
+27,11,Dallas Executive Airport (RBD),12,ondemand,4.0
+27,11,Denton Municipal Airport,11,ondemand,1.0
+27,11,Denton Municipal Airport,12,ondemand,4.0
+27,11,Fort Worth Meacham International Airport,12,ondemand,5.0
+27,11,McKinney National Airport,13,ondemand,3.0
+27,12,Dallas CBD,12,ondemand,2.0
+27,12,Dallas CBD,14,ondemand,2.0
+27,12,Dallas Love Field Airport,13,ondemand,12.0
+27,12,Arlington Municipal Airport,14,ondemand,2.0
+27,12,Fort Worth City Center,13,ondemand,2.0
+27,12,Fort Worth City Center,14,ondemand,1.0
+27,12,Mesquite Metro Airport,12,ondemand,5.0
+27,12,Dallas Executive Airport (RBD),13,ondemand,1.0
+27,12,McKinney National Airport,13,ondemand,3.0
+27,13,Dallas CBD,13,ondemand,3.0
+27,13,Dallas Love Field Airport,14,ondemand,4.0
+27,13,Arlington Municipal Airport,13,ondemand,1.0
+27,13,Fort Worth City Center,14,ondemand,5.0
+27,13,Mesquite Metro Airport,13,ondemand,2.0
+27,13,Dallas Executive Airport (RBD),13,ondemand,1.0
+27,13,Denton Municipal Airport,15,ondemand,1.0
+27,13,Fort Worth Meacham International Airport,15,ondemand,2.0
+27,14,Dallas CBD,14,ondemand,1.0
+27,14,Dallas CBD,16,ondemand,1.0
+27,14,Dallas Love Field Airport,14,ondemand,4.0
+27,14,Dallas Love Field Airport,15,ondemand,1.0
+27,14,Dallas Love Field Airport,16,ondemand,1.0
+27,14,Arlington Municipal Airport,14,ondemand,4.0
+27,14,Fort Worth City Center,15,ondemand,4.0
+27,14,Fort Worth City Center,16,ondemand,1.0
+27,14,Mesquite Metro Airport,15,ondemand,1.0
+27,14,Dallas Executive Airport (RBD),14,ondemand,3.0
+27,14,Fort Worth Meacham International Airport,16,ondemand,1.0
+27,15,Dallas CBD,16,ondemand,1.0
+27,15,Dallas Love Field Airport,16,ondemand,5.0
+27,15,Arlington Municipal Airport,15,ondemand,2.0
+27,15,Arlington Municipal Airport,17,ondemand,3.0
+27,15,Fort Worth City Center,16,ondemand,1.0
+27,15,Fort Worth City Center,17,ondemand,2.0
+27,15,Denton Municipal Airport,17,ondemand,1.0
+27,15,Fort Worth Meacham International Airport,16,ondemand,1.0
+27,16,Arlington Municipal Airport,17,ondemand,1.0
+27,16,Mesquite Metro Airport,17,ondemand,1.0
+27,16,Dallas Executive Airport (RBD),17,ondemand,1.0
+27,16,Denton Municipal Airport,17,ondemand,1.0
+27,16,Fort Worth Meacham International Airport,18,ondemand,1.0
+27,16,McKinney National Airport,18,ondemand,1.0
+27,17,Dallas CBD,18,ondemand,1.0
+27,17,Dallas Love Field Airport,18,ondemand,2.0
+27,17,Arlington Municipal Airport,18,ondemand,1.0
+27,17,McKinney National Airport,18,ondemand,1.0
+27,18,Fort Worth Meacham International Airport,18,ondemand,1.0
+27,19,Dallas Love Field Airport,19,ondemand,2.0
+27,20,Dallas Love Field Airport,22,ondemand,2.0
+27,21,Dallas Love Field Airport,21,ondemand,3.0
+27,21,Arlington Municipal Airport,22,ondemand,1.0
+27,21,Dallas Executive Airport (RBD),21,ondemand,1.0
+27,21,Denton Municipal Airport,23,ondemand,1.0
+27,22,Dallas Love Field Airport,22,ondemand,1.0
+27,23,Denton Municipal Airport,23,ondemand,1.0
+27,24,Dallas CBD,25,ondemand,1.0
+27,24,McKinney National Airport,25,ondemand,1.0
+27,25,Dallas Executive Airport (RBD),27,ondemand,1.0
+27,25,McKinney National Airport,25,ondemand,1.0
+27,26,Dallas Love Field Airport,27,ondemand,1.0
+27,26,Mesquite Metro Airport,27,ondemand,2.0
+27,26,Dallas Executive Airport (RBD),27,ondemand,1.0
+27,26,Fort Worth Meacham International Airport,27,ondemand,2.0
+27,27,Dallas CBD,29,ondemand,1.0
+27,27,Dallas Love Field Airport,29,ondemand,2.0
+27,27,Dallas Executive Airport (RBD),27,ondemand,2.0
+27,27,Dallas Executive Airport (RBD),29,ondemand,1.0
+27,27,Denton Municipal Airport,29,ondemand,1.0
+27,28,Arlington Municipal Airport,30,ondemand,1.0
+27,28,Dallas Executive Airport (RBD),29,ondemand,1.0
+27,28,Denton Municipal Airport,29,ondemand,1.0
+27,28,McKinney National Airport,30,ondemand,1.0
+27,29,Dallas CBD,29,ondemand,1.0
+27,29,Dallas Love Field Airport,29,ondemand,1.0
+27,29,Arlington Municipal Airport,30,ondemand,2.0
+27,29,Fort Worth City Center,31,ondemand,2.0
+27,30,Dallas CBD,32,ondemand,1.0
+27,30,Dallas Love Field Airport,30,ondemand,2.0
+27,30,Dallas Executive Airport (RBD),31,ondemand,2.0
+27,30,McKinney National Airport,30,ondemand,1.0
+27,31,Dallas CBD,32,ondemand,3.0
+27,31,Arlington Municipal Airport,32,ondemand,1.0
+27,31,Dallas Executive Airport (RBD),33,ondemand,1.0
+27,31,Denton Municipal Airport,33,ondemand,1.0
+27,32,Dallas Love Field Airport,33,ondemand,4.0
+27,32,Arlington Municipal Airport,32,ondemand,1.0
+27,32,Fort Worth Meacham International Airport,34,ondemand,2.0
+27,33,Dallas Love Field Airport,35,ondemand,4.0
+27,33,Arlington Municipal Airport,34,ondemand,2.0
+27,33,Fort Worth City Center,35,ondemand,1.0
+27,33,Mesquite Metro Airport,35,ondemand,1.0
+27,33,Denton Municipal Airport,33,ondemand,2.0
+27,33,Fort Worth Meacham International Airport,33,ondemand,1.0
+27,33,McKinney National Airport,33,ondemand,2.0
+27,34,Dallas CBD,35,ondemand,2.0
+27,34,Dallas Love Field Airport,34,ondemand,4.0
+27,34,Fort Worth City Center,34,ondemand,1.0
+27,34,Dallas Executive Airport (RBD),36,ondemand,1.0
+27,34,Denton Municipal Airport,34,ondemand,2.0
+27,34,Denton Municipal Airport,36,ondemand,1.0
+27,34,Fort Worth Meacham International Airport,34,ondemand,1.0
+27,34,McKinney National Airport,36,ondemand,2.0
+27,35,Dallas CBD,35,ondemand,2.0
+27,35,Dallas Love Field Airport,36,ondemand,1.0
+27,35,Dallas Love Field Airport,37,ondemand,1.0
+27,35,Arlington Municipal Airport,37,ondemand,2.0
+27,35,Fort Worth City Center,37,ondemand,1.0
+27,35,Dallas Executive Airport (RBD),36,ondemand,1.0
+27,35,Denton Municipal Airport,36,ondemand,2.0
+27,36,Dallas CBD,37,ondemand,1.0
+27,36,Dallas CBD,38,ondemand,1.0
+27,36,Dallas Love Field Airport,36,ondemand,3.0
+27,36,Arlington Municipal Airport,37,ondemand,1.0
+27,36,Fort Worth City Center,36,ondemand,2.0
+27,36,Mesquite Metro Airport,36,ondemand,1.0
+27,36,Denton Municipal Airport,38,ondemand,1.0
+27,36,Fort Worth Meacham International Airport,36,ondemand,2.0
+27,36,McKinney National Airport,36,ondemand,1.0
+27,36,McKinney National Airport,37,ondemand,2.0
+27,36,McKinney National Airport,38,ondemand,1.0
+27,37,Dallas CBD,38,ondemand,1.0
+27,37,Dallas Love Field Airport,37,ondemand,1.0
+27,37,Dallas Love Field Airport,38,ondemand,6.0
+27,37,Arlington Municipal Airport,39,ondemand,2.0
+27,37,Fort Worth City Center,39,ondemand,1.0
+27,37,Mesquite Metro Airport,37,ondemand,2.0
+27,37,Dallas Executive Airport (RBD),37,ondemand,3.0
+27,37,Denton Municipal Airport,38,ondemand,2.0
+27,37,Fort Worth Meacham International Airport,37,ondemand,1.0
+27,37,McKinney National Airport,39,ondemand,2.0
+27,38,Dallas CBD,38,ondemand,5.0
+27,38,Dallas Love Field Airport,39,ondemand,9.0
+27,38,Arlington Municipal Airport,38,ondemand,3.0
+27,38,Arlington Municipal Airport,39,ondemand,1.0
+27,38,Fort Worth City Center,39,ondemand,1.0
+27,38,Mesquite Metro Airport,38,ondemand,1.0
+27,38,Mesquite Metro Airport,40,ondemand,2.0
+27,38,Dallas Executive Airport (RBD),38,ondemand,2.0
+27,38,Denton Municipal Airport,39,ondemand,1.0
+27,38,Fort Worth Meacham International Airport,38,ondemand,1.0
+27,38,McKinney National Airport,40,ondemand,1.0
+27,39,Dallas CBD,39,ondemand,2.0
+27,39,Dallas Love Field Airport,39,ondemand,6.0
+27,39,Arlington Municipal Airport,39,ondemand,2.0
+27,39,Fort Worth City Center,40,ondemand,1.0
+27,39,Mesquite Metro Airport,40,ondemand,1.0
+27,39,Mesquite Metro Airport,41,ondemand,2.0
+27,39,Dallas Executive Airport (RBD),39,ondemand,1.0
+27,39,Denton Municipal Airport,41,ondemand,1.0
+27,40,Dallas CBD,41,ondemand,1.0
+27,40,Dallas Love Field Airport,40,ondemand,10.0
+27,40,Dallas Love Field Airport,42,ondemand,4.0
+27,40,Arlington Municipal Airport,42,ondemand,3.0
+27,40,Fort Worth City Center,40,ondemand,2.0
+27,40,Fort Worth City Center,42,ondemand,1.0
+27,40,Mesquite Metro Airport,41,ondemand,1.0
+27,40,Dallas Executive Airport (RBD),40,ondemand,3.0
+27,40,Denton Municipal Airport,40,ondemand,1.0
+27,40,Fort Worth Meacham International Airport,40,ondemand,3.0
+27,41,Dallas CBD,42,ondemand,6.0
+27,41,Dallas Love Field Airport,41,ondemand,16.0
+27,41,Dallas Love Field Airport,43,ondemand,1.0
+27,41,Arlington Municipal Airport,41,ondemand,3.0
+27,41,Arlington Municipal Airport,42,ondemand,4.0
+27,41,Fort Worth City Center,41,ondemand,3.0
+27,41,Fort Worth City Center,42,ondemand,3.0
+27,41,Fort Worth City Center,43,ondemand,1.0
+27,41,Mesquite Metro Airport,41,ondemand,1.0
+27,41,Mesquite Metro Airport,42,ondemand,1.0
+27,41,Dallas Executive Airport (RBD),41,ondemand,4.0
+27,41,Denton Municipal Airport,41,ondemand,3.0
+27,41,Denton Municipal Airport,42,ondemand,1.0
+27,41,Denton Municipal Airport,43,ondemand,1.0
+27,41,Fort Worth Meacham International Airport,41,ondemand,5.0
+27,41,Fort Worth Meacham International Airport,43,ondemand,3.0
+27,41,McKinney National Airport,41,ondemand,1.0
+27,41,McKinney National Airport,42,ondemand,6.0
+27,42,Dallas CBD,42,ondemand,1.0
+27,42,Dallas Love Field Airport,43,ondemand,11.0
+27,42,Arlington Municipal Airport,43,ondemand,1.0
+27,42,Arlington Municipal Airport,44,ondemand,4.0
+27,42,Fort Worth City Center,43,ondemand,6.0
+27,42,Mesquite Metro Airport,43,ondemand,3.0
+27,42,Dallas Executive Airport (RBD),43,ondemand,4.0
+27,42,Denton Municipal Airport,44,ondemand,2.0
+27,42,Fort Worth Meacham International Airport,43,ondemand,5.0
+27,42,Fort Worth Meacham International Airport,44,ondemand,1.0
+27,42,McKinney National Airport,43,ondemand,1.0
+27,42,McKinney National Airport,44,ondemand,3.0
+27,43,Dallas CBD,44,ondemand,3.0
+27,43,Dallas CBD,45,ondemand,2.0
+27,43,Dallas Love Field Airport,45,ondemand,11.0
+27,43,Arlington Municipal Airport,43,ondemand,7.0
+27,43,Arlington Municipal Airport,45,ondemand,3.0
+27,43,Fort Worth City Center,43,ondemand,2.0472512574087887e-13
+27,43,Fort Worth City Center,44,ondemand,2.0
+27,43,Fort Worth City Center,45,ondemand,3.9999999999997953
+27,43,Mesquite Metro Airport,43,ondemand,1.0
+27,43,Mesquite Metro Airport,44,ondemand,2.0
+27,43,Mesquite Metro Airport,45,ondemand,1.0
+27,43,Dallas Executive Airport (RBD),43,ondemand,1.0
+27,43,Dallas Executive Airport (RBD),45,ondemand,2.0
+27,43,Denton Municipal Airport,45,ondemand,2.0
+27,43,Fort Worth Meacham International Airport,43,ondemand,2.0
+27,43,Fort Worth Meacham International Airport,44,ondemand,3.0
+27,43,McKinney National Airport,44,ondemand,5.0
+27,44,Dallas Love Field Airport,46,ondemand,7.0
+27,44,Arlington Municipal Airport,45,ondemand,4.0
+27,44,Fort Worth City Center,46,ondemand,4.0
+27,44,Mesquite Metro Airport,45,ondemand,1.0
+27,44,Dallas Executive Airport (RBD),45,ondemand,2.0
+27,44,Denton Municipal Airport,46,ondemand,1.0
+27,44,Fort Worth Meacham International Airport,45,ondemand,1.0
+27,44,Fort Worth Meacham International Airport,46,ondemand,2.0
+27,44,McKinney National Airport,44,ondemand,2.0
+27,45,Dallas CBD,45,ondemand,1.0
+27,45,Dallas CBD,46,ondemand,1.0
+27,45,Dallas Love Field Airport,46,ondemand,3.0
+27,45,Dallas Love Field Airport,47,ondemand,2.0
+27,45,Arlington Municipal Airport,47,ondemand,2.0
+27,45,Fort Worth City Center,45,ondemand,2.0472512574087887e-13
+27,45,Fort Worth City Center,47,ondemand,3.9999999999997953
+27,45,Mesquite Metro Airport,46,ondemand,1.0
+27,45,Dallas Executive Airport (RBD),46,ondemand,3.0
+27,45,Fort Worth Meacham International Airport,46,ondemand,1.0
+27,45,Fort Worth Meacham International Airport,47,ondemand,1.0
+27,46,Dallas Love Field Airport,47,ondemand,2.0
+27,46,Arlington Municipal Airport,47,ondemand,1.0
+27,46,Arlington Municipal Airport,48,ondemand,2.0
+27,46,Fort Worth City Center,48,ondemand,2.0
+27,46,Mesquite Metro Airport,46,ondemand,2.0
+27,46,Dallas Executive Airport (RBD),46,ondemand,1.0
+27,46,McKinney National Airport,47,ondemand,2.0
+27,46,McKinney National Airport,48,ondemand,2.0
+27,47,Dallas CBD,47,ondemand,1.0
+27,47,Dallas CBD,49,ondemand,2.0
+27,47,Dallas Love Field Airport,47,ondemand,6.0
+27,47,Arlington Municipal Airport,49,ondemand,2.0
+27,47,Mesquite Metro Airport,47,ondemand,1.0
+27,47,Dallas Executive Airport (RBD),47,ondemand,2.0
+27,47,Fort Worth Meacham International Airport,47,ondemand,1.0
+27,47,Fort Worth Meacham International Airport,48,ondemand,1.0
+27,47,McKinney National Airport,48,ondemand,1.0
+27,47,McKinney National Airport,49,ondemand,1.0
+27,48,Dallas Love Field Airport,48,ondemand,1.0
+27,48,Arlington Municipal Airport,49,ondemand,1.0
+27,48,Fort Worth City Center,48,ondemand,2.0
+27,48,Mesquite Metro Airport,50,ondemand,2.0
+27,48,Dallas Executive Airport (RBD),48,ondemand,2.0
+27,48,Denton Municipal Airport,50,ondemand,1.0
+27,48,Fort Worth Meacham International Airport,50,ondemand,3.0
+27,49,Dallas CBD,49,ondemand,1.0
+27,49,Dallas CBD,50,ondemand,1.0
+27,49,Dallas Love Field Airport,49,ondemand,4.0
+27,49,Dallas Love Field Airport,50,ondemand,1.0
+27,49,Arlington Municipal Airport,49,ondemand,1.0
+27,49,Arlington Municipal Airport,50,ondemand,1.0
+27,49,Fort Worth City Center,50,ondemand,2.0
+27,49,Dallas Executive Airport (RBD),50,ondemand,1.0
+27,49,Fort Worth Meacham International Airport,49,ondemand,3.0
+27,49,McKinney National Airport,49,ondemand,3.0
+27,50,Dallas CBD,50,ondemand,1.0
+27,50,Dallas Love Field Airport,50,ondemand,2.0
+27,50,Arlington Municipal Airport,50,ondemand,2.0
+27,50,Mesquite Metro Airport,52,ondemand,2.0
+27,50,Denton Municipal Airport,52,ondemand,3.0
+27,50,Fort Worth Meacham International Airport,52,ondemand,1.0
+27,51,Dallas CBD,52,ondemand,2.0
+27,51,Dallas Love Field Airport,51,ondemand,4.0
+27,51,Dallas Love Field Airport,52,ondemand,1.0
+27,51,Arlington Municipal Airport,51,ondemand,3.0
+27,51,Arlington Municipal Airport,52,ondemand,1.0
+27,51,Arlington Municipal Airport,53,ondemand,1.0
+27,51,Fort Worth City Center,53,ondemand,1.0
+27,51,Mesquite Metro Airport,51,ondemand,1.0
+27,51,Dallas Executive Airport (RBD),53,ondemand,2.0
+27,51,McKinney National Airport,51,ondemand,1.0
+27,51,McKinney National Airport,53,ondemand,2.0
+27,52,Dallas CBD,52,ondemand,1.0
+27,52,Dallas Love Field Airport,54,ondemand,1.0
+27,52,Arlington Municipal Airport,52,ondemand,3.0
+27,52,Mesquite Metro Airport,52,ondemand,1.0
+27,52,Denton Municipal Airport,52,ondemand,1.0
+27,52,Fort Worth Meacham International Airport,52,ondemand,2.0
+27,52,Fort Worth Meacham International Airport,53,ondemand,2.0
+27,52,McKinney National Airport,53,ondemand,1.0
+27,53,Dallas Love Field Airport,54,ondemand,1.0
+27,53,Dallas Love Field Airport,55,ondemand,1.0
+27,53,Arlington Municipal Airport,53,ondemand,1.0
+27,53,Fort Worth City Center,53,ondemand,2.0
+27,53,Fort Worth City Center,55,ondemand,1.0
+27,53,Dallas Executive Airport (RBD),55,ondemand,1.0
+27,53,Fort Worth Meacham International Airport,53,ondemand,1.0
+27,53,McKinney National Airport,53,ondemand,1.0
+27,54,Dallas Love Field Airport,54,ondemand,2.0
+27,54,Fort Worth City Center,55,ondemand,2.0
+27,54,Mesquite Metro Airport,56,ondemand,1.0
+27,55,Fort Worth City Center,55,ondemand,1.0
+27,55,Dallas Executive Airport (RBD),55,ondemand,1.0
+27,55,Fort Worth Meacham International Airport,56,ondemand,1.0
+27,56,Dallas Love Field Airport,56,ondemand,1.0
+27,56,Mesquite Metro Airport,56,ondemand,1.0
+27,56,Fort Worth Meacham International Airport,56,ondemand,1.0
+27,56,McKinney National Airport,56,ondemand,2.0
+29,1,Dallas CBD,3,ondemand,1.0
+29,1,Dallas Love Field Airport,2,ondemand,1.0
+29,1,Dallas Love Field Airport,3,ondemand,2.0
+29,1,Arlington Municipal Airport,3,ondemand,2.0
+29,1,Fort Worth City Center,3,ondemand,1.0
+29,1,Dallas Executive Airport (RBD),3,ondemand,1.0
+29,2,Dallas Love Field Airport,2,ondemand,3.0
+29,2,Fort Worth City Center,3,ondemand,1.0
+29,2,Fort Worth Meacham International Airport,3,ondemand,1.0
+29,2,McKinney National Airport,3,ondemand,2.0
+29,3,Dallas CBD,3,ondemand,5.0
+29,3,Dallas Love Field Airport,5,ondemand,4.0
+29,3,Arlington Municipal Airport,3,ondemand,1.0
+29,3,Fort Worth City Center,5,ondemand,1.0
+29,3,Mesquite Metro Airport,3,ondemand,1.0
+29,3,Dallas Executive Airport (RBD),3,ondemand,2.0
+29,3,Fort Worth Meacham International Airport,3,ondemand,1.0
+29,3,McKinney National Airport,3,ondemand,3.0
+29,4,Dallas CBD,5,ondemand,2.0
+29,4,Dallas Love Field Airport,5,ondemand,4.0
+29,4,Arlington Municipal Airport,4,ondemand,3.0
+29,4,Mesquite Metro Airport,5,ondemand,1.0
+29,4,Dallas Executive Airport (RBD),6,ondemand,1.0
+29,4,Denton Municipal Airport,5,ondemand,1.0
+29,4,Fort Worth Meacham International Airport,5,ondemand,1.0
+29,4,McKinney National Airport,6,ondemand,1.0
+29,5,Dallas CBD,6,ondemand,1.0
+29,5,Dallas Love Field Airport,7,ondemand,3.0
+29,5,Arlington Municipal Airport,7,ondemand,3.0
+29,5,Fort Worth City Center,7,ondemand,1.0
+29,5,Mesquite Metro Airport,5,ondemand,1.0
+29,5,Fort Worth Meacham International Airport,5,ondemand,2.0
+29,5,Fort Worth Meacham International Airport,7,ondemand,1.0
+29,5,McKinney National Airport,7,ondemand,1.0
+29,6,Dallas CBD,6,ondemand,2.0
+29,6,Dallas CBD,7,ondemand,2.0
+29,6,Dallas Love Field Airport,6,ondemand,6.0
+29,6,Arlington Municipal Airport,6,ondemand,6.0
+29,6,Fort Worth City Center,6,ondemand,4.0
+29,6,Fort Worth City Center,8,ondemand,3.0
+29,6,Mesquite Metro Airport,6,ondemand,1.0
+29,6,Mesquite Metro Airport,8,ondemand,1.0
+29,6,Dallas Executive Airport (RBD),6,ondemand,5.0
+29,6,Denton Municipal Airport,7,ondemand,1.0
+29,6,Fort Worth Meacham International Airport,6,ondemand,3.0
+29,6,Fort Worth Meacham International Airport,8,ondemand,3.0
+29,6,McKinney National Airport,6,ondemand,1.0
+29,6,McKinney National Airport,7,ondemand,2.0
+29,6,McKinney National Airport,8,ondemand,1.0
+29,7,Dallas CBD,8,ondemand,5.0
+29,7,Dallas Love Field Airport,7,ondemand,12.0
+29,7,Dallas Love Field Airport,8,ondemand,5.0
+29,7,Arlington Municipal Airport,9,ondemand,1.0
+29,7,Fort Worth City Center,7,ondemand,2.0
+29,7,Mesquite Metro Airport,7,ondemand,2.0
+29,7,Mesquite Metro Airport,8,ondemand,2.0
+29,7,Mesquite Metro Airport,9,ondemand,2.0
+29,7,Dallas Executive Airport (RBD),7,ondemand,3.0
+29,7,Dallas Executive Airport (RBD),9,ondemand,2.0
+29,7,Denton Municipal Airport,9,ondemand,1.0
+29,7,Fort Worth Meacham International Airport,7,ondemand,2.0
+29,7,Fort Worth Meacham International Airport,8,ondemand,2.0
+29,7,McKinney National Airport,7,ondemand,3.0
+29,8,Dallas CBD,10,ondemand,1.0
+29,8,Dallas Love Field Airport,9,ondemand,15.0
+29,8,Arlington Municipal Airport,9,ondemand,7.0
+29,8,Fort Worth City Center,8,ondemand,3.0
+29,8,Dallas Executive Airport (RBD),10,ondemand,6.0
+29,8,Denton Municipal Airport,8,ondemand,4.0
+29,8,Fort Worth Meacham International Airport,8,ondemand,5.0
+29,8,Fort Worth Meacham International Airport,9,ondemand,1.0
+29,8,Fort Worth Meacham International Airport,10,ondemand,1.0
+29,8,McKinney National Airport,9,ondemand,3.0
+29,9,Dallas CBD,9,ondemand,1.0
+29,9,Dallas CBD,10,ondemand,5.0
+29,9,Dallas Love Field Airport,10,ondemand,9.0
+29,9,Dallas Love Field Airport,11,ondemand,2.0
+29,9,Arlington Municipal Airport,11,ondemand,3.0
+29,9,Fort Worth City Center,11,ondemand,5.0
+29,9,Mesquite Metro Airport,9,ondemand,2.0
+29,9,Dallas Executive Airport (RBD),9,ondemand,4.0
+29,9,Denton Municipal Airport,10,ondemand,2.0
+29,9,Fort Worth Meacham International Airport,9,ondemand,2.0
+29,9,Fort Worth Meacham International Airport,11,ondemand,2.0
+29,9,McKinney National Airport,11,ondemand,4.0
+29,10,Dallas CBD,12,ondemand,8.0
+29,10,Dallas Love Field Airport,10,ondemand,7.0
+29,10,Arlington Municipal Airport,12,ondemand,6.0
+29,10,Fort Worth City Center,10,ondemand,2.0
+29,10,Fort Worth City Center,12,ondemand,5.0
+29,10,Mesquite Metro Airport,12,ondemand,4.0
+29,10,Dallas Executive Airport (RBD),10,ondemand,1.0
+29,10,Dallas Executive Airport (RBD),11,ondemand,1.0
+29,10,Dallas Executive Airport (RBD),12,ondemand,2.0
+29,10,Denton Municipal Airport,10,ondemand,2.0
+29,10,Denton Municipal Airport,11,ondemand,1.0
+29,10,Fort Worth Meacham International Airport,12,ondemand,5.0
+29,10,McKinney National Airport,11,ondemand,4.0
+29,11,Dallas CBD,11,ondemand,2.0
+29,11,Dallas Love Field Airport,13,ondemand,11.0
+29,11,Arlington Municipal Airport,12,ondemand,2.0
+29,11,Arlington Municipal Airport,13,ondemand,4.0
+29,11,Fort Worth City Center,11,ondemand,8.0
+29,11,Fort Worth City Center,13,ondemand,1.0
+29,11,Mesquite Metro Airport,11,ondemand,2.0
+29,11,Dallas Executive Airport (RBD),13,ondemand,3.0
+29,11,Denton Municipal Airport,11,ondemand,2.0
+29,11,Denton Municipal Airport,13,ondemand,1.0
+29,11,Fort Worth Meacham International Airport,11,ondemand,1.0
+29,11,Fort Worth Meacham International Airport,13,ondemand,1.0
+29,11,McKinney National Airport,13,ondemand,7.0
+29,12,Dallas CBD,14,ondemand,9.0
+29,12,Dallas Love Field Airport,12,ondemand,5.0
+29,12,Dallas Love Field Airport,14,ondemand,4.0
+29,12,Arlington Municipal Airport,14,ondemand,3.0
+29,12,Fort Worth City Center,14,ondemand,3.0
+29,12,Mesquite Metro Airport,13,ondemand,2.0
+29,12,Dallas Executive Airport (RBD),12,ondemand,2.0
+29,12,Denton Municipal Airport,13,ondemand,1.0
+29,12,Fort Worth Meacham International Airport,14,ondemand,4.0
+29,12,McKinney National Airport,13,ondemand,4.0
+29,13,Dallas CBD,14,ondemand,3.0
+29,13,Dallas Love Field Airport,14,ondemand,8.0
+29,13,Dallas Love Field Airport,15,ondemand,4.0
+29,13,Arlington Municipal Airport,15,ondemand,6.0
+29,13,Fort Worth City Center,13,ondemand,3.0
+29,13,Mesquite Metro Airport,13,ondemand,2.0
+29,13,Mesquite Metro Airport,15,ondemand,2.0
+29,13,Dallas Executive Airport (RBD),15,ondemand,3.0
+29,13,Fort Worth Meacham International Airport,15,ondemand,1.0
+29,13,McKinney National Airport,13,ondemand,1.0
+29,13,McKinney National Airport,15,ondemand,1.0
+29,14,Dallas CBD,15,ondemand,2.0
+29,14,Dallas CBD,16,ondemand,2.0
+29,14,Dallas Love Field Airport,15,ondemand,4.0
+29,14,Dallas Love Field Airport,16,ondemand,3.0
+29,14,Arlington Municipal Airport,14,ondemand,2.0
+29,14,Fort Worth City Center,15,ondemand,3.0
+29,14,Mesquite Metro Airport,15,ondemand,1.0
+29,14,Dallas Executive Airport (RBD),15,ondemand,1.0
+29,14,Fort Worth Meacham International Airport,15,ondemand,2.0
+29,14,McKinney National Airport,14,ondemand,1.0
+29,15,Dallas CBD,15,ondemand,1.0
+29,15,Dallas Love Field Airport,16,ondemand,1.0
+29,15,Dallas Love Field Airport,17,ondemand,1.0
+29,15,Arlington Municipal Airport,15,ondemand,2.0
+29,15,Fort Worth City Center,16,ondemand,1.0
+29,15,Mesquite Metro Airport,17,ondemand,1.0
+29,15,Dallas Executive Airport (RBD),17,ondemand,2.0
+29,15,Denton Municipal Airport,15,ondemand,2.0
+29,15,Fort Worth Meacham International Airport,16,ondemand,1.0
+29,16,Dallas CBD,18,ondemand,1.0
+29,16,Dallas Love Field Airport,18,ondemand,3.0
+29,16,Arlington Municipal Airport,18,ondemand,2.0
+29,16,Fort Worth City Center,16,ondemand,2.0
+29,16,Dallas Executive Airport (RBD),18,ondemand,1.0
+29,16,Denton Municipal Airport,18,ondemand,1.0
+29,16,Fort Worth Meacham International Airport,16,ondemand,2.0
+29,16,Fort Worth Meacham International Airport,18,ondemand,2.0
+29,16,McKinney National Airport,18,ondemand,2.0
+29,17,Dallas CBD,18,ondemand,2.0
+29,17,Dallas Love Field Airport,17,ondemand,1.0
+29,17,Arlington Municipal Airport,17,ondemand,1.0
+29,17,Fort Worth City Center,17,ondemand,2.0
+29,17,Mesquite Metro Airport,17,ondemand,1.0
+29,17,Dallas Executive Airport (RBD),17,ondemand,1.0
+29,18,Dallas Love Field Airport,18,ondemand,1.0
+29,18,Dallas Love Field Airport,19,ondemand,1.0
+29,18,Dallas Executive Airport (RBD),18,ondemand,1.0
+29,18,Denton Municipal Airport,18,ondemand,1.0
+29,19,Dallas Love Field Airport,21,ondemand,1.0
+29,20,Fort Worth City Center,22,ondemand,1.0
+29,21,Dallas CBD,23,ondemand,1.0
+29,21,Dallas Love Field Airport,23,ondemand,1.0
+29,22,Dallas Love Field Airport,23,ondemand,2.0
+29,22,Mesquite Metro Airport,23,ondemand,1.0
+29,22,Dallas Executive Airport (RBD),24,ondemand,1.0
+29,22,Fort Worth Meacham International Airport,24,ondemand,1.0
+29,23,Dallas Love Field Airport,23,ondemand,1.0
+29,23,McKinney National Airport,23,ondemand,2.0
+29,24,Fort Worth Meacham International Airport,24,ondemand,1.0
+29,25,Arlington Municipal Airport,27,ondemand,1.0
+29,25,Fort Worth City Center,25,ondemand,1.0
+29,25,Mesquite Metro Airport,27,ondemand,1.0
+29,26,Dallas Love Field Airport,27,ondemand,1.0
+29,26,Arlington Municipal Airport,27,ondemand,2.0
+29,27,Dallas CBD,29,ondemand,1.0
+29,27,Arlington Municipal Airport,27,ondemand,1.0
+29,28,Dallas Love Field Airport,30,ondemand,1.0
+29,28,Fort Worth City Center,30,ondemand,1.0
+29,28,McKinney National Airport,30,ondemand,1.0
+29,29,Dallas CBD,29,ondemand,1.0
+29,29,Arlington Municipal Airport,30,ondemand,2.0
+29,29,Dallas Executive Airport (RBD),31,ondemand,1.0
+29,29,Denton Municipal Airport,31,ondemand,1.0
+29,29,Fort Worth Meacham International Airport,31,ondemand,2.0
+29,29,McKinney National Airport,30,ondemand,1.0
+29,30,Dallas Love Field Airport,30,ondemand,1.0
+29,30,Arlington Municipal Airport,30,ondemand,2.0
+29,30,Arlington Municipal Airport,32,ondemand,1.0
+29,30,Fort Worth City Center,30,ondemand,1.0
+29,30,Dallas Executive Airport (RBD),31,ondemand,1.0
+29,30,Denton Municipal Airport,31,ondemand,1.0
+29,30,Fort Worth Meacham International Airport,31,ondemand,1.0
+29,31,Dallas CBD,33,ondemand,2.0
+29,31,Dallas Love Field Airport,31,ondemand,4.0
+29,31,Arlington Municipal Airport,31,ondemand,2.0
+29,31,Fort Worth City Center,31,ondemand,3.0
+29,31,McKinney National Airport,33,ondemand,2.0
+29,32,Dallas CBD,32,ondemand,3.0
+29,32,Dallas Love Field Airport,32,ondemand,1.0
+29,32,Dallas Love Field Airport,33,ondemand,5.0
+29,32,Arlington Municipal Airport,32,ondemand,2.0
+29,32,Arlington Municipal Airport,33,ondemand,1.0
+29,32,Mesquite Metro Airport,32,ondemand,2.0
+29,32,Mesquite Metro Airport,34,ondemand,2.0
+29,32,Dallas Executive Airport (RBD),33,ondemand,4.0
+29,32,Dallas Executive Airport (RBD),34,ondemand,1.0
+29,32,Fort Worth Meacham International Airport,33,ondemand,3.0
+29,32,Fort Worth Meacham International Airport,34,ondemand,2.0
+29,32,McKinney National Airport,34,ondemand,1.0
+29,33,Dallas CBD,35,ondemand,2.0
+29,33,Dallas Love Field Airport,34,ondemand,10.0
+29,33,Arlington Municipal Airport,33,ondemand,2.0
+29,33,Arlington Municipal Airport,34,ondemand,1.0
+29,33,Fort Worth City Center,34,ondemand,1.0
+29,33,Mesquite Metro Airport,35,ondemand,1.0
+29,33,Dallas Executive Airport (RBD),34,ondemand,2.0
+29,33,McKinney National Airport,33,ondemand,1.0
+29,34,Dallas CBD,35,ondemand,2.0
+29,34,Dallas Love Field Airport,35,ondemand,4.0
+29,34,Arlington Municipal Airport,34,ondemand,1.0
+29,34,Arlington Municipal Airport,35,ondemand,3.0
+29,34,Fort Worth City Center,35,ondemand,1.0
+29,34,Mesquite Metro Airport,34,ondemand,2.0
+29,34,Dallas Executive Airport (RBD),35,ondemand,1.0
+29,34,Denton Municipal Airport,34,ondemand,2.0
+29,34,Fort Worth Meacham International Airport,35,ondemand,1.0
+29,34,McKinney National Airport,36,ondemand,2.0
+29,35,Dallas CBD,36,ondemand,3.0
+29,35,Dallas CBD,37,ondemand,1.0
+29,35,Dallas Love Field Airport,36,ondemand,7.0
+29,35,Arlington Municipal Airport,36,ondemand,1.0
+29,35,Arlington Municipal Airport,37,ondemand,2.0
+29,35,Mesquite Metro Airport,36,ondemand,2.0
+29,35,Dallas Executive Airport (RBD),37,ondemand,1.0
+29,35,Denton Municipal Airport,36,ondemand,1.0
+29,35,McKinney National Airport,36,ondemand,2.0
+29,36,Dallas CBD,37,ondemand,2.0
+29,36,Dallas Love Field Airport,36,ondemand,3.0
+29,36,Arlington Municipal Airport,37,ondemand,2.0
+29,36,Fort Worth City Center,36,ondemand,2.0
+29,36,Mesquite Metro Airport,37,ondemand,1.0
+29,36,Dallas Executive Airport (RBD),36,ondemand,4.0
+29,36,Dallas Executive Airport (RBD),37,ondemand,4.0
+29,36,Denton Municipal Airport,36,ondemand,1.0
+29,36,Fort Worth Meacham International Airport,36,ondemand,2.0
+29,36,McKinney National Airport,37,ondemand,1.0
+29,37,Dallas Love Field Airport,37,ondemand,9.0
+29,37,Arlington Municipal Airport,37,ondemand,5.0
+29,37,Fort Worth City Center,37,ondemand,3.0
+29,37,Dallas Executive Airport (RBD),37,ondemand,3.0
+29,37,Fort Worth Meacham International Airport,37,ondemand,2.0
+29,37,McKinney National Airport,37,ondemand,1.0
+29,38,Dallas CBD,38,ondemand,5.0
+29,38,Dallas CBD,39,ondemand,1.0
+29,38,Dallas Love Field Airport,38,ondemand,9.0
+29,38,Arlington Municipal Airport,38,ondemand,5.0
+29,38,Fort Worth City Center,38,ondemand,3.0
+29,38,Mesquite Metro Airport,38,ondemand,2.0
+29,38,Dallas Executive Airport (RBD),38,ondemand,3.0
+29,38,Denton Municipal Airport,38,ondemand,1.0
+29,38,Denton Municipal Airport,40,ondemand,2.0
+29,38,Fort Worth Meacham International Airport,38,ondemand,1.0
+29,38,Fort Worth Meacham International Airport,39,ondemand,3.0
+29,38,McKinney National Airport,38,ondemand,5.0
+29,39,Dallas CBD,40,ondemand,3.0
+29,39,Dallas Love Field Airport,39,ondemand,12.0
+29,39,Arlington Municipal Airport,39,ondemand,9.0
+29,39,Fort Worth City Center,39,ondemand,5.0
+29,39,Fort Worth City Center,40,ondemand,1.0
+29,39,Fort Worth City Center,41,ondemand,1.0
+29,39,Mesquite Metro Airport,40,ondemand,4.0
+29,39,Mesquite Metro Airport,41,ondemand,1.0
+29,39,Dallas Executive Airport (RBD),39,ondemand,1.0
+29,39,Dallas Executive Airport (RBD),40,ondemand,2.0
+29,39,Denton Municipal Airport,39,ondemand,3.0
+29,39,Denton Municipal Airport,41,ondemand,1.0
+29,39,Fort Worth Meacham International Airport,39,ondemand,2.0
+29,39,McKinney National Airport,39,ondemand,3.0
+29,40,Dallas CBD,40,ondemand,1.0
+29,40,Dallas Love Field Airport,40,ondemand,8.0
+29,40,Dallas Love Field Airport,41,ondemand,7.0
+29,40,Arlington Municipal Airport,40,ondemand,3.0
+29,40,Arlington Municipal Airport,41,ondemand,3.0
+29,40,Arlington Municipal Airport,42,ondemand,1.0
+29,40,Fort Worth City Center,42,ondemand,6.0
+29,40,Mesquite Metro Airport,41,ondemand,5.0
+29,40,Dallas Executive Airport (RBD),40,ondemand,3.0
+29,40,Denton Municipal Airport,42,ondemand,3.0
+29,40,Fort Worth Meacham International Airport,40,ondemand,5.0
+29,40,Fort Worth Meacham International Airport,41,ondemand,2.0
+29,40,McKinney National Airport,40,ondemand,4.0
+29,40,McKinney National Airport,41,ondemand,2.0
+29,41,Dallas CBD,41,ondemand,3.0
+29,41,Dallas CBD,43,ondemand,3.0
+29,41,Dallas Love Field Airport,41,ondemand,9.0
+29,41,Dallas Love Field Airport,42,ondemand,11.0
+29,41,Dallas Love Field Airport,43,ondemand,1.0
+29,41,Arlington Municipal Airport,43,ondemand,7.0
+29,41,Fort Worth City Center,42,ondemand,4.0
+29,41,Mesquite Metro Airport,41,ondemand,2.0
+29,41,Mesquite Metro Airport,43,ondemand,2.0
+29,41,Dallas Executive Airport (RBD),41,ondemand,5.0
+29,41,Dallas Executive Airport (RBD),42,ondemand,1.0
+29,41,Dallas Executive Airport (RBD),43,ondemand,2.0
+29,41,Fort Worth Meacham International Airport,41,ondemand,1.0
+29,41,Fort Worth Meacham International Airport,43,ondemand,5.0
+29,41,McKinney National Airport,41,ondemand,2.0
+29,42,Dallas CBD,42,ondemand,5.0
+29,42,Dallas CBD,43,ondemand,1.0
+29,42,Dallas CBD,44,ondemand,1.0
+29,42,Dallas Love Field Airport,42,ondemand,1.0
+29,42,Dallas Love Field Airport,43,ondemand,11.0
+29,42,Dallas Love Field Airport,44,ondemand,3.0
+29,42,Arlington Municipal Airport,42,ondemand,11.0
+29,42,Fort Worth City Center,44,ondemand,6.0
+29,42,Mesquite Metro Airport,42,ondemand,3.0
+29,42,Mesquite Metro Airport,44,ondemand,2.0
+29,42,Dallas Executive Airport (RBD),43,ondemand,6.0
+29,42,Fort Worth Meacham International Airport,43,ondemand,7.0
+29,42,Fort Worth Meacham International Airport,44,ondemand,1.0
+29,42,McKinney National Airport,42,ondemand,1.0
+29,42,McKinney National Airport,44,ondemand,6.0
+29,43,Dallas CBD,45,ondemand,4.0
+29,43,Dallas Love Field Airport,45,ondemand,10.0
+29,43,Arlington Municipal Airport,44,ondemand,4.0
+29,43,Arlington Municipal Airport,45,ondemand,6.0
+29,43,Fort Worth City Center,45,ondemand,3.0
+29,43,Dallas Executive Airport (RBD),44,ondemand,2.0
+29,43,Dallas Executive Airport (RBD),45,ondemand,2.0
+29,43,Denton Municipal Airport,45,ondemand,1.0
+29,43,Fort Worth Meacham International Airport,44,ondemand,3.0
+29,43,Fort Worth Meacham International Airport,45,ondemand,2.0
+29,43,McKinney National Airport,44,ondemand,9.0
+29,44,Dallas CBD,46,ondemand,1.0
+29,44,Dallas Love Field Airport,45,ondemand,3.0
+29,44,Dallas Love Field Airport,46,ondemand,17.0
+29,44,Arlington Municipal Airport,45,ondemand,7.0
+29,44,Arlington Municipal Airport,46,ondemand,4.0
+29,44,Fort Worth City Center,45,ondemand,1.0
+29,44,Fort Worth City Center,46,ondemand,3.0
+29,44,Mesquite Metro Airport,45,ondemand,2.0
+29,44,Dallas Executive Airport (RBD),46,ondemand,4.0
+29,44,Denton Municipal Airport,44,ondemand,4.0
+29,44,Denton Municipal Airport,46,ondemand,1.0
+29,44,Fort Worth Meacham International Airport,46,ondemand,1.0
+29,44,McKinney National Airport,46,ondemand,2.0
+29,45,Dallas CBD,46,ondemand,1.0
+29,45,Dallas CBD,47,ondemand,2.0
+29,45,Dallas Love Field Airport,47,ondemand,18.0
+29,45,Arlington Municipal Airport,47,ondemand,7.0
+29,45,Fort Worth City Center,46,ondemand,1.0
+29,45,Fort Worth City Center,47,ondemand,4.0
+29,45,Mesquite Metro Airport,47,ondemand,3.0
+29,45,Dallas Executive Airport (RBD),46,ondemand,1.0
+29,45,Dallas Executive Airport (RBD),47,ondemand,2.0
+29,45,Denton Municipal Airport,45,ondemand,2.0
+29,45,Denton Municipal Airport,46,ondemand,1.0
+29,45,Denton Municipal Airport,47,ondemand,2.0
+29,45,Fort Worth Meacham International Airport,46,ondemand,3.0
+29,45,Fort Worth Meacham International Airport,47,ondemand,4.0
+29,45,McKinney National Airport,45,ondemand,4.0
+29,45,McKinney National Airport,47,ondemand,2.0
+29,46,Dallas CBD,48,ondemand,4.0
+29,46,Dallas Love Field Airport,48,ondemand,10.0
+29,46,Arlington Municipal Airport,48,ondemand,8.0
+29,46,Fort Worth City Center,47,ondemand,1.0
+29,46,Fort Worth City Center,48,ondemand,3.0
+29,46,Mesquite Metro Airport,48,ondemand,3.0
+29,46,Dallas Executive Airport (RBD),48,ondemand,3.0
+29,46,Fort Worth Meacham International Airport,48,ondemand,4.0
+29,46,McKinney National Airport,48,ondemand,5.0
+29,47,Dallas CBD,49,ondemand,2.0
+29,47,Dallas Love Field Airport,49,ondemand,11.0
+29,47,Arlington Municipal Airport,49,ondemand,3.0
+29,47,Fort Worth City Center,48,ondemand,1.0
+29,47,Mesquite Metro Airport,49,ondemand,1.0
+29,47,Dallas Executive Airport (RBD),48,ondemand,1.0
+29,47,Denton Municipal Airport,49,ondemand,3.0
+29,47,Fort Worth Meacham International Airport,48,ondemand,2.0
+29,47,Fort Worth Meacham International Airport,49,ondemand,3.0
+29,47,McKinney National Airport,49,ondemand,2.0
+29,48,Dallas CBD,50,ondemand,1.0
+29,48,Dallas Love Field Airport,49,ondemand,7.0
+29,48,Arlington Municipal Airport,50,ondemand,2.0
+29,48,Fort Worth City Center,50,ondemand,1.0
+29,48,Mesquite Metro Airport,50,ondemand,3.0
+29,48,Denton Municipal Airport,49,ondemand,1.0
+29,48,Denton Municipal Airport,50,ondemand,3.0
+29,49,Dallas CBD,49,ondemand,2.0
+29,49,Dallas CBD,50,ondemand,1.0
+29,49,Dallas Love Field Airport,51,ondemand,3.0
+29,49,Arlington Municipal Airport,49,ondemand,1.0
+29,49,Mesquite Metro Airport,49,ondemand,2.0
+29,49,Fort Worth Meacham International Airport,49,ondemand,1.0
+29,49,Fort Worth Meacham International Airport,51,ondemand,1.0
+29,50,Dallas CBD,50,ondemand,1.0
+29,50,Dallas Love Field Airport,50,ondemand,4.0
+29,50,Arlington Municipal Airport,50,ondemand,1.0
+29,50,Arlington Municipal Airport,51,ondemand,3.0
+29,50,Mesquite Metro Airport,52,ondemand,1.0
+29,50,Dallas Executive Airport (RBD),50,ondemand,1.0
+29,50,Denton Municipal Airport,51,ondemand,1.0
+29,50,Fort Worth Meacham International Airport,51,ondemand,1.0
+29,50,McKinney National Airport,52,ondemand,2.0
+29,51,Dallas CBD,52,ondemand,2.0
+29,51,Dallas Love Field Airport,52,ondemand,2.0
+29,51,Arlington Municipal Airport,53,ondemand,3.0
+29,51,Fort Worth City Center,52,ondemand,1.0
+29,51,Mesquite Metro Airport,52,ondemand,1.0
+29,51,Dallas Executive Airport (RBD),53,ondemand,1.0
+29,51,Denton Municipal Airport,51,ondemand,1.0
+29,51,Fort Worth Meacham International Airport,53,ondemand,2.0
+29,51,McKinney National Airport,51,ondemand,1.0
+29,51,McKinney National Airport,52,ondemand,1.0
+29,52,Dallas CBD,52,ondemand,1.0
+29,52,Dallas Love Field Airport,54,ondemand,2.0
+29,52,Fort Worth Meacham International Airport,53,ondemand,2.0
+29,53,Dallas Executive Airport (RBD),53,ondemand,1.0
+29,53,Denton Municipal Airport,55,ondemand,2.0
+29,54,Arlington Municipal Airport,55,ondemand,1.0
+29,54,Fort Worth City Center,56,ondemand,2.0
+29,55,Arlington Municipal Airport,55,ondemand,1.0
+29,55,Fort Worth City Center,56,ondemand,2.0
+29,55,McKinney National Airport,56,ondemand,1.0
+29,56,Dallas Love Field Airport,56,ondemand,1.0
+29,56,Fort Worth Meacham International Airport,56,ondemand,1.0

@@ -1,0 +1,159 @@
+{
+  "experiment": "T3",
+  "spec": {
+    "raw": 50,
+    "retained": 10,
+    "seed": 60,
+    "reduce": true
+  },
+  "equivalent_command": "python run_experiment.py --preset full --formulation aggregated --solver highs --raw-scenarios 50 --optimization-scenarios 10 --seed 60 --time-limit 3600 --gap 0.05 --threads 16 --export --output-dir results_Yu/full_scale_tests/T3 --solver-log results_Yu/full_scale_tests/T3/solver.log",
+  "formulation": "aggregated",
+  "solver": "highs",
+  "threads": 16,
+  "scenario_reduction": "tail-preserving backward reduction",
+  "parameters": {
+    "periods": 56,
+    "bin_size": 15,
+    "horizon": {
+      "start": 360,
+      "end": 1200,
+      "bin_size": 15
+    },
+    "los_periods": 2,
+    "battery_capacity": 110.0,
+    "charging_rate": 120.0,
+    "soc_min": 70.0,
+    "evtol_capacity": 4,
+    "charging_facilities": 35,
+    "max_departures": 17,
+    "max_initial_fleet": 40,
+    "initial_aircraft_cost": 40.0,
+    "base_price": 0.1482,
+    "peak_multiplier": 1.5,
+    "shoulder_multiplier": 1.05,
+    "off_multiplier": 0.6,
+    "peak_hour_windows": [
+      [
+        16,
+        21
+      ]
+    ],
+    "off_hour_windows": [
+      [
+        0,
+        6
+      ],
+      [
+        21,
+        24
+      ]
+    ],
+    "fare_intercept": 20.0,
+    "fare_per_mile": 3.0,
+    "flight_cost_base": 20,
+    "flight_cost_per_mile": 2,
+    "costs": {
+      "charging_reservation": 20.0,
+      "commitment": 20.0,
+      "added_departure": 40.0,
+      "cancelled_departure": 40.0,
+      "emergency_capacity": 40.0
+    },
+    "unserved_booked": 150.0,
+    "unserved_ondemand": 100.0,
+    "cvar": {
+      "alpha": 0.9,
+      "weight": 22.0,
+      "weight_booked": 2.0,
+      "weight_ondemand": 1.0
+    },
+    "total_passengers": 2000,
+    "booking_share": 0.4,
+    "aircraft_passenger_ratio": 0.3,
+    "expected_incoming_aircraft": 600.0,
+    "soc": {
+      "intercept": 50.0,
+      "stress_coefficient": 8.0,
+      "factor_coefficient": 3.0,
+      "std": 6.0,
+      "min": 20.0,
+      "max": 60.0
+    },
+    "correlation": {
+      "factor_std": 1.0,
+      "demand_beta": 0.35,
+      "arrival_beta": 0.35,
+      "smoothing_sigma": 1.0
+    },
+    "raw_scenarios": 50,
+    "optimization_scenarios": 10,
+    "out_of_sample_scenarios": 500,
+    "seed": 60,
+    "reduction": {
+      "kappa_p": 1.0,
+      "kappa_e": 1.0,
+      "kappa_c": 0.05,
+      "tail_fraction": 0.3,
+      "tail_min": 2
+    },
+    "solver": {
+      "gap_rel": 0.05,
+      "time_limit": 3600.0
+    },
+    "hub": "DFW Airport",
+    "vertiports": {
+      "DFW Airport": [
+        32.8998,
+        -97.0409
+      ],
+      "Dallas CBD": [
+        32.7767,
+        -96.797
+      ],
+      "Dallas Love Field Airport": [
+        32.84815,
+        -96.85135
+      ],
+      "Arlington Municipal Airport": [
+        32.6639,
+        -97.0943
+      ],
+      "Fort Worth City Center": [
+        32.7555,
+        -97.3308
+      ],
+      "Mesquite Metro Airport": [
+        32.747,
+        -96.5304
+      ],
+      "Dallas Executive Airport (RBD)": [
+        32.681,
+        -96.869
+      ],
+      "Denton Municipal Airport": [
+        33.20083,
+        -97.19778
+      ],
+      "Fort Worth Meacham International Airport": [
+        32.81969,
+        -97.36319
+      ],
+      "McKinney National Airport": [
+        33.1753,
+        -96.5825
+      ]
+    },
+    "destinations": [
+      "Dallas CBD",
+      "Dallas Love Field Airport",
+      "Arlington Municipal Airport",
+      "Fort Worth City Center",
+      "Mesquite Metro Airport",
+      "Dallas Executive Airport (RBD)",
+      "Denton Municipal Airport",
+      "Fort Worth Meacham International Airport",
+      "McKinney National Airport"
+    ],
+    "preset": "full"
+  }
+}

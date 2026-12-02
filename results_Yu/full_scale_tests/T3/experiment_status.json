@@ -1,0 +1,7 @@
+{
+  "experiment": "T3",
+  "started_at": "2026-12-01T15:11:07",
+  "stage": "done",
+  "termination": "time_limit_with_incumbent",
+  "wall_seconds": 3609.290432900001
+}

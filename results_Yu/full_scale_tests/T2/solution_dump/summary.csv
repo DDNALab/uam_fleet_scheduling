@@ -1,0 +1,14 @@
+key,value
+formulation,aggregated
+scenarios,4
+x0,40.0
+fleet_cost,1600.0
+charging_reservation_units,572.0
+charging_reservation_cost,11440.0
+planned_departures,462.0
+preparation_cost,9240.0
+expected_profit,106454.60249756428
+cvar,11.333333333333334
+var,10.0
+cvar_penalty,249.33333333333334
+objective,83925.26916423095

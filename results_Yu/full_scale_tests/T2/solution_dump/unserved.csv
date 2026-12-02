@@ -1,0 +1,28 @@
+scenario,request_period,destination,class,passengers
+12,7,Arlington Municipal Airport,ondemand,2.0
+12,8,Fort Worth City Center,ondemand,1.0
+12,39,McKinney National Airport,ondemand,1.0
+12,40,Dallas Love Field Airport,ondemand,2.0
+12,42,Mesquite Metro Airport,ondemand,1.0
+12,43,McKinney National Airport,ondemand,1.0
+12,44,Arlington Municipal Airport,ondemand,2.0
+14,6,Dallas Executive Airport (RBD),ondemand,1.0
+14,6,Fort Worth Meacham International Airport,ondemand,2.0
+14,7,McKinney National Airport,ondemand,1.0
+14,35,McKinney National Airport,ondemand,1.0
+14,37,Fort Worth City Center,ondemand,1.0
+14,39,Fort Worth City Center,ondemand,1.0
+14,40,Dallas Love Field Airport,ondemand,1.0
+14,40,Dallas Executive Airport (RBD),ondemand,1.0
+14,42,Fort Worth City Center,ondemand,1.0
+14,43,Fort Worth Meacham International Airport,ondemand,2.0
+25,5,Arlington Municipal Airport,ondemand,1.0
+25,6,Dallas Love Field Airport,ondemand,2.0
+25,8,McKinney National Airport,ondemand,1.0
+25,38,Dallas Love Field Airport,ondemand,3.0
+25,40,Arlington Municipal Airport,ondemand,1.0
+25,42,Denton Municipal Airport,ondemand,1.0
+25,44,Mesquite Metro Airport,ondemand,1.0
+27,1,Arlington Municipal Airport,ondemand,2.0
+27,32,Arlington Municipal Airport,ondemand,1.0
+27,49,Dallas Executive Airport (RBD),ondemand,1.0

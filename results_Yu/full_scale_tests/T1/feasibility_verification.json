@@ -1,0 +1,27 @@
+{
+  "model_rows_checked": 13221,
+  "model_row_violations_by_family": {},
+  "model_row_worst_violation_by_family": {},
+  "variable_bound_violations": 0,
+  "integrality_violations": 0,
+  "max_integrality_violation": 2.0472512574087887e-13,
+  "independent_check_violations": {
+    "passenger_balance": 0,
+    "seat_capacity": 0,
+    "charging_capacity": 0,
+    "departure_capacity": 0,
+    "cumulative_availability": 0,
+    "charging_start_validity": 0,
+    "booking_protection": 0,
+    "commitment_link": 0
+  },
+  "independent_check_notes": [],
+  "feasible": true,
+  "objective_reconciliation": {
+    "pulp_objective": 84584.0008541197,
+    "recomputed_from_components": 84584.00085411797,
+    "highs_objective": 84584.00085411804,
+    "abs_difference_recomputed": 1.7316779121756554e-09,
+    "abs_difference_highs": 1.6589183360338211e-09
+  }
+}

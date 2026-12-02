@@ -1,0 +1,510 @@
+{
+  "preset": "full",
+  "seed": 60,
+  "formulation": "aggregated",
+  "solver_requested": "highs",
+  "periods": 56,
+  "destinations": [
+    "Dallas CBD",
+    "Dallas Love Field Airport",
+    "Arlington Municipal Airport",
+    "Fort Worth City Center",
+    "Mesquite Metro Airport",
+    "Dallas Executive Airport (RBD)",
+    "Denton Municipal Airport",
+    "Fort Worth Meacham International Airport",
+    "McKinney National Airport"
+  ],
+  "generated_scenarios": 50,
+  "reduced_scenarios": 50,
+  "scenario_reduction_applied": false,
+  "reduction": {
+    "retained": 50,
+    "effective_scenarios": 49.99999999999999,
+    "max_probability": 0.02,
+    "tail": 0,
+    "central": 0
+  },
+  "retained_scenarios": [
+    {
+      "id": 0,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        4
+      ]
+    },
+    {
+      "id": 5,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        5
+      ]
+    },
+    {
+      "id": 6,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        6
+      ]
+    },
+    {
+      "id": 7,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        8
+      ]
+    },
+    {
+      "id": 9,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        9
+      ]
+    },
+    {
+      "id": 10,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        10
+      ]
+    },
+    {
+      "id": 11,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        11
+      ]
+    },
+    {
+      "id": 12,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        12
+      ]
+    },
+    {
+      "id": 13,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        13
+      ]
+    },
+    {
+      "id": 14,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        14
+      ]
+    },
+    {
+      "id": 15,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        15
+      ]
+    },
+    {
+      "id": 16,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        16
+      ]
+    },
+    {
+      "id": 17,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        17
+      ]
+    },
+    {
+      "id": 18,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        18
+      ]
+    },
+    {
+      "id": 19,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        19
+      ]
+    },
+    {
+      "id": 20,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        20
+      ]
+    },
+    {
+      "id": 21,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        21
+      ]
+    },
+    {
+      "id": 22,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        22
+      ]
+    },
+    {
+      "id": 23,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        23
+      ]
+    },
+    {
+      "id": 24,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        24
+      ]
+    },
+    {
+      "id": 25,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        25
+      ]
+    },
+    {
+      "id": 26,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        26
+      ]
+    },
+    {
+      "id": 27,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        27
+      ]
+    },
+    {
+      "id": 28,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        28
+      ]
+    },
+    {
+      "id": 29,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        29
+      ]
+    },
+    {
+      "id": 30,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        30
+      ]
+    },
+    {
+      "id": 31,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        31
+      ]
+    },
+    {
+      "id": 32,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        32
+      ]
+    },
+    {
+      "id": 33,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        33
+      ]
+    },
+    {
+      "id": 34,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        34
+      ]
+    },
+    {
+      "id": 35,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        35
+      ]
+    },
+    {
+      "id": 36,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        36
+      ]
+    },
+    {
+      "id": 37,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        37
+      ]
+    },
+    {
+      "id": 38,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        38
+      ]
+    },
+    {
+      "id": 39,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        39
+      ]
+    },
+    {
+      "id": 40,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        40
+      ]
+    },
+    {
+      "id": 41,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        41
+      ]
+    },
+    {
+      "id": 42,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        42
+      ]
+    },
+    {
+      "id": 43,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        43
+      ]
+    },
+    {
+      "id": 44,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        44
+      ]
+    },
+    {
+      "id": 45,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        45
+      ]
+    },
+    {
+      "id": 46,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        46
+      ]
+    },
+    {
+      "id": 47,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        47
+      ]
+    },
+    {
+      "id": 48,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        48
+      ]
+    },
+    {
+      "id": 49,
+      "probability": 0.02,
+      "stratum": "raw",
+      "represents": [
+        49
+      ]
+    }
+  ],
+  "raw_diagnostics": {
+    "scenarios": 50,
+    "ondemand_mean": 1187.48,
+    "ondemand_std": 178.73010266880058,
+    "aircraft_mean": 589.58,
+    "aircraft_std": 82.56224076416532,
+    "soc_mean": 42.19511974111879,
+    "soc_std": 6.8610623879583645,
+    "duration_counts": {
+      "1": 13957,
+      "2": 15522
+    },
+    "mean_stress": 0.9652278617129193
+  },
+  "booking_feasibility": {
+    "cut_ok": true,
+    "exact_ok": true,
+    "structurally_feasible": true
+  },
+  "parameters": {
+    "booking_share": 0.4,
+    "cvar": {
+      "alpha": 0.9,
+      "weight": 22.0,
+      "weight_booked": 2.0,
+      "weight_ondemand": 1.0
+    },
+    "max_initial_fleet": 40,
+    "charging_facilities": 35,
+    "max_departures": 17,
+    "total_passengers": 2000,
+    "expected_incoming_aircraft": 600.0,
+    "solver": {
+      "gap_rel": 0.05,
+      "time_limit": 3600.0
+    },
+    "threads": 16
+  },
+  "status": "NoSolution",
+  "proven_optimal": false,
+  "objective": null,
+  "mip_gap": null,
+  "dual_bound": 82958.58620344524,
+  "size": {
+    "variables": 1086386,
+    "integer_variables": 224473,
+    "binary_variables": 0,
+    "continuous_variables": 861913,
+    "constraints": 161115
+  },
+  "solver_info": {
+    "solve_wall_seconds": 3608.3312066,
+    "highs_version": "1.16.0",
+    "model_status": "kTimeLimit",
+    "primal_solution_status": 0,
+    "objective_function_value_min_sense": Infinity,
+    "mip_dual_bound_min_sense": -82958.58620344524,
+    "mip_gap": Infinity,
+    "mip_node_count": 0,
+    "simplex_iteration_count": 1175389,
+    "highs_run_time_seconds": 3600.8830719,
+    "threads_option": 16,
+    "time_limit_option": 3600.0,
+    "mip_rel_gap_option": 0.05,
+    "num_cols": 1086386,
+    "num_rows": 161115,
+    "num_nonzeros": 2407910
+  },
+  "timings": {
+    "demand_seconds": 0.21056940000016766,
+    "booking_screen_seconds": 0.06201669999973092,
+    "scenario_generation_seconds": 1.4999986888142303e-06,
+    "scenario_reduction_seconds": 1.7899999875226058e-05,
+    "model_input_seconds": 0.011032000000341213,
+    "model_variables_seconds": 8.34235119999903,
+    "model_constraints_seconds": 7.838568600000144,
+    "solve_call_seconds": 3608.3312066,
+    "total_seconds": 3626.9365900999983
+  },
+  "scenario_service": null
+}

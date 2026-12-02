@@ -1,0 +1,225 @@
+{
+  "preset": "full",
+  "seed": 61,
+  "formulation": "aggregated",
+  "solver_requested": "highs",
+  "periods": 56,
+  "destinations": [
+    "Dallas CBD",
+    "Dallas Love Field Airport",
+    "Arlington Municipal Airport",
+    "Fort Worth City Center",
+    "Mesquite Metro Airport",
+    "Dallas Executive Airport (RBD)",
+    "Denton Municipal Airport",
+    "Fort Worth Meacham International Airport",
+    "McKinney National Airport"
+  ],
+  "generated_scenarios": 30,
+  "reduced_scenarios": 4,
+  "scenario_reduction_applied": true,
+  "reduction": {
+    "retained": 4,
+    "effective_scenarios": 1.6363636363636365,
+    "max_probability": 0.7666666666666666,
+    "tail": 2,
+    "central": 2
+  },
+  "retained_scenarios": [
+    {
+      "id": 12,
+      "probability": 0.03333333333333333,
+      "stratum": "tail",
+      "represents": [
+        12
+      ]
+    },
+    {
+      "id": 14,
+      "probability": 0.06666666666666667,
+      "stratum": "tail",
+      "represents": [
+        6,
+        14
+      ]
+    },
+    {
+      "id": 25,
+      "probability": 0.13333333333333333,
+      "stratum": "central",
+      "represents": [
+        5,
+        24,
+        25,
+        28
+      ]
+    },
+    {
+      "id": 27,
+      "probability": 0.7666666666666666,
+      "stratum": "central",
+      "represents": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        27,
+        29
+      ]
+    }
+  ],
+  "raw_diagnostics": {
+    "scenarios": 30,
+    "ondemand_mean": 1214.2666666666667,
+    "ondemand_std": 138.01036998074537,
+    "aircraft_mean": 595.9,
+    "aircraft_std": 64.32643313599783,
+    "soc_mean": 42.091466135390284,
+    "soc_std": 6.729438558542027,
+    "duration_counts": {
+      "1": 8260,
+      "2": 9617
+    },
+    "mean_stress": 0.9422191644886396
+  },
+  "booking_feasibility": {
+    "cut_ok": true,
+    "exact_ok": true,
+    "structurally_feasible": true
+  },
+  "parameters": {
+    "booking_share": 0.4,
+    "cvar": {
+      "alpha": 0.9,
+      "weight": 22.0,
+      "weight_booked": 2.0,
+      "weight_ondemand": 1.0
+    },
+    "max_initial_fleet": 40,
+    "charging_facilities": 35,
+    "max_departures": 17,
+    "total_passengers": 2000,
+    "expected_incoming_aircraft": 600.0,
+    "solver": {
+      "gap_rel": 0.05,
+      "time_limit": 3600.0
+    },
+    "threads": 16
+  },
+  "status": "GapReached(2.91%)",
+  "proven_optimal": false,
+  "objective": 83925.26916423117,
+  "mip_gap": 0.02911106550237862,
+  "dual_bound": 86368.42317217571,
+  "size": {
+    "variables": 80152,
+    "integer_variables": 18313,
+    "binary_variables": 0,
+    "continuous_variables": 61839,
+    "constraints": 13322
+  },
+  "solver_info": {
+    "solve_wall_seconds": 1577.4260087999992,
+    "highs_version": "1.16.0",
+    "model_status": "kOptimal",
+    "primal_solution_status": 2,
+    "objective_function_value_min_sense": -83925.26916423102,
+    "mip_dual_bound_min_sense": -86368.42317217571,
+    "mip_gap": 0.02911106550237862,
+    "mip_node_count": 9311,
+    "simplex_iteration_count": 4958778,
+    "highs_run_time_seconds": 1576.9047852999993,
+    "threads_option": 16,
+    "time_limit_option": 3600.0,
+    "mip_rel_gap_option": 0.05,
+    "num_cols": 80152,
+    "num_rows": 13322,
+    "num_nonzeros": 178875
+  },
+  "timings": {
+    "demand_seconds": 2.9960690999996586,
+    "booking_screen_seconds": 0.07253369999853021,
+    "scenario_generation_seconds": 0.09081309999965015,
+    "scenario_reduction_seconds": 0.009997699999075849,
+    "model_input_seconds": 0.0008321000004798407,
+    "model_variables_seconds": 0.6347871999987547,
+    "model_constraints_seconds": 0.5860453000004782,
+    "solve_call_seconds": 1577.4260087999992,
+    "total_seconds": 1582.6773052999997
+  },
+  "scenario_service": [
+    {
+      "scenario": 12,
+      "probability": 0.0333,
+      "booked_demand": 800.0,
+      "booked_served": 800.0,
+      "booked_unserved": 0.0,
+      "ondemand_demand": 1092.0,
+      "ondemand_served": 1082.0,
+      "ondemand_unserved": 10.0,
+      "demand_total": 1892.0,
+      "served_total": 1882.0,
+      "unserved_total": 10.0,
+      "served_share": 0.9947
+    },
+    {
+      "scenario": 14,
+      "probability": 0.0667,
+      "booked_demand": 800.0,
+      "booked_served": 800.0,
+      "booked_unserved": 0.0,
+      "ondemand_demand": 1140.0,
+      "ondemand_served": 1128.0,
+      "ondemand_unserved": 12.0,
+      "demand_total": 1940.0,
+      "served_total": 1928.0,
+      "unserved_total": 12.0,
+      "served_share": 0.9938
+    },
+    {
+      "scenario": 25,
+      "probability": 0.1333,
+      "booked_demand": 800.0,
+      "booked_served": 800.0,
+      "booked_unserved": 0.0,
+      "ondemand_demand": 1152.0,
+      "ondemand_served": 1142.0,
+      "ondemand_unserved": 10.0,
+      "demand_total": 1952.0,
+      "served_total": 1942.0,
+      "unserved_total": 10.0,
+      "served_share": 0.9949
+    },
+    {
+      "scenario": 27,
+      "probability": 0.7667,
+      "booked_demand": 800.0,
+      "booked_served": 800.0,
+      "booked_unserved": 0.0,
+      "ondemand_demand": 1008.0,
+      "ondemand_served": 1004.0,
+      "ondemand_unserved": 4.0,
+      "demand_total": 1808.0,
+      "served_total": 1804.0,
+      "unserved_total": 4.0,
+      "served_share": 0.9978
+    }
+  ]
+}

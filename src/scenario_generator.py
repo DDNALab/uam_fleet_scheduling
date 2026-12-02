@@ -106,6 +106,8 @@ class Scenario:
     feature_vector: np.ndarray = None
     proxy_score: float = None
     stratum: str = None
+    #: Raw scenario ids whose probability mass a retained representative holds.
+    represents: list = None
 
     # Convenience accessors.
 

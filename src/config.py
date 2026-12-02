@@ -8,10 +8,17 @@ Units and formulation symbols are noted beside each constant.
 
 ``build_parameters(**overrides)`` collects them into the dictionary passed
 through the pipeline; overrides merge one level deep, so a sensitivity run
-changes only the key it varies. ``PAPER_BASE`` (end of file) restores the
-published parameter set::
+changes only the key it varies.
 
-    parameters = config.build_parameters(**config.PAPER_BASE)
+The module-level constants are the *pilot* instance (08:00-11:00, three
+destinations, 90 passengers). ``PRESETS`` holds named overrides on top of it;
+``"full"`` is the published full-scale case (``PAPER_BASE`` plus the nine
+destinations of ``VERTIPORTS_RAW`` + ``PAPER_VERTIPORTS``)::
+
+    parameters = config.build_preset_parameters("full", seed=61)
+
+The vertiport network travels inside the parameter block (``vertiports``,
+``destinations``), so a preset never has to mutate module state.
 """
 
 from pathlib import Path
@@ -20,12 +27,13 @@ from pathlib import Path
 # ============================================================
 # 1. Planning horizon
 # ============================================================
-# Test case: 09:00-10:00, i.e. four 15-minute periods.
-# ``PAPER_BASE`` (end of file) restores the published 14-hour horizon.
+# Pilot case: 08:00-11:00, i.e. twelve 15-minute periods.
+# The "full" preset (``PRESETS``, end of file) uses the published 06:00-20:00
+# horizon, 56 periods.
 
 HORIZON_START = 8 * 60          # minutes after midnight -> 08:00
 
-HORIZON_END = 11 * 60           # minutes after midnight -> 12:00
+HORIZON_END = 11 * 60           # minutes after midnight -> 11:00
 
 #: Period length in minutes. Sensitivity: 5, 10, 15.
 BIN_SIZE = 15
@@ -117,7 +125,8 @@ LOS_PERIODS = los_periods()
 # 5. Baseline demand and booking share
 # ============================================================
 # Expected passengers over the horizon, split into advance bookings (share
-# ``phi_B``) and stochastic on-demand requests. Test case uses 20.
+# ``phi_B``) and stochastic on-demand requests. Pilot case uses 90; the full
+# preset uses 2000.
 
 TOTAL_PASSENGER_TRIPS = 90         # expected passengers over the horizon
 
@@ -136,11 +145,13 @@ ADVANCE_BOOKING_SHARE_RANGE = (0.20, 0.30, 0.40, 0.50, 0.60, 0.70)
 AIRCRAFT_PASSENGER_RATIO = 0.30     # expected incoming aircraft per passenger
 
 #: Mean stochastic incoming aircraft over the whole horizon:
-#: 0.30 * 20 = 6 in the test case.
+#: 0.30 * 90 = 27 in the pilot case, 0.30 * 2000 = 600 in the full preset.
+#: ``build_parameters`` recomputes it whenever ``total_passengers`` or
+#: ``aircraft_passenger_ratio`` is overridden.
 EXPECTED_INCOMING_AIRCRAFT = AIRCRAFT_PASSENGER_RATIO * TOTAL_PASSENGER_TRIPS
 
-# EXPERIMENTAL: no calibrated value; the published base case uses 40.
-# 5 keeps the test case supply-scarce so the CVaR terms actually bind.
+# EXPERIMENTAL: no calibrated value; the published base case (full preset)
+# uses 40. 6 keeps the pilot case supply-scarce so the CVaR terms actually bind.
 MAX_INITIAL_FLEET = 6
 
 #: Fleet-cap sensitivity grid.
@@ -264,7 +275,7 @@ ARRIVAL_FACTOR_BETA = 0.35          # beta_e
 # ============================================================
 # 12. Scenario generation and reduction
 # ============================================================
-# Test case: 30 raw scenarios reduced to 4; ``PAPER_BASE`` restores 100 -> 10.
+# Pilot case: 30 raw scenarios reduced to 4; the full preset uses 100 -> 10.
 # The tail stratum still gets max(2, round(0.30 * 4)) = 2 representatives.
 
 RAW_SCENARIOS = 30
@@ -301,8 +312,8 @@ SOLVER_TIME_LIMIT = 3600
 # ============================================================
 # 14. Vertiport network
 # ============================================================
-# Test case: the DFW hub plus three nearby destinations; ``PAPER_VERTIPORTS``
-# holds the six omitted ones.
+# Pilot case: the DFW hub plus three nearby destinations; ``PAPER_VERTIPORTS``
+# holds the six omitted ones, which the full preset adds back.
 
 HUB_NAME = "DFW Airport"
 
@@ -373,8 +384,9 @@ M_PEAK = 1.5                # m_peak
 M_SHOULDER = 1.05           # m_shoulder
 M_OFF = 0.6                 # m_off
 
-#: The test window (09:00-10:00) lies entirely in the shoulder block, so the
-#: time-of-use structure is inactive there.
+#: The pilot window (08:00-11:00) lies entirely in the shoulder block, so the
+#: time-of-use structure is inactive there; the full 06:00-20:00 horizon
+#: crosses into the 16:00-21:00 peak block.
 PEAK_HOUR_WINDOWS = ((16, 21),)
 OFF_HOUR_WINDOWS = ((0, 6), (21, 24))
 
@@ -515,14 +527,44 @@ def build_parameters(**overrides):
             "gap_rel": SOLVER_GAP_REL,
             "time_limit": SOLVER_TIME_LIMIT,
         },
+
+        # ---- vertiport network -----------------------------------------
+        # Carried in the block so a preset can change the network without
+        # mutating module state; ``destinations`` keeps the vertiport order.
+        "hub": HUB_NAME,
+        "vertiports": dict(VERTIPORTS_RAW),
+        "destinations": list(ACTIVE_DESTINATIONS),
     }
 
     for key, value in overrides.items():
 
-        if isinstance(value, dict) and isinstance(parameters.get(key), dict):
+        # ``vertiports`` is a full replacement, never a merge: merging would
+        # keep the pilot network underneath any requested one.
+        if (
+            key != "vertiports"
+            and isinstance(value, dict)
+            and isinstance(parameters.get(key), dict)
+        ):
             parameters[key].update(value)
         else:
             parameters[key] = value
+
+    # ---- keep the network internally consistent -------------------------
+    if "vertiports" in overrides and "destinations" not in overrides:
+        parameters["destinations"] = [
+            name for name in parameters["vertiports"] if name != parameters["hub"]
+        ]
+
+    # ---- keep the expected aircraft supply consistent -------------------
+    # ``expected_incoming_aircraft`` is derived from the passenger total; a
+    # stale pilot value would survive a ``total_passengers`` override.
+    if (
+        ("total_passengers" in overrides or "aircraft_passenger_ratio" in overrides)
+        and "expected_incoming_aircraft" not in overrides
+    ):
+        parameters["expected_incoming_aircraft"] = float(
+            parameters["aircraft_passenger_ratio"]
+        ) * float(parameters["total_passengers"])
 
     # ---- keep the time grid internally consistent -----------------------
     # ``periods`` and ``los_periods`` are derived; recompute them when the
@@ -552,19 +594,77 @@ def build_parameters(**overrides):
 
 
 # ============================================================
-# 19. Paper base case (restores the published parameter set)
+# 19. Paper base case (the published full-scale parameter set)
 # ============================================================
-# ``config.build_parameters(**config.PAPER_BASE)`` runs the published case; the
-# destination set is module state, so merge ``PAPER_VERTIPORTS`` separately.
+# Only the keys that differ from the pilot constants above. Every other
+# physical, economic and uncertainty parameter (booking share 0.40, aircraft /
+# passenger ratio 0.30, 35 chargers, 17 departures per period, 4 seats,
+# 110 kWh, 120 kW, 70 % departure SoC, arrival SoC 20-60 %, 30-minute wait,
+# CVaR 0.90 / 22 / 2 / 1) is already the published value.
 
 PAPER_BASE = {
-    "horizon": {"start": 6 * 60, "end": 20 * 60, "bin_size": 15},   # 14 h
+    "horizon": {"start": 6 * 60, "end": 20 * 60, "bin_size": 15},   # 14 h, 56 periods
     "total_passengers": 2000,
     "max_initial_fleet": 40,
     "raw_scenarios": 100,
     "optimization_scenarios": 10,
     "out_of_sample_scenarios": 500,
 }
+
+
+# ============================================================
+# 19b. Named presets
+# ============================================================
+# ``pilot`` is the module defaults; ``full`` is ``PAPER_BASE`` plus the full
+# nine-destination network. Explicit overrides (CLI flags) win over a preset.
+
+FULL_SCALE = {
+    **PAPER_BASE,
+    "vertiports": {**VERTIPORTS_RAW, **PAPER_VERTIPORTS},
+}
+
+PRESETS = {
+    "pilot": {},
+    "full": FULL_SCALE,
+}
+
+
+def build_preset_parameters(preset="pilot", **overrides):
+    """
+    ``build_parameters`` for a named preset, with explicit overrides on top.
+
+    The preset and the overrides merge one level deep (an override of
+    ``cvar={"weight": 0}`` keeps the preset's other CVaR keys), and the
+    derived grid, network and aircraft-supply values are recomputed once on
+    the combined block.
+    """
+    preset = (preset or "pilot").lower()
+
+    if preset not in PRESETS:
+        raise ValueError(
+            "unknown preset %r; choose one of %s" % (preset, ", ".join(PRESETS))
+        )
+
+    combined = {
+        key: (dict(value) if isinstance(value, dict) else value)
+        for key, value in PRESETS[preset].items()
+    }
+
+    for key, value in overrides.items():
+        if (
+            key != "vertiports"
+            and isinstance(value, dict)
+            and isinstance(combined.get(key), dict)
+        ):
+            combined[key].update(value)
+        else:
+            combined[key] = value
+
+    parameters = build_parameters(**combined)
+
+    parameters["preset"] = preset
+
+    return parameters
 
 
 # ============================================================

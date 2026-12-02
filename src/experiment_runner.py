@@ -8,6 +8,7 @@ Usage::
 
     python run_experiment.py
     python run_experiment.py --formulation aggregated --theta 0
+    python run_experiment.py --preset full --raw-scenarios 30 --optimization-scenarios 4
 
 The modules in ``src/`` are plain top-level modules, not a package, so this
 file is also runnable on its own (``python src/experiment_runner.py``): the
@@ -16,12 +17,14 @@ script directory is already first on ``sys.path``.
 
 import argparse
 import json
+import time
+from pathlib import Path
 from pprint import pprint
 
 import numpy as np
 
 import config
-from config import RESULTS_DIR, build_parameters
+from config import RESULTS_DIR, build_preset_parameters
 
 from demand_model import build_baseline_demand
 
@@ -80,20 +83,29 @@ def get_formulation(name):
 # Spatial demand with a graceful fallback
 # ============================================================
 
-def build_spatial_demand():
+def build_spatial_demand(parameters=None):
     """
     Build spatial demand from the ACS/gravity pipeline.
 
-    Returns ``(od_table, time_profile)``. If the census shapefile, the ACS
-    extract or geopandas is missing, fall back to equal destination shares so
-    the pipeline stays runnable; the fallback is announced because it is not
-    the case-study data.
+    Returns ``(od_table, time_profile)``. ``parameters`` supplies the vertiport
+    network, horizon and passenger total, so the profile has one weight per
+    modeled period of *this* instance; without it the pilot constants are used.
+    If the census shapefile, the ACS extract or geopandas is missing, fall back
+    to equal destination shares so the pipeline stays runnable; the fallback is
+    announced because it is not the case-study data.
     """
     try:
 
         from uam_data_pipeline import build_uam_data
 
-        data = build_uam_data()
+        if parameters is None:
+            data = build_uam_data()
+        else:
+            data = build_uam_data(
+                vertiports=parameters["vertiports"],
+                horizon=parameters["horizon"],
+                total_passengers=parameters["total_passengers"],
+            )
 
         return data["od_demand"], data["time_profile"]["weight"].values
 
@@ -134,13 +146,33 @@ def run_experiment(
     time_limit=None,
     gap=None,
     verbose=True,
+    preset="pilot",
+    no_reduction=False,
+    raw_scenario_set=None,
+    output_dir=None,
+    solver_log=None,
+    threads=None,
+    on_raw_scenarios=None,
 ):
     """
     Run the full workflow and return every intermediate artefact.
 
     Keyword arguments override the configuration factors; ``None`` keeps the
-    configured value.
+    configured value (pilot defaults, or the selected ``preset``).
+
+    ``no_reduction`` skips scenario reduction and optimizes over every raw
+    scenario at its original probability. ``raw_scenario_set`` supplies an
+    already-generated raw ensemble (e.g. reloaded from disk) instead of
+    sampling one. ``output_dir`` receives ``run_summary.json`` and the CSV dump
+    instead of ``output/results``; ``solver_log`` is a HiGHS log file path;
+    ``threads`` fixes the solver thread count. ``on_raw_scenarios(raw,
+    baseline, parameters)`` is called right after the raw ensemble exists and
+    before reduction touches it (used to save the ensemble immediately).
     """
+    timings = {}
+
+    run_started = time.perf_counter()
+
     overrides = {}
 
     if seed is not None:
@@ -205,7 +237,7 @@ def run_experiment(
 
         overrides["solver"] = solver_overrides
 
-    parameters = build_parameters(**overrides)
+    parameters = build_preset_parameters(preset, **overrides)
 
     # Cost-profile diagnostic: the costs the model receives must be exactly
     # the costs of the selected profile, not a stale copy.
@@ -231,10 +263,15 @@ def run_experiment(
         "from the selected configuration profile."
     )
 
-    destinations = None
+    # The destination set comes from the parameter block (preset network), not
+    # from the module-level pilot list.
+    destinations = list(parameters["destinations"])
 
     if n_destinations is not None:
-        destinations = list(config.ACTIVE_DESTINATIONS[: int(n_destinations)])
+        destinations = destinations[: int(n_destinations)]
+
+    if verbose:
+        print("PRESET:", parameters.get("preset", preset))
 
     np.random.seed(int(parameters["seed"]))
 
@@ -243,7 +280,9 @@ def run_experiment(
     if verbose:
         print("\n[1] Building spatial and temporal demand...")
 
-    od_table, profile = build_spatial_demand()
+    stage_started = time.perf_counter()
+
+    od_table, profile = build_spatial_demand(parameters)
 
     baseline = build_baseline_demand(
         od_table=od_table,
@@ -253,7 +292,26 @@ def run_experiment(
         destinations=destinations,
         n_periods=n_periods,
         bin_size=parameters["bin_size"],
+        horizon_start=parameters["horizon"]["start"],
+        vertiports=parameters["vertiports"],
     )
+
+    # Grid consistency: without an explicit --n-periods the demand profile must
+    # cover exactly the configured horizon. A mismatch means some module built
+    # demand on a different horizon than the model, which would otherwise pass
+    # silently (the model takes its periods from the baseline).
+    if n_periods is None and len(baseline["periods"]) != int(parameters["periods"]):
+        raise RuntimeError(
+            "demand grid has %d periods but the configured horizon has %d"
+            % (len(baseline["periods"]), int(parameters["periods"]))
+        )
+
+    missing_fares = [d for d in destinations if d not in baseline["fares"]]
+
+    if missing_fares:
+        raise RuntimeError("no fare/distance for destinations %s" % missing_fares)
+
+    timings["demand_seconds"] = time.perf_counter() - stage_started
 
     if verbose:
         print(
@@ -271,12 +329,16 @@ def run_experiment(
 
     from feasibility import screen_booking_share
 
+    stage_started = time.perf_counter()
+
     screen = screen_booking_share(
         baseline["booked"],
         baseline["destinations"],
         baseline["periods"],
         parameters,
     )
+
+    timings["booking_screen_seconds"] = time.perf_counter() - stage_started
 
     if verbose:
         print(
@@ -318,12 +380,24 @@ def run_experiment(
     if verbose:
         print("\n[2] Generating correlated scenarios (Section 5.1)...")
 
-    raw = generate_scenarios(
-        baseline,
-        n_scenarios=parameters["raw_scenarios"],
-        seed=parameters["seed"],
-        parameters=parameters,
-    )
+    stage_started = time.perf_counter()
+
+    if raw_scenario_set is not None:
+        # A supplied ensemble (e.g. saved by an earlier run) is used as is;
+        # the caller is responsible for checking that it matches this instance.
+        raw = list(raw_scenario_set)
+    else:
+        raw = generate_scenarios(
+            baseline,
+            n_scenarios=parameters["raw_scenarios"],
+            seed=parameters["seed"],
+            parameters=parameters,
+        )
+
+    timings["scenario_generation_seconds"] = time.perf_counter() - stage_started
+
+    if on_raw_scenarios is not None:
+        on_raw_scenarios(raw, baseline, parameters)
 
     raw_diagnostics = scenario_diagnostics(raw)
 
@@ -338,15 +412,36 @@ def run_experiment(
 
     # Tail-preserving scenario reduction.
 
-    if verbose:
-        print("\n[3] Tail-preserving scenario reduction (Section 5.2)...")
+    stage_started = time.perf_counter()
 
-    reduced = reduce_scenarios(
-        raw,
-        target_size=parameters["optimization_scenarios"],
-        parameters=parameters,
-        booked=baseline["booked"],
-    )
+    if no_reduction:
+
+        # Optimize over every raw scenario at its original (uniform) sampling
+        # probability; reduction is not called at all.
+        if verbose:
+            print("\n[3] Scenario reduction skipped (--no-reduction)...")
+
+        reduced = list(raw)
+
+        for scenario in reduced:
+            scenario.stratum = "raw"
+            scenario.represents = [int(scenario.id)]
+
+        parameters["optimization_scenarios"] = len(reduced)
+
+    else:
+
+        if verbose:
+            print("\n[3] Tail-preserving scenario reduction (Section 5.2)...")
+
+        reduced = reduce_scenarios(
+            raw,
+            target_size=parameters["optimization_scenarios"],
+            parameters=parameters,
+            booked=baseline["booked"],
+        )
+
+    timings["scenario_reduction_seconds"] = time.perf_counter() - stage_started
 
     reduced_diagnostics = reduction_diagnostics(reduced)
 
@@ -376,12 +471,16 @@ def run_experiment(
     if verbose:
         print("\n[4] Assembling optimization input...")
 
+    stage_started = time.perf_counter()
+
     model_input = build_model_input(
         reduced,
         baseline=baseline,
         parameters=parameters,
         destinations=destinations,
     )
+
+    timings["model_input_seconds"] = time.perf_counter() - stage_started
 
     # Solve. Results stay unset when ``solve`` is False.
 
@@ -398,9 +497,17 @@ def run_experiment(
         if verbose:
             print("\n[5] Building the %s formulation..." % formulation_name)
 
+        stage_started = time.perf_counter()
+
         model_data = build_model(model_input)
 
+        timings["model_variables_seconds"] = time.perf_counter() - stage_started
+
+        stage_started = time.perf_counter()
+
         model = add_constraints(model_data)
+
+        timings["model_constraints_seconds"] = time.perf_counter() - stage_started
 
         from stochastic_model import formulation_size
 
@@ -418,12 +525,21 @@ def run_experiment(
             )
             print("\n[6] Solving...")
 
+        if solver_log is not None:
+            Path(solver_log).parent.mkdir(parents=True, exist_ok=True)
+
         results = solve_model(
             model,
             solver=solver,
             time_limit=parameters["solver"]["time_limit"],
             gap_rel=parameters["solver"]["gap_rel"],
+            threads=int(threads) if threads else 0,
+            log_path=None if solver_log is None else str(solver_log),
             verbose=False,
+        )
+
+        timings["solve_call_seconds"] = results.get("solver_info", {}).get(
+            "solve_wall_seconds"
         )
 
         if verbose:
@@ -463,9 +579,12 @@ def run_experiment(
                 status=results.get("status"),
             )
 
-        if export:
+        if export and results.get("objective") is not None:
 
-            written = export_solution(model_data)
+            written = export_solution(
+                model_data,
+                out_dir=None if output_dir is None else Path(output_dir) / "solution_dump",
+            )
 
             if verbose:
                 print("\n[7] Exported %d CSV files" % len(written))
@@ -494,12 +613,28 @@ def run_experiment(
                 % (type(error).__name__, error)
             )
 
+    timings["total_seconds"] = time.perf_counter() - run_started
+
     summary = {
+        "preset": parameters.get("preset", preset),
         "seed": parameters["seed"],
         "formulation": formulation,
+        "solver_requested": solver,
+        "periods": len(baseline["periods"]),
+        "destinations": list(baseline["destinations"]),
         "generated_scenarios": len(raw),
         "reduced_scenarios": len(reduced),
+        "scenario_reduction_applied": not no_reduction,
         "reduction": reduced_diagnostics,
+        "retained_scenarios": [
+            {
+                "id": int(s.id),
+                "probability": float(s.probability),
+                "stratum": s.stratum,
+                "represents": s.represents,
+            }
+            for s in reduced
+        ],
         "raw_diagnostics": {
             key: value
             for key, value in raw_diagnostics.items()
@@ -516,6 +651,9 @@ def run_experiment(
             "charging_facilities": parameters["charging_facilities"],
             "max_departures": parameters["max_departures"],
             "total_passengers": parameters["total_passengers"],
+            "expected_incoming_aircraft": parameters["expected_incoming_aircraft"],
+            "solver": parameters["solver"],
+            "threads": threads,
         },
         "status": results["status"],
         "proven_optimal": results.get("proven_optimal"),
@@ -523,6 +661,8 @@ def run_experiment(
         "mip_gap": results.get("gap"),
         "dual_bound": results.get("bound"),
         "size": results.get("size"),
+        "solver_info": results.get("solver_info"),
+        "timings": timings,
         "scenario_service": service_rows,
     }
 
@@ -530,9 +670,11 @@ def run_experiment(
 
     try:
 
-        RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+        target_dir = RESULTS_DIR if output_dir is None else Path(output_dir)
 
-        written = RESULTS_DIR / "run_summary.json"
+        target_dir.mkdir(parents=True, exist_ok=True)
+
+        written = target_dir / "run_summary.json"
 
         written.write_text(
             json.dumps(summary, indent=2, default=float), encoding="utf-8"
@@ -796,9 +938,52 @@ def main():
         )
     )
 
+    parser.add_argument(
+        "--preset",
+        default="pilot",
+        choices=sorted(config.PRESETS),
+        help=(
+            "'pilot' (default): 08:00-11:00, 3 destinations, 90 passengers. "
+            "'full': 06:00-20:00 (56 periods), 9 destinations, 2000 passengers, "
+            "fleet cap 40, 100 raw -> 10 retained scenarios. Explicit flags "
+            "below override the preset."
+        ),
+    )
+
     parser.add_argument("--seed", type=int, default=None)
 
     parser.add_argument("--skip-solve", action="store_true")
+
+    parser.add_argument(
+        "--no-reduction",
+        action="store_true",
+        help=(
+            "skip scenario reduction: optimize over every raw scenario at its "
+            "original probability (--optimization-scenarios is then ignored)"
+        ),
+    )
+
+    parser.add_argument(
+        "--threads",
+        type=int,
+        default=None,
+        help="solver thread count (default: solver's own choice)",
+    )
+
+    parser.add_argument(
+        "--solver-log",
+        default=None,
+        help="write the full HiGHS log (presolve and branch-and-bound) to this file",
+    )
+
+    parser.add_argument(
+        "--output-dir",
+        default=None,
+        help=(
+            "directory for run_summary.json and the --export CSV dump "
+            "(default output/results)"
+        ),
+    )
 
     parser.add_argument(
         "--solver",
@@ -847,7 +1032,7 @@ def main():
         type=int,
         default=None,
         help=(
-            "fleet cap N_fleet (default 40). Lower it to create a scarce ready "
+            "fleet cap N_fleet (pilot default 6, full preset 40). Lower it to create a scarce ready "
             "fleet -- and to make the indexed formulation solvable, since every "
             "candidate initial aircraft is an explicit variable block there."
         ),
@@ -951,6 +1136,11 @@ def main():
             cost_profile=args.cost_profile,
             time_limit=args.time_limit,
             gap=args.gap,
+            preset=args.preset,
+            no_reduction=args.no_reduction,
+            output_dir=args.output_dir,
+            solver_log=args.solver_log,
+            threads=args.threads,
         )
     except RuntimeError as error:
         # Most often an unavailable solver; a traceback buries the actionable part.

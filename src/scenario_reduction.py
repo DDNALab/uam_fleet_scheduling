@@ -310,7 +310,7 @@ def allocate_strata(n_available_tail, n_available_central, target_size, paramete
 # 4. Backward reduction
 # ============================================================
 
-def backward_reduce(features, probabilities, target_size):
+def backward_reduce(features, probabilities, target_size, return_assignment=False):
     """
     Classical backward reduction on a fixed point set.
 
@@ -327,12 +327,15 @@ def backward_reduce(features, probabilities, target_size):
         ``(n,)`` scenario probabilities.
     target_size : int
         Number of scenarios to retain.
+    return_assignment : bool, optional
+        Also return ``owner``, the retained index each input point's mass ended
+        up on (diagnostic only; it does not change the reduction).
 
     Returns
     -------
-    (numpy.ndarray, numpy.ndarray)
+    (numpy.ndarray, numpy.ndarray[, numpy.ndarray])
         Original indices of the retained scenarios (ascending) and their
-        probabilities.
+        probabilities, plus ``owner`` when requested.
     """
 
     features = np.asarray(features, dtype=float)
@@ -344,11 +347,15 @@ def backward_reduce(features, probabilities, target_size):
     target_size = int(max(1, min(target_size, n)))
 
     if n == 0:
-        return np.zeros(0, dtype=int), np.zeros(0)
+        empty = (np.zeros(0, dtype=int), np.zeros(0))
+        return empty + (np.zeros(0, dtype=int),) if return_assignment else empty
 
     distance = squared_distance_matrix(features)
 
     alive = np.ones(n, dtype=bool)
+
+    # owner[i]: the surviving point that currently holds point i's mass.
+    owner = np.arange(n)
 
     for _ in range(n - target_size):
 
@@ -377,7 +384,12 @@ def backward_reduce(features, probabilities, target_size):
 
         alive[victim] = False
 
+        owner[owner == victim] = target
+
     retained = np.flatnonzero(alive)
+
+    if return_assignment:
+        return retained, probabilities[retained], owner
 
     return retained, probabilities[retained]
 
@@ -535,8 +547,8 @@ def reduce_scenarios(
 
             local_weights = np.full(len(indices), raw_weight)
 
-            kept, kept_weights = backward_reduce(
-                local_features, local_weights, requested
+            kept, kept_weights, owner = backward_reduce(
+                local_features, local_weights, requested, return_assignment=True
             )
 
             for position, weight in zip(kept, kept_weights):
@@ -544,6 +556,10 @@ def reduce_scenarios(
                 retained_indices.append(global_index)
                 probabilities[global_index] = float(weight)
                 scenarios[global_index].stratum = label
+                scenarios[global_index].represents = [
+                    int(scenarios[int(indices[member])].id)
+                    for member in np.flatnonzero(owner == position)
+                ]
 
         # Defensive top-up if a stratum was too small to fill its allocation.
         if len(retained_indices) < target_size:
@@ -562,6 +578,7 @@ def reduce_scenarios(
                 retained_indices.append(index)
                 probabilities[index] = raw_weight
                 scenarios[index].stratum = scenarios[index].stratum or "central"
+                scenarios[index].represents = [int(scenarios[index].id)]
                 shortfall -= 1
 
         retained_indices = sorted(set(retained_indices))
@@ -573,9 +590,16 @@ def reduce_scenarios(
 
         local_weights = np.full(len(scenarios), 1.0 / len(scenarios))
 
-        kept, kept_weights = backward_reduce(features, local_weights, target_size)
+        kept, kept_weights, owner = backward_reduce(
+            features, local_weights, target_size, return_assignment=True
+        )
 
         retained_indices = [int(index) for index in kept]
+
+        for index in retained_indices:
+            scenarios[index].represents = [
+                int(scenarios[int(member)].id) for member in np.flatnonzero(owner == index)
+            ]
 
         probabilities = np.zeros(len(scenarios), dtype=float)
 

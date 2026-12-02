@@ -1,0 +1,5 @@
+scenario,probability,booked_demand,booked_served,booked_unserved,ondemand_demand,ondemand_served,ondemand_unserved,demand_total,served_total,unserved_total,served_share
+12,0.033333,800.0,800.0,0.0,1092.0,1082.0,10.0,1892.0,1882.0,10.0,0.994715
+14,0.066667,800.0,800.0,0.0,1140.0,1128.0,12.0,1940.0,1928.0,12.0,0.993814
+25,0.133333,800.0,800.0,0.0,1152.0,1142.0,10.0,1952.0,1942.0,10.0,0.994877
+27,0.766667,800.0,800.0,0.0,1008.0,1004.0,4.0,1808.0,1804.0,4.0,0.997788

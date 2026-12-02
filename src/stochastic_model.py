@@ -1218,12 +1218,37 @@ def _make_solver(
 
     if solver_name == "HIGHS":
 
+        # pulp.HiGHS forwards unknown keywords as HiGHS option names, so the
+        # log goes through HiGHS' own ``log_file`` option (``logPath`` is not
+        # a HiGHS option). ``msg=False`` sets ``output_flag=False``, which
+        # also silences the log file, so logging needs ``msg=True`` with the
+        # console copy switched off separately.
+        log_options = {}
+
+        if log_path:
+            log_options["log_file"] = str(log_path)
+            log_options["log_to_console"] = bool(verbose)
+
+        # HiGHS keeps one process-wide thread scheduler, created by the first
+        # solve (here usually the booking-feasibility screen, at the default
+        # size). Requesting a different ``threads`` value later is rejected
+        # with an error and the run returns no solution, so the scheduler is
+        # reset before an explicit thread count is applied.
+        if threads:
+            try:
+                import highspy
+
+                # Static in highspy 1.16; the bool is HiGHS' ``blocking`` flag.
+                highspy.Highs.resetThreadScheduler(True)
+            except Exception as error:  # pragma: no cover - version dependent
+                print("[warning] could not reset the HiGHS thread scheduler (%s)" % error)
+
         solver = pulp.HiGHS(
-            msg=verbose,
+            msg=bool(verbose or log_path),
             timeLimit=time_limit,
             gapRel=gap_rel,
             threads=threads or None,
-            logPath=log_path,
+            **log_options,
         )
 
         if not solver.available():
@@ -1246,6 +1271,54 @@ def _make_solver(
         return solver, None
 
     return None, "unknown solver %r" % solver_name
+
+
+def _highs_facts(highs, info, model_status):
+    """
+    Raw HiGHS termination facts in HiGHS' own (minimization) sense.
+
+    Every lookup is guarded on its own: this is reporting only and must never
+    change how the solve status is classified.
+    """
+    facts = {}
+
+    def record(key, getter):
+        try:
+            facts[key] = getter()
+        except Exception as error:  # pragma: no cover - version dependent
+            facts[key] = None
+            facts.setdefault("_unavailable", {})[key] = str(error)
+
+    def option(name):
+        value = highs.getOptionValue(name)
+        # Older highspy returns (status, value).
+        return value[1] if isinstance(value, tuple) else value
+
+    def package_version():
+        from importlib.metadata import version
+
+        return version("highspy")
+
+    record("highs_version", package_version)
+    record("model_status", lambda: model_status.name)
+    record("primal_solution_status", lambda: int(info.primal_solution_status))
+    record(
+        "objective_function_value_min_sense",
+        lambda: float(info.objective_function_value),
+    )
+    record("mip_dual_bound_min_sense", lambda: float(info.mip_dual_bound))
+    record("mip_gap", lambda: float(info.mip_gap))
+    record("mip_node_count", lambda: int(info.mip_node_count))
+    record("simplex_iteration_count", lambda: int(info.simplex_iteration_count))
+    record("highs_run_time_seconds", lambda: float(highs.getRunTime()))
+    record("threads_option", lambda: option("threads"))
+    record("time_limit_option", lambda: option("time_limit"))
+    record("mip_rel_gap_option", lambda: option("mip_rel_gap"))
+    record("num_cols", lambda: int(highs.getNumCol()))
+    record("num_rows", lambda: int(highs.getNumRow()))
+    record("num_nonzeros", lambda: int(highs.getNumNz()))
+
+    return facts
 
 
 def solve_model(
@@ -1348,7 +1421,13 @@ def solve_model(
 
     print("[info] solving with %s" % solver_name)
 
+    import time as _time
+
+    solve_started = _time.perf_counter()
+
     model.solve(solver_instance)
+
+    solve_wall = _time.perf_counter() - solve_started
 
     status = pulp.LpStatus[model.status]
 
@@ -1359,6 +1438,9 @@ def solve_model(
     gap = None
 
     has_solution = True
+
+    # Raw solver-side facts, recorded independently of PuLP's status mapping.
+    solver_info = {"solve_wall_seconds": solve_wall}
 
     if solver_name == "HIGHS":
 
@@ -1371,6 +1453,8 @@ def solve_model(
             model_status = highs.getModelStatus()
 
             info = highs.getInfo()
+
+            solver_info.update(_highs_facts(highs, info, model_status))
 
             # HiGHS minimizes, so PuLP negates our objective; ``mip_dual_bound``
             # is the bound and must be negated back into our sign convention.
@@ -1534,4 +1618,6 @@ def solve_model(
         "bound": bound,
         "gap": gap,
         "size": size,
+        "has_solution": has_solution,
+        "solver_info": solver_info,
     }

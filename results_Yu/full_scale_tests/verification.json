@@ -1,0 +1,488 @@
+{
+  "generated_at": "2026-12-01T14:25:23",
+  "all_ok": true,
+  "checks": [
+    {
+      "check": "full preset: horizon start (min)",
+      "ok": true,
+      "detail": {
+        "actual": 360,
+        "expected": 360
+      }
+    },
+    {
+      "check": "full preset: horizon end (min)",
+      "ok": true,
+      "detail": {
+        "actual": 1200,
+        "expected": 1200
+      }
+    },
+    {
+      "check": "full preset: bin size (min)",
+      "ok": true,
+      "detail": {
+        "actual": 15,
+        "expected": 15
+      }
+    },
+    {
+      "check": "full preset: periods",
+      "ok": true,
+      "detail": {
+        "actual": 56,
+        "expected": 56
+      }
+    },
+    {
+      "check": "full preset: expected passengers",
+      "ok": true,
+      "detail": {
+        "actual": 2000,
+        "expected": 2000
+      }
+    },
+    {
+      "check": "full preset: booking share",
+      "ok": true,
+      "detail": {
+        "actual": 0.4,
+        "expected": 0.4
+      }
+    },
+    {
+      "check": "full preset: destinations",
+      "ok": true,
+      "detail": {
+        "actual": 9,
+        "expected": 9
+      }
+    },
+    {
+      "check": "full preset: max initial fleet",
+      "ok": true,
+      "detail": {
+        "actual": 40,
+        "expected": 40
+      }
+    },
+    {
+      "check": "full preset: aircraft/passenger ratio",
+      "ok": true,
+      "detail": {
+        "actual": 0.3,
+        "expected": 0.3
+      }
+    },
+    {
+      "check": "full preset: expected incoming aircraft",
+      "ok": true,
+      "detail": {
+        "actual": 600.0,
+        "expected": 600.0
+      }
+    },
+    {
+      "check": "full preset: charging units",
+      "ok": true,
+      "detail": {
+        "actual": 35,
+        "expected": 35
+      }
+    },
+    {
+      "check": "full preset: max departures / period",
+      "ok": true,
+      "detail": {
+        "actual": 17,
+        "expected": 17
+      }
+    },
+    {
+      "check": "full preset: seats / aircraft",
+      "ok": true,
+      "detail": {
+        "actual": 4,
+        "expected": 4
+      }
+    },
+    {
+      "check": "full preset: battery kWh",
+      "ok": true,
+      "detail": {
+        "actual": 110.0,
+        "expected": 110.0
+      }
+    },
+    {
+      "check": "full preset: charging kW",
+      "ok": true,
+      "detail": {
+        "actual": 120.0,
+        "expected": 120.0
+      }
+    },
+    {
+      "check": "full preset: departure SoC %",
+      "ok": true,
+      "detail": {
+        "actual": 70.0,
+        "expected": 70.0
+      }
+    },
+    {
+      "check": "full preset: arrival SoC min %",
+      "ok": true,
+      "detail": {
+        "actual": 20.0,
+        "expected": 20.0
+      }
+    },
+    {
+      "check": "full preset: arrival SoC max %",
+      "ok": true,
+      "detail": {
+        "actual": 60.0,
+        "expected": 60.0
+      }
+    },
+    {
+      "check": "full preset: max wait (periods of 15 min = 30 min)",
+      "ok": true,
+      "detail": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "check": "full preset: CVaR alpha",
+      "ok": true,
+      "detail": {
+        "actual": 0.9,
+        "expected": 0.9
+      }
+    },
+    {
+      "check": "full preset: CVaR weight",
+      "ok": true,
+      "detail": {
+        "actual": 22.0,
+        "expected": 22.0
+      }
+    },
+    {
+      "check": "full preset: booked risk weight",
+      "ok": true,
+      "detail": {
+        "actual": 2.0,
+        "expected": 2.0
+      }
+    },
+    {
+      "check": "full preset: on-demand risk weight",
+      "ok": true,
+      "detail": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "check": "full preset: default raw scenarios",
+      "ok": true,
+      "detail": {
+        "actual": 100,
+        "expected": 100
+      }
+    },
+    {
+      "check": "full preset: default retained scenarios",
+      "ok": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "check": "all other parameters equal the pilot defaults",
+      "ok": true,
+      "detail": "identical"
+    },
+    {
+      "check": "explicit overrides win over the preset",
+      "ok": true,
+      "detail": {
+        "raw_scenarios": 30,
+        "optimization_scenarios": 4,
+        "seed": 61,
+        "solver": {
+          "gap_rel": 0.05,
+          "time_limit": 3600.0
+        },
+        "periods": 56
+      }
+    },
+    {
+      "check": "model periods = 56 covering 06:00-20:00",
+      "ok": true,
+      "detail": {
+        "first_period_start_h": 6.0,
+        "last_period_start_h": 19.75,
+        "horizon_end_h": 20.0
+      }
+    },
+    {
+      "check": "nine destinations in demand and model input",
+      "ok": true,
+      "detail": [
+        "Dallas CBD",
+        "Dallas Love Field Airport",
+        "Arlington Municipal Airport",
+        "Fort Worth City Center",
+        "Mesquite Metro Airport",
+        "Dallas Executive Airport (RBD)",
+        "Denton Municipal Airport",
+        "Fort Worth Meacham International Airport",
+        "McKinney National Airport"
+      ]
+    },
+    {
+      "check": "fares/distances for every destination",
+      "ok": true,
+      "detail": {
+        "Arlington Municipal Airport": 69.78,
+        "Dallas CBD": 69.55,
+        "Dallas Executive Airport (RBD)": 74.35,
+        "Dallas Love Field Airport": 54.69,
+        "Denton Municipal Airport": 88.09,
+        "Fort Worth City Center": 78.69,
+        "Fort Worth Meacham International Airport": 78.52,
+        "McKinney National Airport": 118.01,
+        "Mesquite Metro Airport": 114.4
+      }
+    },
+    {
+      "check": "baseline total demand = 2000",
+      "ok": true,
+      "detail": 1999.999999999998
+    },
+    {
+      "check": "advance-booked demand = 800",
+      "ok": true,
+      "detail": 800
+    },
+    {
+      "check": "baseline expected on-demand = 1200",
+      "ok": true,
+      "detail": 1199.9999999999984
+    },
+    {
+      "check": "expected incoming aircraft = 600 (generator and config)",
+      "ok": true,
+      "detail": {
+        "generator": 599.9999999999995,
+        "config": 600.0
+      }
+    },
+    {
+      "check": "scenario demand and aircraft consistent with the generator (|z| < 3)",
+      "ok": true,
+      "detail": {
+        "ondemand_mean": 1214.6,
+        "ondemand_sd": 199.01717132639237,
+        "z": 0.4018120288957649,
+        "aircraft_mean": 599.8,
+        "aircraft_sd": 88.55132935780514,
+        "z_aircraft": -0.012370735966981008
+      }
+    },
+    {
+      "check": "arrival SoC within 20-60 %",
+      "ok": true,
+      "detail": {
+        "min": 20.0,
+        "max": 59.9494467098271,
+        "mean": 42.08702844012127
+      }
+    },
+    {
+      "check": "charging durations from 110 kWh / 120 kW / 15 min / 70 % rule",
+      "ok": true,
+      "detail": {
+        "durations": [
+          1,
+          2
+        ],
+        "energy_per_period_kWh": 30.0,
+        "max_energy_kWh": 55.0
+      }
+    },
+    {
+      "check": "demand, arrivals and factor share the 56-period grid; arrival clock = period start",
+      "ok": true,
+      "detail": {
+        "series_lengths": [
+          56
+        ]
+      }
+    },
+    {
+      "check": "electricity price indexed by charging start period (16:00 = period 41 is peak)",
+      "ok": true,
+      "detail": {
+        "period_1": 0.15561,
+        "period_40": 0.15561,
+        "period_41": 0.2223,
+        "period_56": 0.2223
+      }
+    },
+    {
+      "check": "charging cannot start before arrival or complete after period 56",
+      "ok": true,
+      "detail": {
+        "violating_start_variables": 0,
+        "incoming aircraft with no feasible start (arrive too late to finish)": 12
+      }
+    },
+    {
+      "check": "booking feasibility screen (data cut and exact first-stage MILP)",
+      "ok": true,
+      "detail": {
+        "cut_ok": true,
+        "exact_ok": true,
+        "peak_booked_per_period": 33
+      }
+    },
+    {
+      "check": "pilot configuration produces the same instance as before the change",
+      "ok": true,
+      "detail": {
+        "now": {
+          "periods": 12,
+          "booked_total": 36,
+          "ondemand_total": 54.0,
+          "booked_hash": "f23b08c85ddd11e8",
+          "fares_hash": "7676976981b1920a",
+          "raw_hash": "f781349a0978e9a3",
+          "reduced": [
+            [
+              11,
+              0.033333333,
+              "tail"
+            ],
+            [
+              17,
+              0.066666667,
+              "tail"
+            ],
+            [
+              21,
+              0.633333333,
+              "central"
+            ],
+            [
+              28,
+              0.266666667,
+              "central"
+            ]
+          ],
+          "size": {
+            "variables": 2001,
+            "integer_variables": 1306,
+            "binary_variables": 0,
+            "continuous_variables": 695,
+            "constraints": 1124
+          }
+        },
+        "reference": {
+          "periods": 12,
+          "booked_total": 36,
+          "ondemand_total": 54.0,
+          "booked_hash": "f23b08c85ddd11e8",
+          "fares_hash": "7676976981b1920a",
+          "raw_hash": "f781349a0978e9a3",
+          "reduced": [
+            [
+              11,
+              0.033333333,
+              "tail"
+            ],
+            [
+              17,
+              0.066666667,
+              "tail"
+            ],
+            [
+              21,
+              0.633333333,
+              "central"
+            ],
+            [
+              28,
+              0.266666667,
+              "central"
+            ]
+          ],
+          "size": {
+            "variables": 2001,
+            "integer_variables": 1306,
+            "binary_variables": 0,
+            "continuous_variables": 695,
+            "constraints": 1124
+          }
+        }
+      }
+    }
+  ],
+  "t1_instance_dry_run": {
+    "pipeline_seconds": 1.3645661000009568,
+    "model_build_seconds": 1.1736541999998735,
+    "size": {
+      "variables": 74672,
+      "integer_variables": 18269,
+      "binary_variables": 0,
+      "continuous_variables": 56403,
+      "constraints": 13221
+    },
+    "retained": [
+      [
+        3,
+        0.06666666666666667,
+        "tail"
+      ],
+      [
+        14,
+        0.4333333333333333,
+        "central"
+      ],
+      [
+        27,
+        0.03333333333333333,
+        "tail"
+      ],
+      [
+        29,
+        0.4666666666666666,
+        "central"
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.10.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor_id": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "highspy": "1.16.0",
+    "pulp": "3.3.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "geopandas": "1.1.4",
+    "cpu_model": "12th Gen Intel(R) Core(TM) i9-12900K",
+    "physical_cores": 16,
+    "logical_processors": 24,
+    "ram_gb": 63.7,
+    "os": "Microsoft Windows 11 Enterprise 10.0.26200",
+    "git_commit": "289688c88fb77237d9949fb73dae8fe6e942474a",
+    "git_dirty": true
+  }
+}

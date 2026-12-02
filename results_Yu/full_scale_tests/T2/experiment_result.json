@@ -1,0 +1,79 @@
+{
+  "experiment": "T2",
+  "spec": {
+    "raw": 30,
+    "retained": 4,
+    "seed": 61,
+    "reduce": true
+  },
+  "started_at": "2026-12-01T14:44:42",
+  "finished_at": "2026-12-01T15:11:05",
+  "termination": "gap_target_met",
+  "highs_model_status": "kOptimal",
+  "pulp_side_status": "GapReached(2.91%)",
+  "has_incumbent": true,
+  "objective": 83925.26916423117,
+  "best_bound": 86368.42317217571,
+  "mip_gap": 0.02911106550237862,
+  "size": {
+    "variables": 80152,
+    "integer_variables": 18313,
+    "binary_variables": 0,
+    "continuous_variables": 61839,
+    "constraints": 13322
+  },
+  "nonzeros": 178875,
+  "presolved": {
+    "rows": 12786,
+    "rows_removed": 536,
+    "cols": 79855,
+    "cols_removed": 297,
+    "nonzeros": 177126,
+    "nonzeros_removed": 1749
+  },
+  "presolved_types": {
+    "cols": 79855,
+    "binary": 3886,
+    "integer": 14188,
+    "implied_integer": 403,
+    "continuous": 61378
+  },
+  "thread_line": "Thread count: 16 available cores, 24 logical processors, using up to 16 workers across 16 threads.",
+  "timings": {
+    "demand_and_booking_screen_s": 3.068602799998189,
+    "scenario_generation_s": 0.09081309999965015,
+    "scenario_reduction_s": 0.009997699999075849,
+    "model_input_s": 0.0008321000004798407,
+    "model_construction_pulp_s": 1.2208324999992328,
+    "pulp_to_highs_transfer_s": 0.5212234999999055,
+    "highs_presolve_s": 8.29,
+    "highs_run_time_s": 1576.9047852999993,
+    "time_to_first_incumbent_s": 28.2,
+    "solve_call_wall_s": 1577.4260087999992,
+    "run_experiment_total_s": 1582.6773052999997,
+    "worker_wall_s": 1582.6802289000007
+  },
+  "nodes": 9311,
+  "lp_iterations": 4958778,
+  "peak_working_set_mb": 7373.109375,
+  "peak_private_mb": 11042.5234375,
+  "solver_info": {
+    "solve_wall_seconds": 1577.4260087999992,
+    "highs_version": "1.16.0",
+    "model_status": "kOptimal",
+    "primal_solution_status": 2,
+    "objective_function_value_min_sense": -83925.26916423102,
+    "mip_dual_bound_min_sense": -86368.42317217571,
+    "mip_gap": 0.02911106550237862,
+    "mip_node_count": 9311,
+    "simplex_iteration_count": 4958778,
+    "highs_run_time_seconds": 1576.9047852999993,
+    "threads_option": 16,
+    "time_limit_option": 3600.0,
+    "mip_rel_gap_option": 0.05,
+    "num_cols": 80152,
+    "num_rows": 13322,
+    "num_nonzeros": 178875
+  },
+  "feasible_verified": true
+}

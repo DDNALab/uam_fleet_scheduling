@@ -1,0 +1,7 @@
+{
+  "experiment": "T4",
+  "started_at": "2026-12-01T16:11:18",
+  "stage": "done",
+  "termination": "time_limit_no_incumbent",
+  "wall_seconds": 3630.6921596999982
+}

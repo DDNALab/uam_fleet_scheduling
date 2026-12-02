@@ -1,0 +1,102 @@
+CONFIG FILE: C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\src\config.py
+ACTIVE PROFILE: medium
+CONFIGURED COSTS:
+{'added_departure': 40.0,
+ 'cancelled_departure': 40.0,
+ 'charging_reservation': 20.0,
+ 'commitment': 20.0,
+ 'emergency_capacity': 40.0}
+COSTS PASSED TO MODEL:
+{'added_departure': 40.0,
+ 'cancelled_departure': 40.0,
+ 'charging_reservation': 20.0,
+ 'commitment': 20.0,
+ 'emergency_capacity': 40.0}
+PRESET: full
+
+[1] Building spatial and temporal demand...
+    destinations=9 periods=56 booked=800 on-demand=1200.0
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+    Eq. (10) data cut : passes
+    exact first-stage MILP : feasible
+
+[2] Generating correlated scenarios (Section 5.1)...
+    30 raw scenarios
+    on-demand mean 1214.60 (sd 195.67)
+    aircraft   mean 599.80 (sd 87.06)
+    arrival SoC mean 42.09, duration counts {1: 8435, 2: 9559}
+
+[3] Tail-preserving scenario reduction (Section 5.2)...
+    S3   prob=0.067 stratum=tail    aircraft=498
+    S14  prob=0.433 stratum=central aircraft=516
+    S27  prob=0.033 stratum=tail    aircraft=455
+    S29  prob=0.467 stratum=central aircraft=551
+    N_eff=2.43  max weight=0.467  tail=2 central=2
+
+[4] Assembling optimization input...
+
+[5] Building the aggregated formulation...
+    variables=74672 (integer=18269, binary=0) constraints=13221
+
+[6] Solving...
+[info] solving with HIGHS
+[info] HIGHS stopped inside the requested gap: achieved 4.84% (target 5.00%). The solution meets the budget but is not a proved optimum.
+    GapReached(4.84%)  objective=84584.0008541197
+    achieved gap 4.84% (target 5.00%), dual bound 88680.86788750636
+    [note] incumbent, not a proved optimum -- do not compare this objective against a solved formulation.
+
+==============================================================================
+ SOLUTION REPORT  (aggregated formulation)
+==============================================================================
+Solver            : HIGHS (GapReached(4.84%))
+Scenarios         : 4 (retained)
+Horizon           : 56 periods x 15 min
+
+-- first stage --------------------------------------------------------------
+  Initial fleet: 40.00, cost $1600.00
+  Reserved charger units (total): 615.00, cost $12300.00
+  Planned departures (total): 445.00, cost $8900.00
+
+-- expected recourse components ----------------------------------------------
+  Revenue                     144965.96
+  Charging energy               2225.46
+  Flight operating             28860.83
+  Emergency charging            1853.33
+  Added departures              2384.00
+  Cancelled departures           210.67
+  Unserved booked                215.00
+  Unserved on-demand            1436.67
+  Expected profit             107780.00
+
+-- risk ---------------------------------------------------------------------
+  alpha = 0.90, theta = 22.00
+  VaR(zeta)                             18.00
+  CVaR_alpha(L)                         18.00
+  theta * CVaR penalty                 396.00
+  marginal penalty (booked)            590.00
+  marginal penalty (on-demand)         320.00
+
+-- service ------------------------------------------------------------------
+  Booked demand                 800.0
+  Booked served                 798.6   rate  99.82%
+  On-demand requests           1118.6
+  On-demand served             1104.3   rate  98.72%
+
+-- reconciliation -----------------------------------------------------------
+  recomputed objective               84584.00
+  solver objective                   84584.00
+  |difference|                       1.73e-09
+
+-- served / unserved passengers by scenario ---------------------------------
+  scenario   prob    booked  bk_srvd  bk_unsv   ondemd  od_srvd  od_unsv    srvd    unsv   rate%
+  3         0.067     800.0    798.0      2.0   1024.0   1012.0     12.0  1810.0    14.0    99.2
+  14        0.433     800.0    797.0      3.0   1043.0   1031.0     12.0  1828.0    15.0    99.2
+  27        0.033     800.0    800.0      0.0    858.0    845.0     13.0  1645.0    13.0    99.2
+  29        0.467     800.0    800.0      0.0   1221.0   1204.0     17.0  2004.0    17.0    99.2
+  E[row]    1.000                                                         1902.8    15.8
+  totals are passengers per scenario; E[row] is the probability-weighted mean over the 4 retained scenarios.
+==============================================================================
+
+[7] Exported 17 CSV files
+[runner] T1 done: gap_target_met, objective 84584.0008541197, gap 0.04843548415798141, wall 1155s

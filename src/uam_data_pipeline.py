@@ -42,20 +42,24 @@ from config import (
 # 1. Vertiport network
 # ============================================================
 
-def load_vertiports():
+def load_vertiports(vertiports=None):
+
+    # ``vertiports`` comes from the parameter block (preset network); the
+    # module constant is only the pilot default.
+    vertiports = VERTIPORTS_RAW if vertiports is None else vertiports
 
     df = pd.DataFrame({
 
-        "name": list(VERTIPORTS_RAW.keys()),
+        "name": list(vertiports.keys()),
 
         "lat": [
             x[0]
-            for x in VERTIPORTS_RAW.values()
+            for x in vertiports.values()
         ],
 
         "lon": [
             x[1]
-            for x in VERTIPORTS_RAW.values()
+            for x in vertiports.values()
         ]
 
     })
@@ -303,13 +307,19 @@ def haversine_km(
 
 def gravity_demand(
         market,
-        vertiports
+        vertiports,
+        total_passengers=None
 ):
 
     """
     Gravity score ``U_hub * U_j / d**GAMMA`` for every non-hub destination,
-    scaled so the flows sum to ``TOTAL_PASSENGER_TRIPS``.
+    scaled so the flows sum to ``total_passengers`` (default
+    ``TOTAL_PASSENGER_TRIPS``). Only the shares are used downstream.
     """
+
+    total_passengers = (
+        TOTAL_PASSENGER_TRIPS if total_passengers is None else float(total_passengers)
+    )
 
     hub_value = market[HUB_NAME]
 
@@ -372,7 +382,7 @@ def gravity_demand(
 
     df["expected_trips"] = (
 
-        TOTAL_PASSENGER_TRIPS
+        total_passengers
         *
         df.gravity_score
         /
@@ -398,13 +408,23 @@ def gaussian(x,mu,sigma):
 
 
 
-def passenger_time_profile():
+def passenger_time_profile(horizon=None):
 
-    # Two Gaussian peaks at 08:00 and 16:00 (sigma 60 and 80 min) on a 0.05 floor.
+    # Two Gaussian peaks at 08:00 and 16:00 (sigma 60 and 80 min) on a 0.05 floor,
+    # evaluated at each period's start time. ``horizon`` is the parameter
+    # block's ``{"start", "end", "bin_size"}``; the module constants are only
+    # the pilot default, so a full-scale run must pass its own horizon.
+    if horizon is None:
+        start, end, bin_size = HORIZON_START, HORIZON_END, BIN_SIZE
+    else:
+        start = int(horizon["start"])
+        end = int(horizon["end"])
+        bin_size = int(horizon["bin_size"])
+
     periods = np.arange(
-        HORIZON_START,
-        HORIZON_END,
-        BIN_SIZE
+        start,
+        end,
+        bin_size
     )
 
 
@@ -450,9 +470,16 @@ def passenger_time_profile():
 
 # Chains the steps above; the returned dict holds every intermediate table.
 
-def build_uam_data():
+def build_uam_data(vertiports=None, horizon=None, total_passengers=None):
+    """
+    Run the spatial pipeline for a vertiport network and horizon.
 
-    vertiports = load_vertiports()
+    All three arguments default to the pilot module constants; pass the
+    parameter block's ``vertiports``, ``horizon`` and ``total_passengers`` so
+    the destination set and the temporal profile match the modeled instance.
+    """
+
+    vertiports = load_vertiports(vertiports)
 
 
     tracts = load_census_tracts()
@@ -480,11 +507,12 @@ def build_uam_data():
 
     od_demand = gravity_demand(
         market,
-        vertiports
+        vertiports,
+        total_passengers
     )
 
 
-    time_profile = passenger_time_profile()
+    time_profile = passenger_time_profile(horizon)
 
 
 

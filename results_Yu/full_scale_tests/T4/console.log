@@ -1,0 +1,102 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+[runner] reusing T3 raw scenarios (sha256 e6e8f5c20a5b24a8, verified identical)
+CONFIG FILE: C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\src\config.py
+ACTIVE PROFILE: medium
+CONFIGURED COSTS:
+{'added_departure': 40.0,
+ 'cancelled_departure': 40.0,
+ 'charging_reservation': 20.0,
+ 'commitment': 20.0,
+ 'emergency_capacity': 40.0}
+COSTS PASSED TO MODEL:
+{'added_departure': 40.0,
+ 'cancelled_departure': 40.0,
+ 'charging_reservation': 20.0,
+ 'commitment': 20.0,
+ 'emergency_capacity': 40.0}
+PRESET: full
+
+[1] Building spatial and temporal demand...
+    destinations=9 periods=56 booked=800 on-demand=1200.0
+    Eq. (10) data cut : passes
+    exact first-stage MILP : feasible
+
+[2] Generating correlated scenarios (Section 5.1)...
+    50 raw scenarios
+    on-demand mean 1187.48 (sd 178.73)
+    aircraft   mean 589.58 (sd 82.56)
+    arrival SoC mean 42.20, duration counts {1: 13957, 2: 15522}
+
+[3] Scenario reduction skipped (--no-reduction)...
+    S0   prob=0.020 stratum=raw     aircraft=686
+    S1   prob=0.020 stratum=raw     aircraft=539
+    S2   prob=0.020 stratum=raw     aircraft=497
+    S3   prob=0.020 stratum=raw     aircraft=498
+    S4   prob=0.020 stratum=raw     aircraft=766
+    S5   prob=0.020 stratum=raw     aircraft=523
+    S6   prob=0.020 stratum=raw     aircraft=637
+    S7   prob=0.020 stratum=raw     aircraft=550
+    S8   prob=0.020 stratum=raw     aircraft=646
+    S9   prob=0.020 stratum=raw     aircraft=602
+    S10  prob=0.020 stratum=raw     aircraft=799
+    S11  prob=0.020 stratum=raw     aircraft=601
+    S12  prob=0.020 stratum=raw     aircraft=676
+    S13  prob=0.020 stratum=raw     aircraft=559
+    S14  prob=0.020 stratum=raw     aircraft=516
+    S15  prob=0.020 stratum=raw     aircraft=528
+    S16  prob=0.020 stratum=raw     aircraft=653
+    S17  prob=0.020 stratum=raw     aircraft=618
+    S18  prob=0.020 stratum=raw     aircraft=586
+    S19  prob=0.020 stratum=raw     aircraft=534
+    S20  prob=0.020 stratum=raw     aircraft=568
+    S21  prob=0.020 stratum=raw     aircraft=492
+    S22  prob=0.020 stratum=raw     aircraft=568
+    S23  prob=0.020 stratum=raw     aircraft=578
+    S24  prob=0.020 stratum=raw     aircraft=695
+    S25  prob=0.020 stratum=raw     aircraft=600
+    S26  prob=0.020 stratum=raw     aircraft=786
+    S27  prob=0.020 stratum=raw     aircraft=455
+    S28  prob=0.020 stratum=raw     aircraft=687
+    S29  prob=0.020 stratum=raw     aircraft=551
+    S30  prob=0.020 stratum=raw     aircraft=742
+    S31  prob=0.020 stratum=raw     aircraft=698
+    S32  prob=0.020 stratum=raw     aircraft=578
+    S33  prob=0.020 stratum=raw     aircraft=461
+    S34  prob=0.020 stratum=raw     aircraft=561
+    S35  prob=0.020 stratum=raw     aircraft=531
+    S36  prob=0.020 stratum=raw     aircraft=588
+    S37  prob=0.020 stratum=raw     aircraft=599
+    S38  prob=0.020 stratum=raw     aircraft=536
+    S39  prob=0.020 stratum=raw     aircraft=684
+    S40  prob=0.020 stratum=raw     aircraft=605
+    S41  prob=0.020 stratum=raw     aircraft=493
+    S42  prob=0.020 stratum=raw     aircraft=596
+    S43  prob=0.020 stratum=raw     aircraft=522
+    S44  prob=0.020 stratum=raw     aircraft=633
+    S45  prob=0.020 stratum=raw     aircraft=483
+    S46  prob=0.020 stratum=raw     aircraft=605
+    S47  prob=0.020 stratum=raw     aircraft=526
+    S48  prob=0.020 stratum=raw     aircraft=551
+    S49  prob=0.020 stratum=raw     aircraft=493
+    N_eff=50.00  max weight=0.020  tail=0 central=0
+
+[4] Assembling optimization input...
+
+[5] Building the aggregated formulation...
+    variables=1086386 (integer=224473, binary=0) constraints=161115
+
+[6] Solving...
+[warning] this model has 224473 integer variables (0 binary). That is far above the ~20000 at which a 5%-gap solve in the Table 2 budget is realistic for an open-source solver, so expect a time-limited incumbent rather than a proved optimum. Its objective is then NOT comparable with a solved formulation -- use --compare to check equality properly, --formulation aggregated to get a policy, or shrink the instance with --max-initial-fleet / --n-periods / --n-destinations.
+[info] solving with HIGHS
+
+[warning] HIGHS DID NOT SOLVE the model (NoSolution: dual bound 82958.5862).
+          The objective below is a time-limited incumbent and must NOT be compared head-to-head with a solved formulation. Obtain a proved optimum with a longer time_limit, or shrink the instance and/or use --formulation aggregated.
+
+          No feasible solution was found within the budget, so the objective is undefined (None) rather than a poor value.
+
+    NoSolution  objective=None
+    [note] incumbent, not a proved optimum -- do not compare this objective against a solved formulation.
+
+[warning] the solver returned no feasible solution, so there is no policy to report. The instance is either structurally infeasible or too large for the budget.
+[runner] T4 done: time_limit_no_incumbent, objective None, gap None, wall 3631s
