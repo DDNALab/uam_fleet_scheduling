@@ -1,0 +1,2003 @@
+scenario,destination,period,added,cancelled,emergency
+3,Arlington Municipal Airport,3,0.0,1.0,0.0
+3,Arlington Municipal Airport,5,0.0,2.0,0.0
+3,Arlington Municipal Airport,7,0.0,1.0,0.0
+3,Arlington Municipal Airport,8,0.0,1.0,0.0
+3,Arlington Municipal Airport,9,0.0,1.0,0.0
+3,Arlington Municipal Airport,10,0.0,1.0,0.0
+3,Arlington Municipal Airport,11,2.0,0.0,0.0
+3,Arlington Municipal Airport,14,0.0,1.0,0.0
+3,Arlington Municipal Airport,17,0.0,1.0,0.0
+3,Arlington Municipal Airport,19,0.0,1.0,0.0
+3,Arlington Municipal Airport,24,0.0,0.0,1.0
+3,Arlington Municipal Airport,31,1.0,0.0,0.0
+3,Arlington Municipal Airport,32,2.0,0.0,0.0
+3,Arlington Municipal Airport,34,0.0,1.0,0.0
+3,Arlington Municipal Airport,35,0.0,1.0,0.0
+3,Arlington Municipal Airport,36,1.0,0.0,0.0
+3,Arlington Municipal Airport,37,0.0,1.0,0.0
+3,Arlington Municipal Airport,38,0.0,1.0,0.0
+3,Arlington Municipal Airport,40,0.0,2.0,0.0
+3,Arlington Municipal Airport,41,1.0,0.0,0.0
+3,Arlington Municipal Airport,43,1.0,0.0,0.0
+3,Arlington Municipal Airport,46,2.0,0.0,1.0
+3,Arlington Municipal Airport,48,3.0,0.0,0.0
+3,Arlington Municipal Airport,52,1.0,0.0,0.0
+3,Arlington Municipal Airport,54,1.0,0.0,0.0
+3,Arlington Municipal Airport,56,1.0,0.0,0.0
+3,Dallas CBD,3,0.0,1.0,0.0
+3,Dallas CBD,4,0.0,1.0,0.0
+3,Dallas CBD,7,0.0,1.0,0.0
+3,Dallas CBD,9,0.0,1.0,0.0
+3,Dallas CBD,10,0.0,2.0,0.0
+3,Dallas CBD,16,0.0,1.0,0.0
+3,Dallas CBD,18,0.0,1.0,0.0
+3,Dallas CBD,21,1.0,0.0,0.0
+3,Dallas CBD,24,0.0,0.0,1.0
+3,Dallas CBD,33,0.0,1.0,0.0
+3,Dallas CBD,35,1.0,0.0,0.0
+3,Dallas CBD,37,1.0,0.0,0.0
+3,Dallas CBD,41,1.0,0.0,0.0
+3,Dallas CBD,46,1.0,0.0,1.0
+3,Dallas CBD,56,1.0,0.0,0.0
+3,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),7,0.0,2.0,0.0
+3,Dallas Executive Airport (RBD),8,2.0,0.0,0.0
+3,Dallas Executive Airport (RBD),9,2.0,0.0,0.0
+3,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+3,Dallas Executive Airport (RBD),14,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),16,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),17,1.0,0.0,0.0
+3,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),24,1.0,0.0,1.0
+3,Dallas Executive Airport (RBD),31,1.0,0.0,0.0
+3,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),34,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),37,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),38,0.0,1.0,0.0
+3,Dallas Executive Airport (RBD),42,1.0,0.0,0.0
+3,Dallas Executive Airport (RBD),45,1.0,0.0,0.0
+3,Dallas Executive Airport (RBD),46,0.0,0.0,1.0
+3,Dallas Love Field Airport,3,0.0,2.0,0.0
+3,Dallas Love Field Airport,6,0.0,3.0,0.0
+3,Dallas Love Field Airport,8,0.0,2.0,0.0
+3,Dallas Love Field Airport,9,2.0,0.0,0.0
+3,Dallas Love Field Airport,13,0.0,4.0,0.0
+3,Dallas Love Field Airport,14,1.0,0.0,0.0
+3,Dallas Love Field Airport,16,0.0,2.0,0.0
+3,Dallas Love Field Airport,19,0.0,1.0,0.0
+3,Dallas Love Field Airport,21,1.0,0.0,0.0
+3,Dallas Love Field Airport,22,0.0,1.0,0.0
+3,Dallas Love Field Airport,23,1.0,0.0,0.0
+3,Dallas Love Field Airport,24,0.0,0.0,1.0
+3,Dallas Love Field Airport,27,0.0,1.0,0.0
+3,Dallas Love Field Airport,28,0.0,1.0,0.0
+3,Dallas Love Field Airport,32,1.0,0.0,0.0
+3,Dallas Love Field Airport,33,2.0,0.0,0.0
+3,Dallas Love Field Airport,34,0.0,2.0,0.0
+3,Dallas Love Field Airport,35,0.0,1.0,0.0
+3,Dallas Love Field Airport,36,0.0,1.0,0.0
+3,Dallas Love Field Airport,37,0.0,3.0,0.0
+3,Dallas Love Field Airport,38,0.0,3.0,0.0
+3,Dallas Love Field Airport,40,0.0,2.0,0.0
+3,Dallas Love Field Airport,44,1.0,0.0,0.0
+3,Dallas Love Field Airport,45,1.0,0.0,0.0
+3,Dallas Love Field Airport,46,0.0,0.0,1.0
+3,Dallas Love Field Airport,51,1.0,0.0,0.0
+3,Denton Municipal Airport,4,0.0,1.0,0.0
+3,Denton Municipal Airport,7,0.0,1.0,0.0
+3,Denton Municipal Airport,9,0.0,1.0,0.0
+3,Denton Municipal Airport,11,0.0,1.0,0.0
+3,Denton Municipal Airport,13,0.0,1.0,0.0
+3,Denton Municipal Airport,16,0.0,1.0,0.0
+3,Denton Municipal Airport,24,0.0,0.0,1.0
+3,Denton Municipal Airport,33,1.0,0.0,0.0
+3,Denton Municipal Airport,37,0.0,1.0,0.0
+3,Denton Municipal Airport,40,1.0,0.0,0.0
+3,Denton Municipal Airport,41,1.0,0.0,0.0
+3,Denton Municipal Airport,46,0.0,1.0,1.0
+3,Denton Municipal Airport,48,1.0,0.0,0.0
+3,Denton Municipal Airport,49,0.0,1.0,0.0
+3,Fort Worth City Center,2,0.0,1.0,0.0
+3,Fort Worth City Center,4,0.0,1.0,0.0
+3,Fort Worth City Center,7,0.0,2.0,0.0
+3,Fort Worth City Center,8,0.0,1.0,0.0
+3,Fort Worth City Center,9,0.0,1.0,0.0
+3,Fort Worth City Center,12,0.0,2.0,0.0
+3,Fort Worth City Center,13,0.0,1.0,0.0
+3,Fort Worth City Center,17,0.0,1.0,0.0
+3,Fort Worth City Center,24,0.0,0.0,1.0
+3,Fort Worth City Center,31,1.0,0.0,0.0
+3,Fort Worth City Center,40,0.0,1.0,0.0
+3,Fort Worth City Center,41,1.0,0.0,0.0
+3,Fort Worth City Center,44,1.0,0.0,0.0
+3,Fort Worth City Center,45,1.0,0.0,0.0
+3,Fort Worth City Center,46,0.0,0.0,1.0
+3,Fort Worth City Center,55,1.0,0.0,0.0
+3,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+3,Fort Worth Meacham International Airport,9,1.0,0.0,0.0
+3,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+3,Fort Worth Meacham International Airport,11,2.0,0.0,0.0
+3,Fort Worth Meacham International Airport,13,1.0,0.0,0.0
+3,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,15,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,24,0.0,0.0,1.0
+3,Fort Worth Meacham International Airport,34,1.0,0.0,0.0
+3,Fort Worth Meacham International Airport,38,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,39,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,41,2.0,0.0,0.0
+3,Fort Worth Meacham International Airport,42,1.0,0.0,0.0
+3,Fort Worth Meacham International Airport,44,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,46,0.0,0.0,1.0
+3,Fort Worth Meacham International Airport,48,0.0,1.0,0.0
+3,Fort Worth Meacham International Airport,52,1.0,0.0,0.0
+3,Fort Worth Meacham International Airport,55,1.0,0.0,0.0
+3,McKinney National Airport,2,0.0,1.0,0.0
+3,McKinney National Airport,5,0.0,1.0,0.0
+3,McKinney National Airport,8,0.0,1.0,0.0
+3,McKinney National Airport,9,0.0,2.0,0.0
+3,McKinney National Airport,15,1.0,0.0,0.0
+3,McKinney National Airport,16,0.0,1.0,0.0
+3,McKinney National Airport,17,1.0,0.0,0.0
+3,McKinney National Airport,19,0.0,1.0,0.0
+3,McKinney National Airport,24,0.0,0.0,1.0
+3,McKinney National Airport,25,1.0,0.0,0.0
+3,McKinney National Airport,28,1.0,0.0,0.0
+3,McKinney National Airport,35,0.0,1.0,0.0
+3,McKinney National Airport,37,0.0,1.0,0.0
+3,McKinney National Airport,40,0.0,1.0,0.0
+3,McKinney National Airport,41,1.0,0.0,0.0
+3,McKinney National Airport,43,2.0,0.0,0.0
+3,McKinney National Airport,46,1.0,0.0,1.0
+3,McKinney National Airport,47,1.0,0.0,0.0
+3,McKinney National Airport,56,0.0,1.0,0.0
+3,Mesquite Metro Airport,4,0.0,1.0,0.0
+3,Mesquite Metro Airport,7,0.0,2.0,0.0
+3,Mesquite Metro Airport,9,1.0,0.0,0.0
+3,Mesquite Metro Airport,10,0.0,1.0,0.0
+3,Mesquite Metro Airport,13,2.0,0.0,0.0
+3,Mesquite Metro Airport,14,0.0,1.0,0.0
+3,Mesquite Metro Airport,24,0.0,0.0,1.0
+3,Mesquite Metro Airport,32,0.0,1.0,0.0
+3,Mesquite Metro Airport,33,2.0,0.0,0.0
+3,Mesquite Metro Airport,34,1.0,0.0,0.0
+3,Mesquite Metro Airport,35,0.0,1.0,0.0
+3,Mesquite Metro Airport,37,0.0,1.0,0.0
+3,Mesquite Metro Airport,38,1.0,0.0,0.0
+3,Mesquite Metro Airport,40,0.0,1.0,0.0
+3,Mesquite Metro Airport,42,1.0,0.0,0.0
+3,Mesquite Metro Airport,43,1.0,0.0,0.0
+3,Mesquite Metro Airport,46,0.0,0.0,1.0
+3,Mesquite Metro Airport,47,1.0,0.0,0.0
+3,Mesquite Metro Airport,49,0.0,1.0,0.0
+3,Mesquite Metro Airport,50,1.0,0.0,0.0
+21,Arlington Municipal Airport,3,0.0,1.0,0.0
+21,Arlington Municipal Airport,5,0.0,2.0,0.0
+21,Arlington Municipal Airport,7,0.0,1.0,0.0
+21,Arlington Municipal Airport,8,0.0,0.0,2.0
+21,Arlington Municipal Airport,9,0.0,1.0,0.0
+21,Arlington Municipal Airport,10,0.0,1.0,0.0
+21,Arlington Municipal Airport,12,0.0,2.0,0.0
+21,Arlington Municipal Airport,14,0.0,2.0,0.0
+21,Arlington Municipal Airport,17,0.0,1.0,0.0
+21,Arlington Municipal Airport,18,1.0,0.0,0.0
+21,Arlington Municipal Airport,19,0.0,1.0,0.0
+21,Arlington Municipal Airport,26,0.0,0.0,1.0
+21,Arlington Municipal Airport,31,0.0,1.0,0.0
+21,Arlington Municipal Airport,34,0.0,1.0,0.0
+21,Arlington Municipal Airport,35,0.0,1.0,0.0
+21,Arlington Municipal Airport,36,0.0,1.0,0.0
+21,Arlington Municipal Airport,37,0.0,1.0,0.0
+21,Arlington Municipal Airport,40,0.0,2.0,0.0
+21,Arlington Municipal Airport,41,1.0,0.0,0.0
+21,Arlington Municipal Airport,42,1.0,0.0,0.0
+21,Arlington Municipal Airport,44,0.0,1.0,0.0
+21,Arlington Municipal Airport,46,0.0,1.0,1.0
+21,Arlington Municipal Airport,48,0.0,1.0,0.0
+21,Arlington Municipal Airport,50,1.0,0.0,0.0
+21,Arlington Municipal Airport,51,0.0,1.0,0.0
+21,Arlington Municipal Airport,52,1.0,0.0,0.0
+21,Arlington Municipal Airport,55,1.0,0.0,0.0
+21,Dallas CBD,3,0.0,1.0,0.0
+21,Dallas CBD,4,0.0,1.0,0.0
+21,Dallas CBD,7,0.0,2.0,0.0
+21,Dallas CBD,8,1.0,0.0,2.0
+21,Dallas CBD,9,0.0,1.0,0.0
+21,Dallas CBD,10,0.0,2.0,0.0
+21,Dallas CBD,11,1.0,0.0,0.0
+21,Dallas CBD,14,0.0,1.0,0.0
+21,Dallas CBD,16,0.0,1.0,0.0
+21,Dallas CBD,26,0.0,0.0,1.0
+21,Dallas CBD,33,0.0,1.0,0.0
+21,Dallas CBD,40,0.0,2.0,0.0
+21,Dallas CBD,41,1.0,0.0,0.0
+21,Dallas CBD,43,1.0,0.0,0.0
+21,Dallas CBD,46,1.0,0.0,1.0
+21,Dallas CBD,48,1.0,0.0,0.0
+21,Dallas CBD,56,1.0,0.0,0.0
+21,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),7,0.0,2.0,0.0
+21,Dallas Executive Airport (RBD),8,0.0,0.0,2.0
+21,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+21,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),14,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),16,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),26,0.0,0.0,1.0
+21,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),34,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),38,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),40,0.0,1.0,0.0
+21,Dallas Executive Airport (RBD),41,1.0,0.0,0.0
+21,Dallas Executive Airport (RBD),42,1.0,0.0,0.0
+21,Dallas Executive Airport (RBD),45,1.0,0.0,0.0
+21,Dallas Executive Airport (RBD),46,0.0,0.0,1.0
+21,Dallas Executive Airport (RBD),52,1.0,0.0,0.0
+21,Dallas Executive Airport (RBD),55,1.0,0.0,0.0
+21,Dallas Love Field Airport,3,0.0,2.0,0.0
+21,Dallas Love Field Airport,5,0.0,1.0,0.0
+21,Dallas Love Field Airport,6,0.0,3.0,0.0
+21,Dallas Love Field Airport,8,0.0,0.0,2.0
+21,Dallas Love Field Airport,9,0.0,2.0,0.0
+21,Dallas Love Field Airport,11,0.0,2.0,0.0
+21,Dallas Love Field Airport,13,0.0,4.0,0.0
+21,Dallas Love Field Airport,14,0.0,1.0,0.0
+21,Dallas Love Field Airport,15,3.0,0.0,0.0
+21,Dallas Love Field Airport,16,1.0,0.0,0.0
+21,Dallas Love Field Airport,19,0.0,1.0,0.0
+21,Dallas Love Field Airport,22,0.0,1.0,0.0
+21,Dallas Love Field Airport,23,1.0,0.0,0.0
+21,Dallas Love Field Airport,26,0.0,0.0,1.0
+21,Dallas Love Field Airport,28,0.0,1.0,0.0
+21,Dallas Love Field Airport,31,0.0,1.0,0.0
+21,Dallas Love Field Airport,32,0.0,1.0,0.0
+21,Dallas Love Field Airport,33,0.0,1.0,0.0
+21,Dallas Love Field Airport,34,0.0,2.0,0.0
+21,Dallas Love Field Airport,35,2.0,0.0,0.0
+21,Dallas Love Field Airport,36,0.0,1.0,0.0
+21,Dallas Love Field Airport,37,0.0,1.0,0.0
+21,Dallas Love Field Airport,38,0.0,1.0,0.0
+21,Dallas Love Field Airport,39,0.0,2.0,0.0
+21,Dallas Love Field Airport,40,0.0,2.0,0.0
+21,Dallas Love Field Airport,41,2.0,0.0,0.0
+21,Dallas Love Field Airport,44,1.0,0.0,0.0
+21,Dallas Love Field Airport,46,1.0,0.0,1.0
+21,Dallas Love Field Airport,48,1.0,0.0,0.0
+21,Dallas Love Field Airport,49,1.0,0.0,0.0
+21,Dallas Love Field Airport,56,1.0,0.0,0.0
+21,Denton Municipal Airport,7,0.0,1.0,0.0
+21,Denton Municipal Airport,8,0.0,0.0,2.0
+21,Denton Municipal Airport,11,0.0,1.0,0.0
+21,Denton Municipal Airport,13,0.0,1.0,0.0
+21,Denton Municipal Airport,16,0.0,1.0,0.0
+21,Denton Municipal Airport,25,1.0,0.0,0.0
+21,Denton Municipal Airport,26,0.0,0.0,1.0
+21,Denton Municipal Airport,37,0.0,1.0,0.0
+21,Denton Municipal Airport,38,1.0,0.0,0.0
+21,Denton Municipal Airport,39,0.0,1.0,0.0
+21,Denton Municipal Airport,41,1.0,0.0,0.0
+21,Denton Municipal Airport,46,0.0,0.0,1.0
+21,Denton Municipal Airport,53,1.0,0.0,0.0
+21,Fort Worth City Center,2,0.0,1.0,0.0
+21,Fort Worth City Center,4,0.0,1.0,0.0
+21,Fort Worth City Center,7,0.0,2.0,0.0
+21,Fort Worth City Center,8,0.0,1.0,2.0
+21,Fort Worth City Center,9,0.0,1.0,0.0
+21,Fort Worth City Center,12,0.0,1.0,0.0
+21,Fort Worth City Center,13,0.0,1.0,0.0
+21,Fort Worth City Center,16,2.0,0.0,0.0
+21,Fort Worth City Center,17,0.0,1.0,0.0
+21,Fort Worth City Center,26,0.0,0.0,1.0
+21,Fort Worth City Center,32,0.0,1.0,0.0
+21,Fort Worth City Center,35,1.0,0.0,0.0
+21,Fort Worth City Center,37,0.0,1.0,0.0
+21,Fort Worth City Center,39,1.0,0.0,0.0
+21,Fort Worth City Center,40,0.0,1.0,0.0
+21,Fort Worth City Center,42,1.0,0.0,0.0
+21,Fort Worth City Center,43,0.0,1.0,0.0
+21,Fort Worth City Center,45,2.0,0.0,0.0
+21,Fort Worth City Center,46,0.0,0.0,1.0
+21,Fort Worth City Center,47,1.0,0.0,0.0
+21,Fort Worth City Center,51,1.0,0.0,0.0
+21,Fort Worth City Center,54,1.0,0.0,0.0
+21,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+21,Fort Worth Meacham International Airport,8,1.0,0.0,2.0
+21,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+21,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,16,1.0,0.0,0.0
+21,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,26,0.0,0.0,1.0
+21,Fort Worth Meacham International Airport,33,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,35,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,38,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,39,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,43,1.0,0.0,0.0
+21,Fort Worth Meacham International Airport,44,0.0,1.0,0.0
+21,Fort Worth Meacham International Airport,46,0.0,0.0,1.0
+21,Fort Worth Meacham International Airport,54,1.0,0.0,0.0
+21,McKinney National Airport,2,0.0,1.0,0.0
+21,McKinney National Airport,5,0.0,1.0,0.0
+21,McKinney National Airport,8,0.0,1.0,2.0
+21,McKinney National Airport,9,0.0,1.0,0.0
+21,McKinney National Airport,12,1.0,0.0,0.0
+21,McKinney National Airport,13,0.0,1.0,0.0
+21,McKinney National Airport,14,0.0,1.0,0.0
+21,McKinney National Airport,16,0.0,1.0,0.0
+21,McKinney National Airport,19,0.0,1.0,0.0
+21,McKinney National Airport,26,0.0,0.0,1.0
+21,McKinney National Airport,29,1.0,0.0,0.0
+21,McKinney National Airport,33,0.0,1.0,0.0
+21,McKinney National Airport,36,0.0,1.0,0.0
+21,McKinney National Airport,39,0.0,1.0,0.0
+21,McKinney National Airport,40,0.0,1.0,0.0
+21,McKinney National Airport,43,1.0,0.0,0.0
+21,McKinney National Airport,46,0.0,0.0,1.0
+21,McKinney National Airport,47,1.0,0.0,0.0
+21,McKinney National Airport,53,1.0,0.0,0.0
+21,McKinney National Airport,56,0.0,1.0,0.0
+21,Mesquite Metro Airport,4,0.0,1.0,0.0
+21,Mesquite Metro Airport,7,0.0,2.0,0.0
+21,Mesquite Metro Airport,8,0.0,0.0,2.0
+21,Mesquite Metro Airport,10,0.0,1.0,0.0
+21,Mesquite Metro Airport,11,0.0,1.0,0.0
+21,Mesquite Metro Airport,12,1.0,0.0,0.0
+21,Mesquite Metro Airport,14,0.0,1.0,0.0
+21,Mesquite Metro Airport,16,0.0,1.0,0.0
+21,Mesquite Metro Airport,26,0.0,0.0,1.0
+21,Mesquite Metro Airport,29,1.0,0.0,0.0
+21,Mesquite Metro Airport,44,2.0,0.0,0.0
+21,Mesquite Metro Airport,46,0.0,0.0,1.0
+21,Mesquite Metro Airport,53,1.0,0.0,0.0
+26,Arlington Municipal Airport,3,0.0,1.0,0.0
+26,Arlington Municipal Airport,5,0.0,2.0,0.0
+26,Arlington Municipal Airport,7,0.0,1.0,0.0
+26,Arlington Municipal Airport,8,0.0,0.0,7.0
+26,Arlington Municipal Airport,9,1.0,0.0,0.0
+26,Arlington Municipal Airport,10,0.0,1.0,3.0
+26,Arlington Municipal Airport,11,0.0,0.0,2.0
+26,Arlington Municipal Airport,13,0.0,0.0,5.0
+26,Arlington Municipal Airport,14,0.0,2.0,19.0
+26,Arlington Municipal Airport,15,1.0,0.0,0.0
+26,Arlington Municipal Airport,17,0.0,1.0,0.0
+26,Arlington Municipal Airport,18,1.0,0.0,0.0
+26,Arlington Municipal Airport,19,0.0,1.0,0.0
+26,Arlington Municipal Airport,22,0.0,0.0,1.0
+26,Arlington Municipal Airport,23,1.0,0.0,5.0
+26,Arlington Municipal Airport,24,0.0,0.0,2.0
+26,Arlington Municipal Airport,26,0.0,0.0,1.0
+26,Arlington Municipal Airport,28,0.0,0.0,1.0
+26,Arlington Municipal Airport,29,0.0,0.0,3.0
+26,Arlington Municipal Airport,31,0.0,0.0,10.0
+26,Arlington Municipal Airport,32,1.0,0.0,25.0
+26,Arlington Municipal Airport,33,1.0,0.0,0.0
+26,Arlington Municipal Airport,34,0.0,0.0,6.0
+26,Arlington Municipal Airport,35,1.0,0.0,23.0
+26,Arlington Municipal Airport,36,1.0,0.0,12.0
+26,Arlington Municipal Airport,37,2.0,0.0,18.0
+26,Arlington Municipal Airport,38,0.0,0.0,14.0
+26,Arlington Municipal Airport,40,0.0,0.0,17.0
+26,Arlington Municipal Airport,41,0.0,0.0,3.0
+26,Arlington Municipal Airport,42,0.0,0.0,1.0
+26,Arlington Municipal Airport,46,1.0,0.0,1.0
+26,Arlington Municipal Airport,49,2.0,0.0,0.0
+26,Arlington Municipal Airport,50,1.0,0.0,0.0
+26,Arlington Municipal Airport,54,1.0,0.0,0.0
+26,Arlington Municipal Airport,55,0.0,0.0,1.0
+26,Dallas CBD,4,0.0,1.0,0.0
+26,Dallas CBD,6,1.0,0.0,0.0
+26,Dallas CBD,7,0.0,2.0,0.0
+26,Dallas CBD,8,1.0,0.0,7.0
+26,Dallas CBD,9,0.0,1.0,0.0
+26,Dallas CBD,10,0.0,2.0,3.0
+26,Dallas CBD,11,0.0,0.0,2.0
+26,Dallas CBD,13,0.0,0.0,5.0
+26,Dallas CBD,14,0.0,1.0,19.0
+26,Dallas CBD,15,3.0,0.0,0.0
+26,Dallas CBD,16,0.0,1.0,0.0
+26,Dallas CBD,18,0.0,1.0,0.0
+26,Dallas CBD,22,0.0,0.0,1.0
+26,Dallas CBD,23,0.0,0.0,5.0
+26,Dallas CBD,24,0.0,0.0,2.0
+26,Dallas CBD,26,0.0,0.0,1.0
+26,Dallas CBD,28,0.0,0.0,1.0
+26,Dallas CBD,29,0.0,0.0,3.0
+26,Dallas CBD,31,0.0,0.0,10.0
+26,Dallas CBD,32,1.0,0.0,25.0
+26,Dallas CBD,34,0.0,0.0,6.0
+26,Dallas CBD,35,1.0,0.0,23.0
+26,Dallas CBD,36,1.0,0.0,12.0
+26,Dallas CBD,37,0.0,0.0,18.0
+26,Dallas CBD,38,0.0,0.0,14.0
+26,Dallas CBD,40,0.0,0.0,17.0
+26,Dallas CBD,41,0.0,0.0,3.0
+26,Dallas CBD,42,0.0,0.0,1.0
+26,Dallas CBD,46,0.0,0.0,1.0
+26,Dallas CBD,49,1.0,0.0,0.0
+26,Dallas CBD,55,0.0,0.0,1.0
+26,Dallas CBD,56,1.0,0.0,0.0
+26,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+26,Dallas Executive Airport (RBD),4,1.0,0.0,0.0
+26,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+26,Dallas Executive Airport (RBD),7,0.0,1.0,0.0
+26,Dallas Executive Airport (RBD),8,1.0,0.0,7.0
+26,Dallas Executive Airport (RBD),9,3.0,0.0,0.0
+26,Dallas Executive Airport (RBD),10,0.0,2.0,3.0
+26,Dallas Executive Airport (RBD),11,0.0,0.0,2.0
+26,Dallas Executive Airport (RBD),13,0.0,0.0,5.0
+26,Dallas Executive Airport (RBD),14,0.0,1.0,19.0
+26,Dallas Executive Airport (RBD),17,1.0,0.0,0.0
+26,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+26,Dallas Executive Airport (RBD),22,1.0,0.0,1.0
+26,Dallas Executive Airport (RBD),23,0.0,0.0,5.0
+26,Dallas Executive Airport (RBD),24,0.0,0.0,2.0
+26,Dallas Executive Airport (RBD),26,0.0,0.0,1.0
+26,Dallas Executive Airport (RBD),28,1.0,0.0,1.0
+26,Dallas Executive Airport (RBD),29,0.0,0.0,3.0
+26,Dallas Executive Airport (RBD),31,0.0,0.0,10.0
+26,Dallas Executive Airport (RBD),32,0.0,1.0,25.0
+26,Dallas Executive Airport (RBD),33,1.0,0.0,0.0
+26,Dallas Executive Airport (RBD),34,1.0,0.0,6.0
+26,Dallas Executive Airport (RBD),35,1.0,0.0,23.0
+26,Dallas Executive Airport (RBD),36,2.0,0.0,12.0
+26,Dallas Executive Airport (RBD),37,1.0,0.0,18.0
+26,Dallas Executive Airport (RBD),38,0.0,0.0,14.0
+26,Dallas Executive Airport (RBD),39,2.0,0.0,0.0
+26,Dallas Executive Airport (RBD),40,0.0,0.0,17.0
+26,Dallas Executive Airport (RBD),41,0.0,0.0,3.0
+26,Dallas Executive Airport (RBD),42,0.0,0.0,1.0
+26,Dallas Executive Airport (RBD),43,2.0,0.0,0.0
+26,Dallas Executive Airport (RBD),46,1.0,0.0,1.0
+26,Dallas Executive Airport (RBD),47,2.0,0.0,0.0
+26,Dallas Executive Airport (RBD),48,1.0,0.0,0.0
+26,Dallas Executive Airport (RBD),50,2.0,0.0,0.0
+26,Dallas Executive Airport (RBD),51,2.0,0.0,0.0
+26,Dallas Executive Airport (RBD),54,1.0,0.0,0.0
+26,Dallas Executive Airport (RBD),55,0.0,0.0,1.0
+26,Dallas Love Field Airport,3,0.0,1.0,0.0
+26,Dallas Love Field Airport,5,0.0,1.0,0.0
+26,Dallas Love Field Airport,6,0.0,2.0,0.0
+26,Dallas Love Field Airport,8,0.0,2.0,7.0
+26,Dallas Love Field Airport,9,2.0,0.0,0.0
+26,Dallas Love Field Airport,10,0.0,0.0,3.0
+26,Dallas Love Field Airport,11,0.0,3.0,2.0
+26,Dallas Love Field Airport,13,0.0,4.0,5.0
+26,Dallas Love Field Airport,14,0.0,1.0,19.0
+26,Dallas Love Field Airport,15,2.0,0.0,0.0
+26,Dallas Love Field Airport,16,0.0,2.0,0.0
+26,Dallas Love Field Airport,18,1.0,0.0,0.0
+26,Dallas Love Field Airport,19,0.0,1.0,0.0
+26,Dallas Love Field Airport,22,0.0,1.0,1.0
+26,Dallas Love Field Airport,23,0.0,0.0,5.0
+26,Dallas Love Field Airport,24,0.0,0.0,2.0
+26,Dallas Love Field Airport,26,0.0,0.0,1.0
+26,Dallas Love Field Airport,27,0.0,1.0,0.0
+26,Dallas Love Field Airport,28,0.0,1.0,1.0
+26,Dallas Love Field Airport,29,1.0,0.0,3.0
+26,Dallas Love Field Airport,31,0.0,0.0,10.0
+26,Dallas Love Field Airport,32,0.0,0.0,25.0
+26,Dallas Love Field Airport,34,1.0,0.0,6.0
+26,Dallas Love Field Airport,35,2.0,0.0,23.0
+26,Dallas Love Field Airport,36,3.0,0.0,12.0
+26,Dallas Love Field Airport,37,1.0,0.0,18.0
+26,Dallas Love Field Airport,38,0.0,1.0,14.0
+26,Dallas Love Field Airport,40,0.0,0.0,17.0
+26,Dallas Love Field Airport,41,0.0,0.0,3.0
+26,Dallas Love Field Airport,42,0.0,0.0,1.0
+26,Dallas Love Field Airport,45,0.0,2.0,0.0
+26,Dallas Love Field Airport,46,0.0,0.0,1.0
+26,Dallas Love Field Airport,47,0.0,1.0,0.0
+26,Dallas Love Field Airport,48,3.0,0.0,0.0
+26,Dallas Love Field Airport,49,2.0,0.0,0.0
+26,Dallas Love Field Airport,51,1.0,0.0,0.0
+26,Dallas Love Field Airport,52,2.0,0.0,0.0
+26,Dallas Love Field Airport,55,0.0,0.0,1.0
+26,Denton Municipal Airport,4,0.0,1.0,0.0
+26,Denton Municipal Airport,7,0.0,1.0,0.0
+26,Denton Municipal Airport,8,0.0,0.0,7.0
+26,Denton Municipal Airport,9,0.0,1.0,0.0
+26,Denton Municipal Airport,10,0.0,0.0,3.0
+26,Denton Municipal Airport,11,0.0,1.0,2.0
+26,Denton Municipal Airport,12,2.0,0.0,0.0
+26,Denton Municipal Airport,13,0.0,1.0,5.0
+26,Denton Municipal Airport,14,0.0,0.0,19.0
+26,Denton Municipal Airport,15,1.0,0.0,0.0
+26,Denton Municipal Airport,16,0.0,1.0,0.0
+26,Denton Municipal Airport,22,0.0,0.0,1.0
+26,Denton Municipal Airport,23,0.0,0.0,5.0
+26,Denton Municipal Airport,24,0.0,0.0,2.0
+26,Denton Municipal Airport,26,0.0,0.0,1.0
+26,Denton Municipal Airport,28,0.0,0.0,1.0
+26,Denton Municipal Airport,29,0.0,0.0,3.0
+26,Denton Municipal Airport,31,0.0,0.0,10.0
+26,Denton Municipal Airport,32,0.0,0.0,25.0
+26,Denton Municipal Airport,34,0.0,0.0,6.0
+26,Denton Municipal Airport,35,0.0,0.0,23.0
+26,Denton Municipal Airport,36,2.0,0.0,12.0
+26,Denton Municipal Airport,37,0.0,0.0,18.0
+26,Denton Municipal Airport,38,1.0,0.0,14.0
+26,Denton Municipal Airport,40,1.0,0.0,17.0
+26,Denton Municipal Airport,41,1.0,0.0,3.0
+26,Denton Municipal Airport,42,1.0,0.0,1.0
+26,Denton Municipal Airport,45,1.0,0.0,0.0
+26,Denton Municipal Airport,46,0.0,0.0,1.0
+26,Denton Municipal Airport,47,1.0,0.0,0.0
+26,Denton Municipal Airport,48,1.0,0.0,0.0
+26,Denton Municipal Airport,51,1.0,0.0,0.0
+26,Denton Municipal Airport,55,0.0,0.0,1.0
+26,Denton Municipal Airport,56,1.0,0.0,0.0
+26,Fort Worth City Center,2,0.0,1.0,0.0
+26,Fort Worth City Center,4,0.0,1.0,0.0
+26,Fort Worth City Center,6,1.0,0.0,0.0
+26,Fort Worth City Center,7,0.0,2.0,0.0
+26,Fort Worth City Center,8,0.0,0.0,7.0
+26,Fort Worth City Center,9,0.0,1.0,0.0
+26,Fort Worth City Center,10,0.0,0.0,3.0
+26,Fort Worth City Center,11,0.0,0.0,2.0
+26,Fort Worth City Center,12,0.0,1.0,0.0
+26,Fort Worth City Center,13,0.0,1.0,5.0
+26,Fort Worth City Center,14,1.0,0.0,19.0
+26,Fort Worth City Center,15,2.0,0.0,0.0
+26,Fort Worth City Center,22,0.0,0.0,1.0
+26,Fort Worth City Center,23,0.0,0.0,5.0
+26,Fort Worth City Center,24,0.0,0.0,2.0
+26,Fort Worth City Center,26,0.0,0.0,1.0
+26,Fort Worth City Center,28,0.0,0.0,1.0
+26,Fort Worth City Center,29,0.0,0.0,3.0
+26,Fort Worth City Center,30,1.0,0.0,0.0
+26,Fort Worth City Center,31,0.0,0.0,10.0
+26,Fort Worth City Center,32,0.0,0.0,25.0
+26,Fort Worth City Center,33,1.0,0.0,0.0
+26,Fort Worth City Center,34,1.0,0.0,6.0
+26,Fort Worth City Center,35,0.0,0.0,23.0
+26,Fort Worth City Center,36,2.0,0.0,12.0
+26,Fort Worth City Center,37,0.0,0.0,18.0
+26,Fort Worth City Center,38,4.0,0.0,14.0
+26,Fort Worth City Center,40,0.0,0.0,17.0
+26,Fort Worth City Center,41,2.0,0.0,3.0
+26,Fort Worth City Center,42,0.0,0.0,1.0
+26,Fort Worth City Center,43,1.0,0.0,0.0
+26,Fort Worth City Center,44,2.0,0.0,0.0
+26,Fort Worth City Center,45,1.0,0.0,0.0
+26,Fort Worth City Center,46,1.0,0.0,1.0
+26,Fort Worth City Center,47,1.0,0.0,0.0
+26,Fort Worth City Center,48,1.0,0.0,0.0
+26,Fort Worth City Center,49,1.0,0.0,0.0
+26,Fort Worth City Center,50,1.0,0.0,0.0
+26,Fort Worth City Center,51,1.0,0.0,0.0
+26,Fort Worth City Center,53,1.0,0.0,0.0
+26,Fort Worth City Center,55,1.0,0.0,1.0
+26,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+26,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+26,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+26,Fort Worth Meacham International Airport,8,0.0,0.0,7.0
+26,Fort Worth Meacham International Airport,9,1.0,0.0,0.0
+26,Fort Worth Meacham International Airport,10,0.0,2.0,3.0
+26,Fort Worth Meacham International Airport,11,1.0,0.0,2.0
+26,Fort Worth Meacham International Airport,13,0.0,0.0,5.0
+26,Fort Worth Meacham International Airport,14,0.0,0.0,19.0
+26,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+26,Fort Worth Meacham International Airport,22,0.0,0.0,1.0
+26,Fort Worth Meacham International Airport,23,0.0,0.0,5.0
+26,Fort Worth Meacham International Airport,24,0.0,0.0,2.0
+26,Fort Worth Meacham International Airport,26,0.0,0.0,1.0
+26,Fort Worth Meacham International Airport,28,0.0,0.0,1.0
+26,Fort Worth Meacham International Airport,29,0.0,0.0,3.0
+26,Fort Worth Meacham International Airport,31,0.0,0.0,10.0
+26,Fort Worth Meacham International Airport,32,0.0,0.0,25.0
+26,Fort Worth Meacham International Airport,34,0.0,0.0,6.0
+26,Fort Worth Meacham International Airport,35,1.0,0.0,23.0
+26,Fort Worth Meacham International Airport,36,1.0,0.0,12.0
+26,Fort Worth Meacham International Airport,37,0.0,0.0,18.0
+26,Fort Worth Meacham International Airport,38,1.0,0.0,14.0
+26,Fort Worth Meacham International Airport,39,1.0,0.0,0.0
+26,Fort Worth Meacham International Airport,40,0.0,0.0,17.0
+26,Fort Worth Meacham International Airport,41,4.0,0.0,3.0
+26,Fort Worth Meacham International Airport,42,0.0,0.0,1.0
+26,Fort Worth Meacham International Airport,43,1.0,0.0,0.0
+26,Fort Worth Meacham International Airport,46,0.0,0.0,1.0
+26,Fort Worth Meacham International Airport,47,1.0,0.0,0.0
+26,Fort Worth Meacham International Airport,51,0.0,1.0,0.0
+26,Fort Worth Meacham International Airport,52,1.0,0.0,0.0
+26,Fort Worth Meacham International Airport,55,1.0,0.0,1.0
+26,McKinney National Airport,2,0.0,1.0,0.0
+26,McKinney National Airport,3,1.0,0.0,0.0
+26,McKinney National Airport,5,0.0,1.0,0.0
+26,McKinney National Airport,7,1.0,0.0,0.0
+26,McKinney National Airport,8,0.0,1.0,7.0
+26,McKinney National Airport,10,0.0,0.0,3.0
+26,McKinney National Airport,11,0.0,1.0,2.0
+26,McKinney National Airport,12,3.0,0.0,0.0
+26,McKinney National Airport,13,0.0,0.0,5.0
+26,McKinney National Airport,14,0.0,1.0,19.0
+26,McKinney National Airport,15,1.0,0.0,0.0
+26,McKinney National Airport,18,1.0,0.0,0.0
+26,McKinney National Airport,19,0.0,1.0,0.0
+26,McKinney National Airport,22,0.0,0.0,1.0
+26,McKinney National Airport,23,0.0,0.0,5.0
+26,McKinney National Airport,24,1.0,0.0,2.0
+26,McKinney National Airport,26,0.0,0.0,1.0
+26,McKinney National Airport,28,0.0,0.0,1.0
+26,McKinney National Airport,29,0.0,0.0,3.0
+26,McKinney National Airport,31,1.0,0.0,10.0
+26,McKinney National Airport,32,0.0,0.0,25.0
+26,McKinney National Airport,34,1.0,0.0,6.0
+26,McKinney National Airport,35,0.0,0.0,23.0
+26,McKinney National Airport,36,0.0,0.0,12.0
+26,McKinney National Airport,37,1.0,0.0,18.0
+26,McKinney National Airport,38,2.0,0.0,14.0
+26,McKinney National Airport,40,2.0,0.0,17.0
+26,McKinney National Airport,41,0.0,0.0,3.0
+26,McKinney National Airport,42,1.0,0.0,1.0
+26,McKinney National Airport,45,2.0,0.0,0.0
+26,McKinney National Airport,46,0.0,0.0,1.0
+26,McKinney National Airport,47,1.0,0.0,0.0
+26,McKinney National Airport,50,1.0,0.0,0.0
+26,McKinney National Airport,51,1.0,0.0,0.0
+26,McKinney National Airport,55,0.0,0.0,1.0
+26,Mesquite Metro Airport,6,1.0,0.0,0.0
+26,Mesquite Metro Airport,7,0.0,2.0,0.0
+26,Mesquite Metro Airport,8,1.0,0.0,7.0
+26,Mesquite Metro Airport,9,2.0,0.0,0.0
+26,Mesquite Metro Airport,10,0.0,1.0,3.0
+26,Mesquite Metro Airport,11,0.0,1.0,2.0
+26,Mesquite Metro Airport,13,0.0,0.0,5.0
+26,Mesquite Metro Airport,14,0.0,1.0,19.0
+26,Mesquite Metro Airport,15,1.0,0.0,0.0
+26,Mesquite Metro Airport,16,0.0,1.0,0.0
+26,Mesquite Metro Airport,22,0.0,0.0,1.0
+26,Mesquite Metro Airport,23,0.0,0.0,5.0
+26,Mesquite Metro Airport,24,0.0,0.0,2.0
+26,Mesquite Metro Airport,26,0.0,0.0,1.0
+26,Mesquite Metro Airport,28,0.0,0.0,1.0
+26,Mesquite Metro Airport,29,0.0,0.0,3.0
+26,Mesquite Metro Airport,31,0.0,0.0,10.0
+26,Mesquite Metro Airport,32,0.0,1.0,25.0
+26,Mesquite Metro Airport,33,1.0,0.0,0.0
+26,Mesquite Metro Airport,34,0.0,0.0,6.0
+26,Mesquite Metro Airport,35,0.0,0.0,23.0
+26,Mesquite Metro Airport,36,2.0,0.0,12.0
+26,Mesquite Metro Airport,37,0.0,0.0,18.0
+26,Mesquite Metro Airport,38,2.0,0.0,14.0
+26,Mesquite Metro Airport,39,2.0,0.0,0.0
+26,Mesquite Metro Airport,40,0.0,0.0,17.0
+26,Mesquite Metro Airport,41,0.0,0.0,3.0
+26,Mesquite Metro Airport,42,1.0,0.0,1.0
+26,Mesquite Metro Airport,44,0.0,1.0,0.0
+26,Mesquite Metro Airport,45,1.0,0.0,0.0
+26,Mesquite Metro Airport,46,0.0,0.0,1.0
+26,Mesquite Metro Airport,50,1.0,0.0,0.0
+26,Mesquite Metro Airport,51,1.0,0.0,0.0
+26,Mesquite Metro Airport,55,0.0,0.0,1.0
+27,Arlington Municipal Airport,3,0.0,1.0,0.0
+27,Arlington Municipal Airport,4,0.0,0.0,2.0
+27,Arlington Municipal Airport,5,0.0,1.0,0.0
+27,Arlington Municipal Airport,7,0.0,1.0,0.0
+27,Arlington Municipal Airport,8,0.0,1.0,1.0
+27,Arlington Municipal Airport,9,1.0,0.0,0.0
+27,Arlington Municipal Airport,11,0.0,1.0,0.0
+27,Arlington Municipal Airport,12,0.0,1.0,0.0
+27,Arlington Municipal Airport,14,0.0,1.0,0.0
+27,Arlington Municipal Airport,19,0.0,1.0,0.0
+27,Arlington Municipal Airport,30,1.0,0.0,0.0
+27,Arlington Municipal Airport,31,0.0,1.0,0.0
+27,Arlington Municipal Airport,32,1.0,0.0,0.0
+27,Arlington Municipal Airport,35,0.0,1.0,0.0
+27,Arlington Municipal Airport,36,0.0,1.0,0.0
+27,Arlington Municipal Airport,38,0.0,1.0,0.0
+27,Arlington Municipal Airport,40,0.0,1.0,0.0
+27,Arlington Municipal Airport,41,2.0,0.0,0.0
+27,Arlington Municipal Airport,42,0.0,2.0,0.0
+27,Arlington Municipal Airport,46,0.0,0.0,1.0
+27,Arlington Municipal Airport,52,1.0,0.0,0.0
+27,Dallas CBD,3,0.0,1.0,0.0
+27,Dallas CBD,4,0.0,1.0,2.0
+27,Dallas CBD,6,1.0,0.0,0.0
+27,Dallas CBD,7,0.0,2.0,0.0
+27,Dallas CBD,8,1.0,0.0,1.0
+27,Dallas CBD,9,0.0,1.0,0.0
+27,Dallas CBD,10,0.0,2.0,0.0
+27,Dallas CBD,12,1.0,0.0,0.0
+27,Dallas CBD,13,0.0,1.0,0.0
+27,Dallas CBD,16,0.0,1.0,0.0
+27,Dallas CBD,18,0.0,1.0,0.0
+27,Dallas CBD,33,0.0,1.0,0.0
+27,Dallas CBD,34,0.0,1.0,0.0
+27,Dallas CBD,36,1.0,0.0,0.0
+27,Dallas CBD,37,0.0,1.0,0.0
+27,Dallas CBD,38,1.0,0.0,0.0
+27,Dallas CBD,40,1.0,0.0,0.0
+27,Dallas CBD,46,0.0,0.0,1.0
+27,Dallas CBD,51,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),3,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),4,0.0,0.0,2.0
+27,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),7,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),8,1.0,0.0,1.0
+27,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+27,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),15,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),16,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),21,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),28,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),31,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+27,Dallas Executive Airport (RBD),42,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),45,1.0,0.0,0.0
+27,Dallas Executive Airport (RBD),46,0.0,0.0,1.0
+27,Dallas Executive Airport (RBD),55,1.0,0.0,0.0
+27,Dallas Love Field Airport,3,0.0,2.0,0.0
+27,Dallas Love Field Airport,4,0.0,0.0,2.0
+27,Dallas Love Field Airport,6,0.0,3.0,0.0
+27,Dallas Love Field Airport,8,0.0,2.0,1.0
+27,Dallas Love Field Airport,9,0.0,2.0,0.0
+27,Dallas Love Field Airport,10,2.0,0.0,0.0
+27,Dallas Love Field Airport,11,0.0,4.0,0.0
+27,Dallas Love Field Airport,13,0.0,2.0,0.0
+27,Dallas Love Field Airport,14,3.0,0.0,0.0
+27,Dallas Love Field Airport,16,0.0,2.0,0.0
+27,Dallas Love Field Airport,19,0.0,1.0,0.0
+27,Dallas Love Field Airport,20,1.0,0.0,0.0
+27,Dallas Love Field Airport,21,1.0,0.0,0.0
+27,Dallas Love Field Airport,27,0.0,1.0,0.0
+27,Dallas Love Field Airport,30,1.0,0.0,0.0
+27,Dallas Love Field Airport,31,0.0,1.0,0.0
+27,Dallas Love Field Airport,32,0.0,1.0,0.0
+27,Dallas Love Field Airport,33,0.0,1.0,0.0
+27,Dallas Love Field Airport,34,0.0,2.0,0.0
+27,Dallas Love Field Airport,36,1.0,0.0,0.0
+27,Dallas Love Field Airport,37,0.0,3.0,0.0
+27,Dallas Love Field Airport,38,0.0,2.0,0.0
+27,Dallas Love Field Airport,39,2.0,0.0,0.0
+27,Dallas Love Field Airport,40,1.0,0.0,0.0
+27,Dallas Love Field Airport,43,3.0,0.0,0.0
+27,Dallas Love Field Airport,44,1.0,0.0,0.0
+27,Dallas Love Field Airport,45,0.0,1.0,0.0
+27,Dallas Love Field Airport,46,0.0,0.0,1.0
+27,Dallas Love Field Airport,50,0.0,1.0,0.0
+27,Denton Municipal Airport,4,0.0,1.0,2.0
+27,Denton Municipal Airport,7,0.0,1.0,0.0
+27,Denton Municipal Airport,8,1.0,0.0,1.0
+27,Denton Municipal Airport,9,0.0,1.0,0.0
+27,Denton Municipal Airport,10,1.0,0.0,0.0
+27,Denton Municipal Airport,11,0.0,1.0,0.0
+27,Denton Municipal Airport,23,1.0,0.0,0.0
+27,Denton Municipal Airport,34,0.0,1.0,0.0
+27,Denton Municipal Airport,37,0.0,1.0,0.0
+27,Denton Municipal Airport,41,1.0,0.0,0.0
+27,Denton Municipal Airport,44,0.0,1.0,0.0
+27,Denton Municipal Airport,46,0.0,0.0,1.0
+27,Denton Municipal Airport,47,0.0,1.0,0.0
+27,Denton Municipal Airport,52,1.0,0.0,0.0
+27,Fort Worth City Center,2,0.0,1.0,0.0
+27,Fort Worth City Center,4,0.0,1.0,2.0
+27,Fort Worth City Center,7,0.0,2.0,0.0
+27,Fort Worth City Center,8,0.0,0.0,1.0
+27,Fort Worth City Center,12,2.0,0.0,0.0
+27,Fort Worth City Center,13,0.0,1.0,0.0
+27,Fort Worth City Center,17,0.0,1.0,0.0
+27,Fort Worth City Center,31,1.0,0.0,0.0
+27,Fort Worth City Center,32,0.0,1.0,0.0
+27,Fort Worth City Center,38,0.0,1.0,0.0
+27,Fort Worth City Center,39,0.0,2.0,0.0
+27,Fort Worth City Center,41,1.0,0.0,0.0
+27,Fort Worth City Center,42,2.0,0.0,0.0
+27,Fort Worth City Center,45,1.0,0.0,0.0
+27,Fort Worth City Center,46,0.0,0.0,1.0
+27,Fort Worth City Center,53,1.0,0.0,0.0
+27,Fort Worth City Center,55,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+27,Fort Worth Meacham International Airport,4,0.0,1.0,2.0
+27,Fort Worth Meacham International Airport,5,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+27,Fort Worth Meacham International Airport,8,0.0,0.0,1.0
+27,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+27,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+27,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+27,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+27,Fort Worth Meacham International Airport,38,0.0,1.0,0.0
+27,Fort Worth Meacham International Airport,39,0.0,2.0,0.0
+27,Fort Worth Meacham International Airport,40,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,43,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,45,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,46,0.0,0.0,1.0
+27,Fort Worth Meacham International Airport,52,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,53,1.0,0.0,0.0
+27,Fort Worth Meacham International Airport,56,1.0,0.0,0.0
+27,McKinney National Airport,2,0.0,1.0,0.0
+27,McKinney National Airport,3,1.0,0.0,0.0
+27,McKinney National Airport,4,0.0,0.0,2.0
+27,McKinney National Airport,8,0.0,1.0,1.0
+27,McKinney National Airport,9,0.0,1.0,0.0
+27,McKinney National Airport,11,0.0,1.0,0.0
+27,McKinney National Airport,12,2.0,0.0,0.0
+27,McKinney National Airport,13,0.0,1.0,0.0
+27,McKinney National Airport,16,0.0,1.0,0.0
+27,McKinney National Airport,19,0.0,1.0,0.0
+27,McKinney National Airport,33,0.0,1.0,0.0
+27,McKinney National Airport,38,0.0,1.0,0.0
+27,McKinney National Airport,41,2.0,0.0,0.0
+27,McKinney National Airport,46,0.0,0.0,1.0
+27,McKinney National Airport,53,1.0,0.0,0.0
+27,Mesquite Metro Airport,4,0.0,1.0,2.0
+27,Mesquite Metro Airport,5,1.0,0.0,0.0
+27,Mesquite Metro Airport,7,0.0,2.0,0.0
+27,Mesquite Metro Airport,8,0.0,0.0,1.0
+27,Mesquite Metro Airport,9,1.0,0.0,0.0
+27,Mesquite Metro Airport,11,0.0,1.0,0.0
+27,Mesquite Metro Airport,13,2.0,0.0,0.0
+27,Mesquite Metro Airport,34,1.0,0.0,0.0
+27,Mesquite Metro Airport,35,0.0,1.0,0.0
+27,Mesquite Metro Airport,37,0.0,1.0,0.0
+27,Mesquite Metro Airport,38,1.0,0.0,0.0
+27,Mesquite Metro Airport,39,1.0,0.0,0.0
+27,Mesquite Metro Airport,42,1.0,0.0,0.0
+27,Mesquite Metro Airport,46,0.0,0.0,1.0
+27,Mesquite Metro Airport,49,0.0,1.0,0.0
+27,Mesquite Metro Airport,50,1.0,0.0,0.0
+27,Mesquite Metro Airport,56,1.0,0.0,0.0
+29,Arlington Municipal Airport,7,1.0,0.0,0.0
+29,Arlington Municipal Airport,8,2.0,0.0,15.0
+29,Arlington Municipal Airport,9,1.0,0.0,7.0
+29,Arlington Municipal Airport,10,0.0,1.0,0.0
+29,Arlington Municipal Airport,11,0.0,1.0,0.0
+29,Arlington Municipal Airport,12,0.0,1.0,2.0
+29,Arlington Municipal Airport,13,2.0,0.0,5.0
+29,Arlington Municipal Airport,14,0.0,1.0,10.0
+29,Arlington Municipal Airport,15,2.0,0.0,0.0
+29,Arlington Municipal Airport,16,0.0,0.0,2.0
+29,Arlington Municipal Airport,17,0.0,1.0,0.0
+29,Arlington Municipal Airport,18,1.0,0.0,0.0
+29,Arlington Municipal Airport,19,0.0,1.0,1.0
+29,Arlington Municipal Airport,20,0.0,0.0,1.0
+29,Arlington Municipal Airport,22,0.0,0.0,2.0
+29,Arlington Municipal Airport,23,0.0,0.0,3.0
+29,Arlington Municipal Airport,29,0.0,0.0,22.0
+29,Arlington Municipal Airport,30,0.0,0.0,12.0
+29,Arlington Municipal Airport,31,1.0,0.0,7.0
+29,Arlington Municipal Airport,32,1.0,0.0,6.0
+29,Arlington Municipal Airport,33,1.0,0.0,9.0
+29,Arlington Municipal Airport,34,2.0,0.0,15.0
+29,Arlington Municipal Airport,35,0.0,0.0,12.0
+29,Arlington Municipal Airport,36,1.0,0.0,3.0
+29,Arlington Municipal Airport,37,0.0,0.0,4.0
+29,Arlington Municipal Airport,38,2.0,0.0,13.0
+29,Arlington Municipal Airport,39,2.0,0.0,0.0
+29,Arlington Municipal Airport,40,0.0,0.0,15.0
+29,Arlington Municipal Airport,41,0.0,0.0,1.0
+29,Arlington Municipal Airport,42,1.0,0.0,1.0
+29,Arlington Municipal Airport,43,1.0,0.0,0.0
+29,Arlington Municipal Airport,44,0.0,0.0,1.0
+29,Arlington Municipal Airport,46,0.0,0.0,1.0
+29,Arlington Municipal Airport,47,2.0,0.0,0.0
+29,Arlington Municipal Airport,48,1.0,0.0,0.0
+29,Arlington Municipal Airport,52,1.0,0.0,0.0
+29,Arlington Municipal Airport,55,1.0,0.0,0.0
+29,Dallas CBD,3,0.0,1.0,0.0
+29,Dallas CBD,4,0.0,1.0,0.0
+29,Dallas CBD,6,3.0,0.0,0.0
+29,Dallas CBD,7,0.0,1.0,0.0
+29,Dallas CBD,8,0.0,0.0,15.0
+29,Dallas CBD,9,0.0,1.0,7.0
+29,Dallas CBD,10,0.0,2.0,0.0
+29,Dallas CBD,12,0.0,0.0,2.0
+29,Dallas CBD,13,0.0,0.0,5.0
+29,Dallas CBD,14,0.0,0.0,10.0
+29,Dallas CBD,15,1.0,0.0,0.0
+29,Dallas CBD,16,0.0,0.0,2.0
+29,Dallas CBD,19,0.0,0.0,1.0
+29,Dallas CBD,20,0.0,0.0,1.0
+29,Dallas CBD,22,0.0,0.0,2.0
+29,Dallas CBD,23,0.0,0.0,3.0
+29,Dallas CBD,29,1.0,0.0,22.0
+29,Dallas CBD,30,0.0,0.0,12.0
+29,Dallas CBD,31,0.0,0.0,7.0
+29,Dallas CBD,32,1.0,0.0,6.0
+29,Dallas CBD,33,0.0,1.0,9.0
+29,Dallas CBD,34,0.0,0.0,15.0
+29,Dallas CBD,35,2.0,0.0,12.0
+29,Dallas CBD,36,0.0,0.0,3.0
+29,Dallas CBD,37,1.0,0.0,4.0
+29,Dallas CBD,38,1.0,0.0,13.0
+29,Dallas CBD,40,1.0,0.0,15.0
+29,Dallas CBD,41,0.0,0.0,1.0
+29,Dallas CBD,42,0.0,0.0,1.0
+29,Dallas CBD,44,0.0,0.0,1.0
+29,Dallas CBD,46,0.0,0.0,1.0
+29,Dallas CBD,47,1.0,0.0,0.0
+29,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+29,Dallas Executive Airport (RBD),7,0.0,2.0,0.0
+29,Dallas Executive Airport (RBD),8,0.0,0.0,15.0
+29,Dallas Executive Airport (RBD),9,0.0,0.0,7.0
+29,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+29,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+29,Dallas Executive Airport (RBD),12,0.0,0.0,2.0
+29,Dallas Executive Airport (RBD),13,1.0,0.0,5.0
+29,Dallas Executive Airport (RBD),14,0.0,1.0,10.0
+29,Dallas Executive Airport (RBD),16,0.0,0.0,2.0
+29,Dallas Executive Airport (RBD),19,0.0,1.0,1.0
+29,Dallas Executive Airport (RBD),20,0.0,0.0,1.0
+29,Dallas Executive Airport (RBD),22,0.0,0.0,2.0
+29,Dallas Executive Airport (RBD),23,0.0,0.0,3.0
+29,Dallas Executive Airport (RBD),29,0.0,0.0,22.0
+29,Dallas Executive Airport (RBD),30,0.0,0.0,12.0
+29,Dallas Executive Airport (RBD),31,1.0,0.0,7.0
+29,Dallas Executive Airport (RBD),32,0.0,0.0,6.0
+29,Dallas Executive Airport (RBD),33,0.0,0.0,9.0
+29,Dallas Executive Airport (RBD),34,0.0,0.0,15.0
+29,Dallas Executive Airport (RBD),35,1.0,0.0,12.0
+29,Dallas Executive Airport (RBD),36,2.0,0.0,3.0
+29,Dallas Executive Airport (RBD),37,1.0,0.0,4.0
+29,Dallas Executive Airport (RBD),38,1.0,0.0,13.0
+29,Dallas Executive Airport (RBD),39,0.0,1.0,0.0
+29,Dallas Executive Airport (RBD),40,1.0,0.0,15.0
+29,Dallas Executive Airport (RBD),41,1.0,0.0,1.0
+29,Dallas Executive Airport (RBD),42,1.0,0.0,1.0
+29,Dallas Executive Airport (RBD),44,0.0,0.0,1.0
+29,Dallas Executive Airport (RBD),46,1.0,0.0,1.0
+29,Dallas Love Field Airport,2,1.0,0.0,0.0
+29,Dallas Love Field Airport,3,0.0,2.0,0.0
+29,Dallas Love Field Airport,4,1.0,0.0,0.0
+29,Dallas Love Field Airport,5,0.0,1.0,0.0
+29,Dallas Love Field Airport,8,0.0,1.0,15.0
+29,Dallas Love Field Airport,9,0.0,2.0,7.0
+29,Dallas Love Field Airport,11,0.0,4.0,0.0
+29,Dallas Love Field Airport,12,3.0,0.0,2.0
+29,Dallas Love Field Airport,13,0.0,4.0,5.0
+29,Dallas Love Field Airport,14,0.0,1.0,10.0
+29,Dallas Love Field Airport,15,6.0,0.0,0.0
+29,Dallas Love Field Airport,16,0.0,2.0,2.0
+29,Dallas Love Field Airport,19,0.0,1.0,1.0
+29,Dallas Love Field Airport,20,1.0,0.0,1.0
+29,Dallas Love Field Airport,21,1.0,0.0,0.0
+29,Dallas Love Field Airport,22,0.0,0.0,2.0
+29,Dallas Love Field Airport,23,0.0,0.0,3.0
+29,Dallas Love Field Airport,27,0.0,1.0,0.0
+29,Dallas Love Field Airport,28,0.0,1.0,0.0
+29,Dallas Love Field Airport,29,1.0,0.0,22.0
+29,Dallas Love Field Airport,30,1.0,0.0,12.0
+29,Dallas Love Field Airport,31,0.0,0.0,7.0
+29,Dallas Love Field Airport,32,0.0,0.0,6.0
+29,Dallas Love Field Airport,33,1.0,0.0,9.0
+29,Dallas Love Field Airport,34,0.0,0.0,15.0
+29,Dallas Love Field Airport,35,0.0,0.0,12.0
+29,Dallas Love Field Airport,36,2.0,0.0,3.0
+29,Dallas Love Field Airport,37,4.0,0.0,4.0
+29,Dallas Love Field Airport,38,0.0,0.0,13.0
+29,Dallas Love Field Airport,39,3.0,0.0,0.0
+29,Dallas Love Field Airport,40,0.0,0.0,15.0
+29,Dallas Love Field Airport,41,3.0,0.0,1.0
+29,Dallas Love Field Airport,42,0.0,0.0,1.0
+29,Dallas Love Field Airport,43,2.0,0.0,0.0
+29,Dallas Love Field Airport,44,1.0,0.0,1.0
+29,Dallas Love Field Airport,45,1.0,0.0,0.0
+29,Dallas Love Field Airport,46,1.0,0.0,1.0
+29,Dallas Love Field Airport,48,1.0,0.0,0.0
+29,Dallas Love Field Airport,49,2.0,0.0,0.0
+29,Denton Municipal Airport,4,0.0,1.0,0.0
+29,Denton Municipal Airport,5,1.0,0.0,0.0
+29,Denton Municipal Airport,8,0.0,0.0,15.0
+29,Denton Municipal Airport,9,0.0,0.0,7.0
+29,Denton Municipal Airport,11,0.0,1.0,0.0
+29,Denton Municipal Airport,12,0.0,0.0,2.0
+29,Denton Municipal Airport,13,0.0,0.0,5.0
+29,Denton Municipal Airport,14,0.0,0.0,10.0
+29,Denton Municipal Airport,15,1.0,0.0,0.0
+29,Denton Municipal Airport,16,0.0,1.0,2.0
+29,Denton Municipal Airport,19,0.0,0.0,1.0
+29,Denton Municipal Airport,20,0.0,0.0,1.0
+29,Denton Municipal Airport,22,0.0,0.0,2.0
+29,Denton Municipal Airport,23,0.0,0.0,3.0
+29,Denton Municipal Airport,29,0.0,0.0,22.0
+29,Denton Municipal Airport,30,1.0,0.0,12.0
+29,Denton Municipal Airport,31,0.0,0.0,7.0
+29,Denton Municipal Airport,32,0.0,0.0,6.0
+29,Denton Municipal Airport,33,0.0,0.0,9.0
+29,Denton Municipal Airport,34,0.0,0.0,15.0
+29,Denton Municipal Airport,35,0.0,0.0,12.0
+29,Denton Municipal Airport,36,0.0,0.0,3.0
+29,Denton Municipal Airport,37,0.0,0.0,4.0
+29,Denton Municipal Airport,38,1.0,0.0,13.0
+29,Denton Municipal Airport,39,1.0,0.0,0.0
+29,Denton Municipal Airport,40,0.0,0.0,15.0
+29,Denton Municipal Airport,41,0.0,0.0,1.0
+29,Denton Municipal Airport,42,0.0,0.0,1.0
+29,Denton Municipal Airport,44,0.0,0.0,1.0
+29,Denton Municipal Airport,46,0.0,0.0,1.0
+29,Denton Municipal Airport,48,1.0,0.0,0.0
+29,Denton Municipal Airport,53,1.0,0.0,0.0
+29,Fort Worth City Center,2,0.0,1.0,0.0
+29,Fort Worth City Center,4,1.0,0.0,0.0
+29,Fort Worth City Center,8,1.0,0.0,15.0
+29,Fort Worth City Center,9,0.0,0.0,7.0
+29,Fort Worth City Center,12,0.0,1.0,2.0
+29,Fort Worth City Center,13,0.0,1.0,5.0
+29,Fort Worth City Center,14,0.0,0.0,10.0
+29,Fort Worth City Center,16,1.0,0.0,2.0
+29,Fort Worth City Center,19,0.0,0.0,1.0
+29,Fort Worth City Center,20,0.0,0.0,1.0
+29,Fort Worth City Center,22,0.0,0.0,2.0
+29,Fort Worth City Center,23,0.0,0.0,3.0
+29,Fort Worth City Center,29,0.0,0.0,22.0
+29,Fort Worth City Center,30,0.0,0.0,12.0
+29,Fort Worth City Center,31,0.0,0.0,7.0
+29,Fort Worth City Center,32,0.0,0.0,6.0
+29,Fort Worth City Center,33,1.0,0.0,9.0
+29,Fort Worth City Center,34,0.0,0.0,15.0
+29,Fort Worth City Center,35,0.0,0.0,12.0
+29,Fort Worth City Center,36,1.0,0.0,3.0
+29,Fort Worth City Center,37,0.0,0.0,4.0
+29,Fort Worth City Center,38,1.0,0.0,13.0
+29,Fort Worth City Center,40,0.0,0.0,15.0
+29,Fort Worth City Center,41,1.0,0.0,1.0
+29,Fort Worth City Center,42,0.0,0.0,1.0
+29,Fort Worth City Center,44,0.0,0.0,1.0
+29,Fort Worth City Center,45,1.0,0.0,0.0
+29,Fort Worth City Center,46,0.0,0.0,1.0
+29,Fort Worth City Center,47,1.0,0.0,0.0
+29,Fort Worth City Center,56,1.0,0.0,0.0
+29,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+29,Fort Worth Meacham International Airport,3,1.0,0.0,0.0
+29,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+29,Fort Worth Meacham International Airport,5,1.0,0.0,0.0
+29,Fort Worth Meacham International Airport,7,0.0,1.0,0.0
+29,Fort Worth Meacham International Airport,8,0.0,0.0,15.0
+29,Fort Worth Meacham International Airport,9,1.0,0.0,7.0
+29,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+29,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+29,Fort Worth Meacham International Airport,12,0.0,0.0,2.0
+29,Fort Worth Meacham International Airport,13,0.0,0.0,5.0
+29,Fort Worth Meacham International Airport,14,0.0,1.0,10.0
+29,Fort Worth Meacham International Airport,16,0.0,0.0,2.0
+29,Fort Worth Meacham International Airport,17,2.0,0.0,0.0
+29,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+29,Fort Worth Meacham International Airport,19,0.0,0.0,1.0
+29,Fort Worth Meacham International Airport,20,0.0,0.0,1.0
+29,Fort Worth Meacham International Airport,22,0.0,0.0,2.0
+29,Fort Worth Meacham International Airport,23,0.0,0.0,3.0
+29,Fort Worth Meacham International Airport,24,1.0,0.0,0.0
+29,Fort Worth Meacham International Airport,29,0.0,0.0,22.0
+29,Fort Worth Meacham International Airport,30,0.0,0.0,12.0
+29,Fort Worth Meacham International Airport,31,1.0,0.0,7.0
+29,Fort Worth Meacham International Airport,32,0.0,0.0,6.0
+29,Fort Worth Meacham International Airport,33,0.0,0.0,9.0
+29,Fort Worth Meacham International Airport,34,1.0,0.0,15.0
+29,Fort Worth Meacham International Airport,35,0.0,0.0,12.0
+29,Fort Worth Meacham International Airport,36,0.0,0.0,3.0
+29,Fort Worth Meacham International Airport,37,0.0,0.0,4.0
+29,Fort Worth Meacham International Airport,38,1.0,0.0,13.0
+29,Fort Worth Meacham International Airport,40,0.0,0.0,15.0
+29,Fort Worth Meacham International Airport,41,2.0,0.0,1.0
+29,Fort Worth Meacham International Airport,42,0.0,0.0,1.0
+29,Fort Worth Meacham International Airport,44,0.0,0.0,1.0
+29,Fort Worth Meacham International Airport,46,0.0,0.0,1.0
+29,Fort Worth Meacham International Airport,47,1.0,0.0,0.0
+29,Fort Worth Meacham International Airport,53,1.0,0.0,0.0
+29,Fort Worth Meacham International Airport,56,1.0,0.0,0.0
+29,McKinney National Airport,2,0.0,1.0,0.0
+29,McKinney National Airport,6,1.0,0.0,0.0
+29,McKinney National Airport,7,1.0,0.0,0.0
+29,McKinney National Airport,8,0.0,1.0,15.0
+29,McKinney National Airport,9,1.0,0.0,7.0
+29,McKinney National Airport,12,2.0,0.0,2.0
+29,McKinney National Airport,13,0.0,0.0,5.0
+29,McKinney National Airport,14,0.0,1.0,10.0
+29,McKinney National Airport,15,1.0,0.0,0.0
+29,McKinney National Airport,16,0.0,0.0,2.0
+29,McKinney National Airport,19,0.0,1.0,1.0
+29,McKinney National Airport,20,0.0,0.0,1.0
+29,McKinney National Airport,22,0.0,0.0,2.0
+29,McKinney National Airport,23,0.0,0.0,3.0
+29,McKinney National Airport,29,1.0,0.0,22.0
+29,McKinney National Airport,30,0.0,0.0,12.0
+29,McKinney National Airport,31,0.0,0.0,7.0
+29,McKinney National Airport,32,0.0,0.0,6.0
+29,McKinney National Airport,33,0.0,0.0,9.0
+29,McKinney National Airport,34,0.0,0.0,15.0
+29,McKinney National Airport,35,0.0,0.0,12.0
+29,McKinney National Airport,36,0.0,0.0,3.0
+29,McKinney National Airport,37,0.0,0.0,4.0
+29,McKinney National Airport,38,1.0,0.0,13.0
+29,McKinney National Airport,40,1.0,0.0,15.0
+29,McKinney National Airport,41,0.0,0.0,1.0
+29,McKinney National Airport,42,0.0,0.0,1.0
+29,McKinney National Airport,43,1.0,0.0,0.0
+29,McKinney National Airport,44,0.0,0.0,1.0
+29,McKinney National Airport,45,1.0,0.0,0.0
+29,McKinney National Airport,46,1.0,0.0,1.0
+29,McKinney National Airport,48,1.0,0.0,0.0
+29,Mesquite Metro Airport,5,1.0,0.0,0.0
+29,Mesquite Metro Airport,6,1.0,0.0,0.0
+29,Mesquite Metro Airport,7,0.0,2.0,0.0
+29,Mesquite Metro Airport,8,0.0,0.0,15.0
+29,Mesquite Metro Airport,9,1.0,0.0,7.0
+29,Mesquite Metro Airport,10,0.0,1.0,0.0
+29,Mesquite Metro Airport,11,0.0,1.0,0.0
+29,Mesquite Metro Airport,12,0.0,0.0,2.0
+29,Mesquite Metro Airport,13,0.0,0.0,5.0
+29,Mesquite Metro Airport,14,0.0,1.0,10.0
+29,Mesquite Metro Airport,15,1.0,0.0,0.0
+29,Mesquite Metro Airport,16,0.0,1.0,2.0
+29,Mesquite Metro Airport,17,1.0,0.0,0.0
+29,Mesquite Metro Airport,19,0.0,0.0,1.0
+29,Mesquite Metro Airport,20,0.0,0.0,1.0
+29,Mesquite Metro Airport,22,0.0,0.0,2.0
+29,Mesquite Metro Airport,23,0.0,0.0,3.0
+29,Mesquite Metro Airport,25,1.0,0.0,0.0
+29,Mesquite Metro Airport,29,0.0,0.0,22.0
+29,Mesquite Metro Airport,30,0.0,0.0,12.0
+29,Mesquite Metro Airport,31,0.0,0.0,7.0
+29,Mesquite Metro Airport,32,0.0,0.0,6.0
+29,Mesquite Metro Airport,33,1.0,0.0,9.0
+29,Mesquite Metro Airport,34,0.0,0.0,15.0
+29,Mesquite Metro Airport,35,0.0,0.0,12.0
+29,Mesquite Metro Airport,36,1.0,0.0,3.0
+29,Mesquite Metro Airport,37,0.0,0.0,4.0
+29,Mesquite Metro Airport,38,1.0,0.0,13.0
+29,Mesquite Metro Airport,40,0.0,0.0,15.0
+29,Mesquite Metro Airport,41,0.0,0.0,1.0
+29,Mesquite Metro Airport,42,1.0,0.0,1.0
+29,Mesquite Metro Airport,44,0.0,0.0,1.0
+29,Mesquite Metro Airport,46,0.0,0.0,1.0
+29,Mesquite Metro Airport,51,1.0,0.0,0.0
+32,Arlington Municipal Airport,3,0.0,1.0,0.0
+32,Arlington Municipal Airport,5,0.0,2.0,0.0
+32,Arlington Municipal Airport,7,1.0,0.0,0.0
+32,Arlington Municipal Airport,8,0.0,1.0,0.0
+32,Arlington Municipal Airport,9,2.0,0.0,0.0
+32,Arlington Municipal Airport,10,0.0,1.0,0.0
+32,Arlington Municipal Airport,11,0.0,1.0,0.0
+32,Arlington Municipal Airport,12,0.0,2.0,0.0
+32,Arlington Municipal Airport,14,0.0,2.0,0.0
+32,Arlington Municipal Airport,17,0.0,1.0,0.0
+32,Arlington Municipal Airport,19,0.0,1.0,0.0
+32,Arlington Municipal Airport,33,1.0,0.0,0.0
+32,Arlington Municipal Airport,34,0.0,0.0,5.0
+32,Arlington Municipal Airport,37,1.0,0.0,0.0
+32,Arlington Municipal Airport,39,2.0,0.0,0.0
+32,Arlington Municipal Airport,40,1.0,0.0,0.0
+32,Arlington Municipal Airport,41,2.0,0.0,0.0
+32,Arlington Municipal Airport,42,1.0,0.0,0.0
+32,Arlington Municipal Airport,45,1.0,0.0,0.0
+32,Arlington Municipal Airport,46,1.0,0.0,0.0
+32,Arlington Municipal Airport,56,1.0,0.0,0.0
+32,Dallas CBD,4,0.0,1.0,0.0
+32,Dallas CBD,7,0.0,2.0,0.0
+32,Dallas CBD,9,0.0,1.0,0.0
+32,Dallas CBD,10,0.0,2.0,0.0
+32,Dallas CBD,11,2.0,0.0,0.0
+32,Dallas CBD,13,0.0,1.0,0.0
+32,Dallas CBD,16,0.0,1.0,0.0
+32,Dallas CBD,31,1.0,0.0,0.0
+32,Dallas CBD,33,0.0,1.0,0.0
+32,Dallas CBD,34,0.0,1.0,5.0
+32,Dallas CBD,36,1.0,0.0,0.0
+32,Dallas CBD,37,1.0,0.0,0.0
+32,Dallas CBD,43,1.0,0.0,0.0
+32,Dallas CBD,47,1.0,0.0,0.0
+32,Dallas CBD,56,1.0,0.0,0.0
+32,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),7,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+32,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),14,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),16,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),31,1.0,0.0,0.0
+32,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+32,Dallas Executive Airport (RBD),34,0.0,0.0,5.0
+32,Dallas Executive Airport (RBD),36,3.0,0.0,0.0
+32,Dallas Executive Airport (RBD),39,2.0,0.0,0.0
+32,Dallas Executive Airport (RBD),41,1.0,0.0,0.0
+32,Dallas Executive Airport (RBD),43,1.0,0.0,0.0
+32,Dallas Executive Airport (RBD),46,1.0,0.0,0.0
+32,Dallas Executive Airport (RBD),51,1.0,0.0,0.0
+32,Dallas Love Field Airport,3,0.0,1.0,0.0
+32,Dallas Love Field Airport,5,0.0,1.0,0.0
+32,Dallas Love Field Airport,6,0.0,3.0,0.0
+32,Dallas Love Field Airport,7,6.0,0.0,0.0
+32,Dallas Love Field Airport,8,3.0,0.0,0.0
+32,Dallas Love Field Airport,9,0.0,2.0,0.0
+32,Dallas Love Field Airport,11,0.0,4.0,0.0
+32,Dallas Love Field Airport,13,0.0,4.0,0.0
+32,Dallas Love Field Airport,14,1.0,0.0,0.0
+32,Dallas Love Field Airport,16,0.0,2.0,0.0
+32,Dallas Love Field Airport,19,0.0,1.0,0.0
+32,Dallas Love Field Airport,20,1.0,0.0,0.0
+32,Dallas Love Field Airport,22,0.0,1.0,0.0
+32,Dallas Love Field Airport,28,0.0,1.0,0.0
+32,Dallas Love Field Airport,29,1.0,0.0,0.0
+32,Dallas Love Field Airport,34,0.0,0.0,5.0
+32,Dallas Love Field Airport,37,1.0,0.0,0.0
+32,Dallas Love Field Airport,47,1.0,0.0,0.0
+32,Dallas Love Field Airport,48,1.0,0.0,0.0
+32,Dallas Love Field Airport,49,1.0,0.0,0.0
+32,Denton Municipal Airport,4,0.0,1.0,0.0
+32,Denton Municipal Airport,7,1.0,0.0,0.0
+32,Denton Municipal Airport,9,0.0,1.0,0.0
+32,Denton Municipal Airport,11,0.0,1.0,0.0
+32,Denton Municipal Airport,13,0.0,1.0,0.0
+32,Denton Municipal Airport,15,1.0,0.0,0.0
+32,Denton Municipal Airport,16,0.0,1.0,0.0
+32,Denton Municipal Airport,34,0.0,0.0,5.0
+32,Denton Municipal Airport,35,1.0,0.0,0.0
+32,Denton Municipal Airport,38,1.0,0.0,0.0
+32,Denton Municipal Airport,41,1.0,0.0,0.0
+32,Denton Municipal Airport,44,1.0,0.0,0.0
+32,Denton Municipal Airport,52,1.0,0.0,0.0
+32,Fort Worth City Center,2,0.0,1.0,0.0
+32,Fort Worth City Center,4,0.0,1.0,0.0
+32,Fort Worth City Center,12,0.0,2.0,0.0
+32,Fort Worth City Center,17,0.0,1.0,0.0
+32,Fort Worth City Center,28,1.0,0.0,0.0
+32,Fort Worth City Center,33,1.0,0.0,0.0
+32,Fort Worth City Center,34,0.0,0.0,5.0
+32,Fort Worth City Center,37,1.0,0.0,0.0
+32,Fort Worth City Center,38,2.0,0.0,0.0
+32,Fort Worth City Center,39,1.0,0.0,0.0
+32,Fort Worth City Center,40,1.0,0.0,0.0
+32,Fort Worth City Center,43,1.0,0.0,0.0
+32,Fort Worth City Center,45,1.0,0.0,0.0
+32,Fort Worth City Center,51,1.0,0.0,0.0
+32,Fort Worth City Center,53,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+32,Fort Worth Meacham International Airport,3,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+32,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+32,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+32,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+32,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+32,Fort Worth Meacham International Airport,15,0.0,1.0,0.0
+32,Fort Worth Meacham International Airport,17,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+32,Fort Worth Meacham International Airport,34,0.0,0.0,5.0
+32,Fort Worth Meacham International Airport,35,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,37,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,38,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,40,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,41,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,43,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,47,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,49,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,52,1.0,0.0,0.0
+32,Fort Worth Meacham International Airport,55,1.0,0.0,0.0
+32,McKinney National Airport,2,0.0,1.0,0.0
+32,McKinney National Airport,5,0.0,1.0,0.0
+32,McKinney National Airport,7,2.0,0.0,0.0
+32,McKinney National Airport,8,0.0,1.0,0.0
+32,McKinney National Airport,9,0.0,2.0,0.0
+32,McKinney National Airport,16,0.0,1.0,0.0
+32,McKinney National Airport,18,1.0,0.0,0.0
+32,McKinney National Airport,19,0.0,1.0,0.0
+32,McKinney National Airport,34,0.0,0.0,5.0
+32,McKinney National Airport,37,1.0,0.0,0.0
+32,McKinney National Airport,41,2.0,0.0,0.0
+32,McKinney National Airport,42,1.0,0.0,0.0
+32,McKinney National Airport,46,1.0,0.0,0.0
+32,McKinney National Airport,49,1.0,0.0,0.0
+32,Mesquite Metro Airport,4,0.0,1.0,0.0
+32,Mesquite Metro Airport,7,0.0,1.0,0.0
+32,Mesquite Metro Airport,8,2.0,0.0,0.0
+32,Mesquite Metro Airport,10,0.0,1.0,0.0
+32,Mesquite Metro Airport,11,0.0,1.0,0.0
+32,Mesquite Metro Airport,14,0.0,1.0,0.0
+32,Mesquite Metro Airport,16,0.0,1.0,0.0
+32,Mesquite Metro Airport,34,0.0,0.0,5.0
+32,Mesquite Metro Airport,42,1.0,0.0,0.0
+32,Mesquite Metro Airport,45,1.0,0.0,0.0
+32,Mesquite Metro Airport,48,0.0,1.0,0.0
+40,Arlington Municipal Airport,3,0.0,1.0,0.0
+40,Arlington Municipal Airport,5,0.0,2.0,0.0
+40,Arlington Municipal Airport,6,1.0,0.0,0.0
+40,Arlington Municipal Airport,7,0.0,1.0,0.0
+40,Arlington Municipal Airport,8,0.0,1.0,0.0
+40,Arlington Municipal Airport,10,0.0,1.0,0.0
+40,Arlington Municipal Airport,11,0.0,1.0,0.0
+40,Arlington Municipal Airport,12,0.0,2.0,0.0
+40,Arlington Municipal Airport,14,0.0,2.0,0.0
+40,Arlington Municipal Airport,15,1.0,0.0,0.0
+40,Arlington Municipal Airport,17,0.0,1.0,2.0
+40,Arlington Municipal Airport,18,1.0,0.0,0.0
+40,Arlington Municipal Airport,19,0.0,1.0,0.0
+40,Arlington Municipal Airport,21,1.0,0.0,0.0
+40,Arlington Municipal Airport,24,0.0,0.0,4.0
+40,Arlington Municipal Airport,25,1.0,0.0,0.0
+40,Arlington Municipal Airport,34,2.0,0.0,4.0
+40,Arlington Municipal Airport,37,4.0,0.0,0.0
+40,Arlington Municipal Airport,40,1.0,0.0,0.0
+40,Arlington Municipal Airport,43,1.0,0.0,0.0
+40,Arlington Municipal Airport,44,0.0,0.0,1.0
+40,Arlington Municipal Airport,47,1.0,0.0,0.0
+40,Arlington Municipal Airport,55,1.0,0.0,0.0
+40,Dallas CBD,3,0.0,1.0,0.0
+40,Dallas CBD,4,0.0,1.0,0.0
+40,Dallas CBD,5,1.0,0.0,0.0
+40,Dallas CBD,7,0.0,2.0,0.0
+40,Dallas CBD,9,0.0,1.0,0.0
+40,Dallas CBD,10,0.0,2.0,0.0
+40,Dallas CBD,13,0.0,1.0,0.0
+40,Dallas CBD,14,0.0,1.0,0.0
+40,Dallas CBD,15,1.0,0.0,0.0
+40,Dallas CBD,17,0.0,0.0,2.0
+40,Dallas CBD,24,0.0,0.0,4.0
+40,Dallas CBD,32,1.0,0.0,0.0
+40,Dallas CBD,34,0.0,0.0,4.0
+40,Dallas CBD,38,1.0,0.0,0.0
+40,Dallas CBD,43,2.0,0.0,0.0
+40,Dallas CBD,44,0.0,2.0,1.0
+40,Dallas CBD,55,1.0,0.0,0.0
+40,Dallas CBD,56,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),7,0.0,2.0,0.0
+40,Dallas Executive Airport (RBD),8,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),9,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+40,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),12,2.0,0.0,0.0
+40,Dallas Executive Airport (RBD),14,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),16,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),17,0.0,0.0,2.0
+40,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),24,0.0,0.0,4.0
+40,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),34,0.0,0.0,4.0
+40,Dallas Executive Airport (RBD),36,4.0,0.0,0.0
+40,Dallas Executive Airport (RBD),38,2.0,0.0,0.0
+40,Dallas Executive Airport (RBD),39,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),40,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),41,0.0,1.0,0.0
+40,Dallas Executive Airport (RBD),42,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),44,0.0,0.0,1.0
+40,Dallas Executive Airport (RBD),46,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),51,1.0,0.0,0.0
+40,Dallas Executive Airport (RBD),56,1.0,0.0,0.0
+40,Dallas Love Field Airport,3,0.0,2.0,0.0
+40,Dallas Love Field Airport,5,0.0,1.0,0.0
+40,Dallas Love Field Airport,6,0.0,3.0,0.0
+40,Dallas Love Field Airport,8,0.0,2.0,0.0
+40,Dallas Love Field Airport,9,2.0,0.0,0.0
+40,Dallas Love Field Airport,11,0.0,4.0,0.0
+40,Dallas Love Field Airport,13,0.0,4.0,0.0
+40,Dallas Love Field Airport,14,1.0,0.0,0.0
+40,Dallas Love Field Airport,15,1.0,0.0,0.0
+40,Dallas Love Field Airport,16,0.0,2.0,0.0
+40,Dallas Love Field Airport,17,0.0,0.0,2.0
+40,Dallas Love Field Airport,19,0.0,1.0,0.0
+40,Dallas Love Field Airport,20,1.0,0.0,0.0
+40,Dallas Love Field Airport,22,0.0,1.0,0.0
+40,Dallas Love Field Airport,24,0.0,0.0,4.0
+40,Dallas Love Field Airport,25,1.0,0.0,0.0
+40,Dallas Love Field Airport,28,0.0,1.0,0.0
+40,Dallas Love Field Airport,31,0.0,1.0,0.0
+40,Dallas Love Field Airport,33,3.0,0.0,0.0
+40,Dallas Love Field Airport,34,1.0,0.0,4.0
+40,Dallas Love Field Airport,35,0.0,1.0,0.0
+40,Dallas Love Field Airport,39,1.0,0.0,0.0
+40,Dallas Love Field Airport,40,1.0,0.0,0.0
+40,Dallas Love Field Airport,41,1.0,0.0,0.0
+40,Dallas Love Field Airport,44,1.0,0.0,1.0
+40,Dallas Love Field Airport,45,1.0,0.0,0.0
+40,Dallas Love Field Airport,48,1.0,0.0,0.0
+40,Dallas Love Field Airport,55,1.0,0.0,0.0
+40,Denton Municipal Airport,4,0.0,1.0,0.0
+40,Denton Municipal Airport,5,1.0,0.0,0.0
+40,Denton Municipal Airport,9,0.0,1.0,0.0
+40,Denton Municipal Airport,11,0.0,1.0,0.0
+40,Denton Municipal Airport,13,0.0,1.0,0.0
+40,Denton Municipal Airport,17,0.0,0.0,2.0
+40,Denton Municipal Airport,24,0.0,0.0,4.0
+40,Denton Municipal Airport,34,0.0,1.0,4.0
+40,Denton Municipal Airport,36,1.0,0.0,0.0
+40,Denton Municipal Airport,37,1.0,0.0,0.0
+40,Denton Municipal Airport,40,1.0,0.0,0.0
+40,Denton Municipal Airport,41,2.0,0.0,0.0
+40,Denton Municipal Airport,44,0.0,0.0,1.0
+40,Denton Municipal Airport,47,0.0,1.0,0.0
+40,Denton Municipal Airport,53,1.0,0.0,0.0
+40,Fort Worth City Center,2,0.0,1.0,0.0
+40,Fort Worth City Center,4,0.0,1.0,0.0
+40,Fort Worth City Center,5,2.0,0.0,0.0
+40,Fort Worth City Center,7,0.0,2.0,0.0
+40,Fort Worth City Center,8,0.0,1.0,0.0
+40,Fort Worth City Center,9,1.0,0.0,0.0
+40,Fort Worth City Center,12,0.0,2.0,0.0
+40,Fort Worth City Center,13,0.0,1.0,0.0
+40,Fort Worth City Center,14,1.0,0.0,0.0
+40,Fort Worth City Center,15,0.0,1.0,0.0
+40,Fort Worth City Center,17,0.0,1.0,2.0
+40,Fort Worth City Center,19,1.0,0.0,0.0
+40,Fort Worth City Center,24,0.0,0.0,4.0
+40,Fort Worth City Center,26,1.0,0.0,0.0
+40,Fort Worth City Center,32,0.0,1.0,0.0
+40,Fort Worth City Center,34,1.0,0.0,4.0
+40,Fort Worth City Center,35,1.0,0.0,0.0
+40,Fort Worth City Center,36,2.0,0.0,0.0
+40,Fort Worth City Center,42,1.0,0.0,0.0
+40,Fort Worth City Center,43,1.0,0.0,0.0
+40,Fort Worth City Center,44,0.0,0.0,1.0
+40,Fort Worth City Center,46,1.0,0.0,0.0
+40,Fort Worth City Center,56,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+40,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+40,Fort Worth Meacham International Airport,5,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+40,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+40,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+40,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+40,Fort Worth Meacham International Airport,15,0.0,1.0,0.0
+40,Fort Worth Meacham International Airport,16,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,17,0.0,0.0,2.0
+40,Fort Worth Meacham International Airport,24,0.0,0.0,4.0
+40,Fort Worth Meacham International Airport,26,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,34,0.0,0.0,4.0
+40,Fort Worth Meacham International Airport,35,0.0,1.0,0.0
+40,Fort Worth Meacham International Airport,37,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,40,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,44,0.0,0.0,1.0
+40,Fort Worth Meacham International Airport,52,1.0,0.0,0.0
+40,Fort Worth Meacham International Airport,56,1.0,0.0,0.0
+40,McKinney National Airport,2,0.0,1.0,0.0
+40,McKinney National Airport,5,0.0,1.0,0.0
+40,McKinney National Airport,8,1.0,0.0,0.0
+40,McKinney National Airport,11,0.0,1.0,0.0
+40,McKinney National Airport,13,0.0,1.0,0.0
+40,McKinney National Airport,14,0.0,1.0,0.0
+40,McKinney National Airport,16,0.0,1.0,0.0
+40,McKinney National Airport,17,0.0,0.0,2.0
+40,McKinney National Airport,19,0.0,1.0,0.0
+40,McKinney National Airport,20,1.0,0.0,0.0
+40,McKinney National Airport,24,0.0,0.0,4.0
+40,McKinney National Airport,30,1.0,0.0,0.0
+40,McKinney National Airport,34,1.0,0.0,4.0
+40,McKinney National Airport,35,0.0,1.0,0.0
+40,McKinney National Airport,38,4.0,0.0,0.0
+40,McKinney National Airport,41,1.0,0.0,0.0
+40,McKinney National Airport,42,1.0,0.0,0.0
+40,McKinney National Airport,44,1.0,0.0,1.0
+40,McKinney National Airport,45,1.0,0.0,0.0
+40,Mesquite Metro Airport,4,0.0,1.0,0.0
+40,Mesquite Metro Airport,7,0.0,2.0,0.0
+40,Mesquite Metro Airport,9,1.0,0.0,0.0
+40,Mesquite Metro Airport,10,0.0,1.0,0.0
+40,Mesquite Metro Airport,11,0.0,1.0,0.0
+40,Mesquite Metro Airport,12,1.0,0.0,0.0
+40,Mesquite Metro Airport,14,0.0,1.0,0.0
+40,Mesquite Metro Airport,16,0.0,1.0,0.0
+40,Mesquite Metro Airport,17,0.0,0.0,2.0
+40,Mesquite Metro Airport,23,1.0,0.0,0.0
+40,Mesquite Metro Airport,24,0.0,0.0,4.0
+40,Mesquite Metro Airport,26,1.0,0.0,0.0
+40,Mesquite Metro Airport,34,1.0,0.0,4.0
+40,Mesquite Metro Airport,35,0.0,1.0,0.0
+40,Mesquite Metro Airport,38,2.0,0.0,0.0
+40,Mesquite Metro Airport,44,0.0,0.0,1.0
+40,Mesquite Metro Airport,45,1.0,0.0,0.0
+40,Mesquite Metro Airport,50,1.0,0.0,0.0
+41,Arlington Municipal Airport,5,0.0,2.0,0.0
+41,Arlington Municipal Airport,7,0.0,1.0,0.0
+41,Arlington Municipal Airport,8,0.0,1.0,0.0
+41,Arlington Municipal Airport,9,0.0,1.0,0.0
+41,Arlington Municipal Airport,10,1.0,0.0,0.0
+41,Arlington Municipal Airport,11,1.0,0.0,0.0
+41,Arlington Municipal Airport,12,0.0,2.0,0.0
+41,Arlington Municipal Airport,16,1.0,0.0,0.0
+41,Arlington Municipal Airport,17,0.0,1.0,0.0
+41,Arlington Municipal Airport,19,0.0,1.0,0.0
+41,Arlington Municipal Airport,25,1.0,0.0,0.0
+41,Arlington Municipal Airport,28,1.0,0.0,0.0
+41,Arlington Municipal Airport,37,0.0,1.0,0.0
+41,Arlington Municipal Airport,39,1.0,0.0,0.0
+41,Arlington Municipal Airport,40,0.0,1.0,0.0
+41,Arlington Municipal Airport,41,2.0,0.0,0.0
+41,Arlington Municipal Airport,42,0.0,1.0,0.0
+41,Arlington Municipal Airport,43,1.0,0.0,0.0
+41,Arlington Municipal Airport,44,0.0,1.0,0.0
+41,Arlington Municipal Airport,53,0.0,1.0,0.0
+41,Arlington Municipal Airport,54,1.0,0.0,0.0
+41,Dallas CBD,3,0.0,1.0,0.0
+41,Dallas CBD,4,0.0,1.0,0.0
+41,Dallas CBD,7,0.0,1.0,0.0
+41,Dallas CBD,9,0.0,1.0,0.0
+41,Dallas CBD,10,0.0,2.0,0.0
+41,Dallas CBD,13,0.0,1.0,0.0
+41,Dallas CBD,16,0.0,1.0,0.0
+41,Dallas CBD,18,0.0,1.0,0.0
+41,Dallas CBD,33,0.0,1.0,0.0
+41,Dallas CBD,35,1.0,0.0,0.0
+41,Dallas CBD,42,1.0,0.0,0.0
+41,Dallas CBD,44,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),7,0.0,2.0,0.0
+41,Dallas Executive Airport (RBD),9,1.0,0.0,0.0
+41,Dallas Executive Airport (RBD),10,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),14,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),15,1.0,0.0,0.0
+41,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),21,1.0,0.0,0.0
+41,Dallas Executive Airport (RBD),31,1.0,0.0,0.0
+41,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),36,1.0,0.0,0.0
+41,Dallas Executive Airport (RBD),38,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),40,1.0,0.0,0.0
+41,Dallas Executive Airport (RBD),42,2.0,0.0,0.0
+41,Dallas Executive Airport (RBD),43,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),44,0.0,1.0,0.0
+41,Dallas Executive Airport (RBD),56,1.0,0.0,0.0
+41,Dallas Love Field Airport,3,1.0,0.0,0.0
+41,Dallas Love Field Airport,5,0.0,1.0,0.0
+41,Dallas Love Field Airport,6,0.0,3.0,0.0
+41,Dallas Love Field Airport,8,0.0,2.0,0.0
+41,Dallas Love Field Airport,9,0.0,2.0,0.0
+41,Dallas Love Field Airport,11,0.0,4.0,0.0
+41,Dallas Love Field Airport,13,0.0,4.0,0.0
+41,Dallas Love Field Airport,14,0.0,1.0,0.0
+41,Dallas Love Field Airport,16,0.0,2.0,0.0
+41,Dallas Love Field Airport,19,0.0,1.0,0.0
+41,Dallas Love Field Airport,21,1.0,0.0,0.0
+41,Dallas Love Field Airport,22,0.0,1.0,0.0
+41,Dallas Love Field Airport,25,1.0,0.0,0.0
+41,Dallas Love Field Airport,27,0.0,1.0,0.0
+41,Dallas Love Field Airport,28,0.0,1.0,0.0
+41,Dallas Love Field Airport,31,0.0,1.0,0.0
+41,Dallas Love Field Airport,32,2.0,0.0,0.0
+41,Dallas Love Field Airport,34,0.0,1.0,0.0
+41,Dallas Love Field Airport,37,0.0,1.0,0.0
+41,Dallas Love Field Airport,38,0.0,2.0,0.0
+41,Dallas Love Field Airport,39,1.0,0.0,0.0
+41,Dallas Love Field Airport,40,3.0,0.0,0.0
+41,Dallas Love Field Airport,41,2.0,0.0,0.0
+41,Dallas Love Field Airport,42,0.0,1.0,0.0
+41,Dallas Love Field Airport,43,1.0,0.0,0.0
+41,Dallas Love Field Airport,45,0.0,2.0,0.0
+41,Dallas Love Field Airport,46,0.0,2.0,0.0
+41,Dallas Love Field Airport,48,0.0,1.0,0.0
+41,Dallas Love Field Airport,49,0.0,1.0,0.0
+41,Dallas Love Field Airport,50,0.0,1.0,0.0
+41,Dallas Love Field Airport,51,0.0,1.0,0.0
+41,Dallas Love Field Airport,53,0.0,1.0,0.0
+41,Denton Municipal Airport,4,0.0,1.0,0.0
+41,Denton Municipal Airport,7,1.0,0.0,0.0
+41,Denton Municipal Airport,9,0.0,1.0,0.0
+41,Denton Municipal Airport,10,1.0,0.0,0.0
+41,Denton Municipal Airport,11,0.0,1.0,0.0
+41,Denton Municipal Airport,13,0.0,1.0,0.0
+41,Denton Municipal Airport,14,2.0,0.0,0.0
+41,Denton Municipal Airport,34,0.0,1.0,0.0
+41,Denton Municipal Airport,40,1.0,0.0,0.0
+41,Denton Municipal Airport,41,1.0,0.0,0.0
+41,Denton Municipal Airport,46,0.0,1.0,0.0
+41,Denton Municipal Airport,49,0.0,1.0,0.0
+41,Denton Municipal Airport,52,1.0,0.0,0.0
+41,Fort Worth City Center,2,0.0,1.0,0.0
+41,Fort Worth City Center,3,1.0,0.0,0.0
+41,Fort Worth City Center,4,0.0,1.0,0.0
+41,Fort Worth City Center,7,0.0,2.0,0.0
+41,Fort Worth City Center,8,0.0,1.0,0.0
+41,Fort Worth City Center,9,0.0,1.0,0.0
+41,Fort Worth City Center,12,0.0,2.0,0.0
+41,Fort Worth City Center,13,0.0,1.0,0.0
+41,Fort Worth City Center,31,1.0,0.0,0.0
+41,Fort Worth City Center,32,0.0,1.0,0.0
+41,Fort Worth City Center,37,0.0,1.0,0.0
+41,Fort Worth City Center,40,0.0,1.0,0.0
+41,Fort Worth City Center,41,1.0,0.0,0.0
+41,Fort Worth City Center,45,2.0,0.0,0.0
+41,Fort Worth City Center,49,0.0,1.0,0.0
+41,Fort Worth City Center,52,0.0,1.0,0.0
+41,Fort Worth City Center,53,1.0,0.0,0.0
+41,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,3,1.0,0.0,0.0
+41,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+41,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,15,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,37,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,38,1.0,0.0,0.0
+41,Fort Worth Meacham International Airport,39,0.0,2.0,0.0
+41,Fort Worth Meacham International Airport,41,1.0,0.0,0.0
+41,Fort Worth Meacham International Airport,44,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,47,0.0,1.0,0.0
+41,Fort Worth Meacham International Airport,56,1.0,0.0,0.0
+41,McKinney National Airport,2,0.0,1.0,0.0
+41,McKinney National Airport,5,0.0,1.0,0.0
+41,McKinney National Airport,8,0.0,1.0,0.0
+41,McKinney National Airport,9,0.0,2.0,0.0
+41,McKinney National Airport,10,4.0,0.0,0.0
+41,McKinney National Airport,16,0.0,1.0,0.0
+41,McKinney National Airport,19,0.0,1.0,0.0
+41,McKinney National Airport,31,1.0,0.0,0.0
+41,McKinney National Airport,42,1.0,0.0,0.0
+41,McKinney National Airport,43,1.0,0.0,0.0
+41,McKinney National Airport,50,0.0,1.0,0.0
+41,Mesquite Metro Airport,3,1.0,0.0,0.0
+41,Mesquite Metro Airport,4,0.0,1.0,0.0
+41,Mesquite Metro Airport,7,0.0,2.0,0.0
+41,Mesquite Metro Airport,11,0.0,1.0,0.0
+41,Mesquite Metro Airport,14,0.0,1.0,0.0
+41,Mesquite Metro Airport,15,1.0,0.0,0.0
+41,Mesquite Metro Airport,16,0.0,1.0,0.0
+41,Mesquite Metro Airport,31,1.0,0.0,0.0
+41,Mesquite Metro Airport,32,0.0,1.0,0.0
+41,Mesquite Metro Airport,34,1.0,0.0,0.0
+41,Mesquite Metro Airport,36,1.0,0.0,0.0
+41,Mesquite Metro Airport,37,0.0,1.0,0.0
+41,Mesquite Metro Airport,38,1.0,0.0,0.0
+41,Mesquite Metro Airport,42,1.0,0.0,0.0
+41,Mesquite Metro Airport,43,0.0,1.0,0.0
+41,Mesquite Metro Airport,44,0.0,1.0,0.0
+41,Mesquite Metro Airport,48,0.0,1.0,0.0
+41,Mesquite Metro Airport,56,1.0,0.0,0.0
+44,Arlington Municipal Airport,3,0.0,1.0,0.0
+44,Arlington Municipal Airport,5,0.0,2.0,0.0
+44,Arlington Municipal Airport,6,1.0,0.0,0.0
+44,Arlington Municipal Airport,7,0.0,1.0,27.0
+44,Arlington Municipal Airport,9,0.0,1.0,0.0
+44,Arlington Municipal Airport,10,0.0,1.0,0.0
+44,Arlington Municipal Airport,12,0.0,2.0,0.0
+44,Arlington Municipal Airport,13,2.0,0.0,0.0
+44,Arlington Municipal Airport,14,0.0,1.0,0.0
+44,Arlington Municipal Airport,17,0.0,1.0,0.0
+44,Arlington Municipal Airport,19,0.0,1.0,0.0
+44,Arlington Municipal Airport,24,0.0,0.0,5.0
+44,Arlington Municipal Airport,26,0.0,0.0,1.0
+44,Arlington Municipal Airport,31,0.0,1.0,0.0
+44,Arlington Municipal Airport,32,1.0,0.0,0.0
+44,Arlington Municipal Airport,33,1.0,0.0,0.0
+44,Arlington Municipal Airport,34,1.0,0.0,0.0
+44,Arlington Municipal Airport,35,0.0,1.0,0.0
+44,Arlington Municipal Airport,37,0.0,1.0,0.0
+44,Arlington Municipal Airport,39,2.0,0.0,0.0
+44,Arlington Municipal Airport,40,0.0,2.0,0.0
+44,Arlington Municipal Airport,42,1.0,0.0,0.0
+44,Arlington Municipal Airport,44,0.0,1.0,0.0
+44,Arlington Municipal Airport,45,0.0,1.0,0.0
+44,Arlington Municipal Airport,46,1.0,0.0,0.0
+44,Arlington Municipal Airport,47,1.0,0.0,0.0
+44,Arlington Municipal Airport,51,0.0,0.0,1.0
+44,Arlington Municipal Airport,52,2.0,0.0,0.0
+44,Arlington Municipal Airport,56,1.0,0.0,0.0
+44,Dallas CBD,3,0.0,1.0,0.0
+44,Dallas CBD,4,0.0,1.0,0.0
+44,Dallas CBD,6,1.0,0.0,0.0
+44,Dallas CBD,7,0.0,2.0,27.0
+44,Dallas CBD,8,3.0,0.0,0.0
+44,Dallas CBD,9,0.0,1.0,0.0
+44,Dallas CBD,10,0.0,2.0,0.0
+44,Dallas CBD,13,0.0,1.0,0.0
+44,Dallas CBD,14,0.0,1.0,0.0
+44,Dallas CBD,16,0.0,1.0,0.0
+44,Dallas CBD,18,0.0,1.0,0.0
+44,Dallas CBD,24,0.0,0.0,5.0
+44,Dallas CBD,26,0.0,0.0,1.0
+44,Dallas CBD,33,0.0,1.0,0.0
+44,Dallas CBD,34,0.0,1.0,0.0
+44,Dallas CBD,36,1.0,0.0,0.0
+44,Dallas CBD,37,0.0,1.0,0.0
+44,Dallas CBD,38,1.0,0.0,0.0
+44,Dallas CBD,40,1.0,0.0,0.0
+44,Dallas CBD,41,1.0,0.0,0.0
+44,Dallas CBD,51,0.0,0.0,1.0
+44,Dallas CBD,56,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),5,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),6,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),7,0.0,2.0,27.0
+44,Dallas Executive Airport (RBD),8,2.0,0.0,0.0
+44,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+44,Dallas Executive Airport (RBD),11,4.0,0.0,0.0
+44,Dallas Executive Airport (RBD),14,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),16,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),24,0.0,0.0,5.0
+44,Dallas Executive Airport (RBD),26,1.0,0.0,1.0
+44,Dallas Executive Airport (RBD),31,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),36,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),37,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),39,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),41,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),42,2.0,0.0,0.0
+44,Dallas Executive Airport (RBD),44,0.0,1.0,0.0
+44,Dallas Executive Airport (RBD),45,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),46,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),50,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),51,0.0,0.0,1.0
+44,Dallas Executive Airport (RBD),52,1.0,0.0,0.0
+44,Dallas Executive Airport (RBD),53,0.0,1.0,0.0
+44,Dallas Love Field Airport,3,0.0,2.0,0.0
+44,Dallas Love Field Airport,5,3.0,0.0,0.0
+44,Dallas Love Field Airport,6,0.0,1.0,0.0
+44,Dallas Love Field Airport,7,1.0,0.0,27.0
+44,Dallas Love Field Airport,8,0.0,2.0,0.0
+44,Dallas Love Field Airport,11,0.0,4.0,0.0
+44,Dallas Love Field Airport,13,0.0,4.0,0.0
+44,Dallas Love Field Airport,14,4.0,0.0,0.0
+44,Dallas Love Field Airport,16,0.0,2.0,0.0
+44,Dallas Love Field Airport,19,0.0,1.0,0.0
+44,Dallas Love Field Airport,21,1.0,0.0,0.0
+44,Dallas Love Field Airport,22,0.0,1.0,0.0
+44,Dallas Love Field Airport,24,0.0,0.0,5.0
+44,Dallas Love Field Airport,26,1.0,0.0,1.0
+44,Dallas Love Field Airport,28,0.0,1.0,0.0
+44,Dallas Love Field Airport,31,0.0,1.0,0.0
+44,Dallas Love Field Airport,33,0.0,1.0,0.0
+44,Dallas Love Field Airport,34,0.0,2.0,0.0
+44,Dallas Love Field Airport,35,0.0,1.0,0.0
+44,Dallas Love Field Airport,37,0.0,3.0,0.0
+44,Dallas Love Field Airport,38,3.0,0.0,0.0
+44,Dallas Love Field Airport,42,0.0,3.0,0.0
+44,Dallas Love Field Airport,43,0.0,3.0,0.0
+44,Dallas Love Field Airport,45,1.0,0.0,0.0
+44,Dallas Love Field Airport,49,1.0,0.0,0.0
+44,Dallas Love Field Airport,51,1.0,0.0,1.0
+44,Denton Municipal Airport,4,0.0,1.0,0.0
+44,Denton Municipal Airport,5,1.0,0.0,0.0
+44,Denton Municipal Airport,6,1.0,0.0,0.0
+44,Denton Municipal Airport,7,0.0,1.0,27.0
+44,Denton Municipal Airport,8,1.0,0.0,0.0
+44,Denton Municipal Airport,13,0.0,1.0,0.0
+44,Denton Municipal Airport,14,1.0,0.0,0.0
+44,Denton Municipal Airport,16,1.0,0.0,0.0
+44,Denton Municipal Airport,24,0.0,0.0,5.0
+44,Denton Municipal Airport,26,0.0,0.0,1.0
+44,Denton Municipal Airport,35,1.0,0.0,0.0
+44,Denton Municipal Airport,36,1.0,0.0,0.0
+44,Denton Municipal Airport,37,0.0,1.0,0.0
+44,Denton Municipal Airport,40,1.0,0.0,0.0
+44,Denton Municipal Airport,41,1.0,0.0,0.0
+44,Denton Municipal Airport,43,0.0,1.0,0.0
+44,Denton Municipal Airport,48,1.0,0.0,0.0
+44,Denton Municipal Airport,49,0.0,1.0,0.0
+44,Denton Municipal Airport,50,0.0,1.0,0.0
+44,Denton Municipal Airport,51,1.0,0.0,1.0
+44,Fort Worth City Center,2,0.0,1.0,0.0
+44,Fort Worth City Center,4,0.0,1.0,0.0
+44,Fort Worth City Center,6,1.0,0.0,0.0
+44,Fort Worth City Center,7,0.0,2.0,27.0
+44,Fort Worth City Center,9,0.0,1.0,0.0
+44,Fort Worth City Center,11,1.0,0.0,0.0
+44,Fort Worth City Center,12,0.0,2.0,0.0
+44,Fort Worth City Center,13,0.0,1.0,0.0
+44,Fort Worth City Center,15,0.0,1.0,0.0
+44,Fort Worth City Center,16,2.0,0.0,0.0
+44,Fort Worth City Center,17,0.0,1.0,0.0
+44,Fort Worth City Center,18,1.0,0.0,0.0
+44,Fort Worth City Center,24,0.0,0.0,5.0
+44,Fort Worth City Center,26,0.0,0.0,1.0
+44,Fort Worth City Center,32,0.0,1.0,0.0
+44,Fort Worth City Center,34,0.0,1.0,0.0
+44,Fort Worth City Center,36,3.0,0.0,0.0
+44,Fort Worth City Center,37,0.0,1.0,0.0
+44,Fort Worth City Center,38,0.0,1.0,0.0
+44,Fort Worth City Center,41,1.0,0.0,0.0
+44,Fort Worth City Center,44,1.0,0.0,0.0
+44,Fort Worth City Center,45,1.0,0.0,0.0
+44,Fort Worth City Center,47,0.0,1.0,0.0
+44,Fort Worth City Center,51,0.0,0.0,1.0
+44,Fort Worth City Center,53,1.0,0.0,0.0
+44,Fort Worth City Center,55,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,4,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,7,0.0,2.0,27.0
+44,Fort Worth Meacham International Airport,8,2.0,0.0,0.0
+44,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+44,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,15,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,17,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,24,0.0,0.0,5.0
+44,Fort Worth Meacham International Airport,26,0.0,0.0,1.0
+44,Fort Worth Meacham International Airport,30,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,36,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,37,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,39,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,40,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,41,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,42,0.0,1.0,0.0
+44,Fort Worth Meacham International Airport,43,1.0,0.0,0.0
+44,Fort Worth Meacham International Airport,51,0.0,0.0,1.0
+44,Fort Worth Meacham International Airport,52,1.0,0.0,0.0
+44,McKinney National Airport,2,0.0,1.0,0.0
+44,McKinney National Airport,7,0.0,0.0,27.0
+44,McKinney National Airport,8,1.0,0.0,0.0
+44,McKinney National Airport,9,0.0,2.0,0.0
+44,McKinney National Airport,13,0.0,1.0,0.0
+44,McKinney National Airport,14,0.0,1.0,0.0
+44,McKinney National Airport,16,0.0,1.0,0.0
+44,McKinney National Airport,17,2.0,0.0,0.0
+44,McKinney National Airport,18,1.0,0.0,0.0
+44,McKinney National Airport,19,0.0,1.0,0.0
+44,McKinney National Airport,24,0.0,0.0,5.0
+44,McKinney National Airport,26,0.0,0.0,1.0
+44,McKinney National Airport,35,0.0,1.0,0.0
+44,McKinney National Airport,37,0.0,1.0,0.0
+44,McKinney National Airport,38,0.0,1.0,0.0
+44,McKinney National Airport,42,3.0,0.0,0.0
+44,McKinney National Airport,44,1.0,0.0,0.0
+44,McKinney National Airport,51,1.0,0.0,1.0
+44,McKinney National Airport,56,0.0,1.0,0.0
+44,Mesquite Metro Airport,4,0.0,1.0,0.0
+44,Mesquite Metro Airport,5,1.0,0.0,0.0
+44,Mesquite Metro Airport,7,0.0,2.0,27.0
+44,Mesquite Metro Airport,10,0.0,1.0,0.0
+44,Mesquite Metro Airport,11,1.0,0.0,0.0
+44,Mesquite Metro Airport,13,1.0,0.0,0.0
+44,Mesquite Metro Airport,14,0.0,1.0,0.0
+44,Mesquite Metro Airport,24,0.0,0.0,5.0
+44,Mesquite Metro Airport,26,0.0,0.0,1.0
+44,Mesquite Metro Airport,32,0.0,1.0,0.0
+44,Mesquite Metro Airport,37,0.0,1.0,0.0
+44,Mesquite Metro Airport,38,1.0,0.0,0.0
+44,Mesquite Metro Airport,45,1.0,0.0,0.0
+44,Mesquite Metro Airport,47,0.0,1.0,0.0
+44,Mesquite Metro Airport,50,1.0,0.0,0.0
+44,Mesquite Metro Airport,51,0.0,0.0,1.0
+44,Mesquite Metro Airport,56,1.0,0.0,0.0
+49,Arlington Municipal Airport,3,0.0,1.0,0.0
+49,Arlington Municipal Airport,4,0.0,0.0,4.0
+49,Arlington Municipal Airport,5,0.0,2.0,0.0
+49,Arlington Municipal Airport,7,0.0,1.0,0.0
+49,Arlington Municipal Airport,8,2.0,0.0,0.0
+49,Arlington Municipal Airport,11,0.0,1.0,0.0
+49,Arlington Municipal Airport,12,0.0,1.0,0.0
+49,Arlington Municipal Airport,13,2.0,0.0,3.0
+49,Arlington Municipal Airport,14,0.0,2.0,0.0
+49,Arlington Municipal Airport,17,0.0,1.0,0.0
+49,Arlington Municipal Airport,18,1.0,0.0,0.0
+49,Arlington Municipal Airport,19,0.0,1.0,0.0
+49,Arlington Municipal Airport,37,1.0,0.0,0.0
+49,Arlington Municipal Airport,38,0.0,1.0,0.0
+49,Arlington Municipal Airport,41,0.0,1.0,0.0
+49,Arlington Municipal Airport,42,0.0,0.0,1.0
+49,Arlington Municipal Airport,43,1.0,0.0,0.0
+49,Arlington Municipal Airport,46,0.0,1.0,0.0
+49,Arlington Municipal Airport,50,0.0,1.0,0.0
+49,Arlington Municipal Airport,53,0.0,1.0,0.0
+49,Arlington Municipal Airport,54,1.0,0.0,0.0
+49,Dallas CBD,3,0.0,1.0,0.0
+49,Dallas CBD,4,0.0,1.0,4.0
+49,Dallas CBD,7,0.0,2.0,0.0
+49,Dallas CBD,9,0.0,1.0,0.0
+49,Dallas CBD,10,0.0,2.0,0.0
+49,Dallas CBD,11,2.0,0.0,0.0
+49,Dallas CBD,13,1.0,0.0,3.0
+49,Dallas CBD,14,0.0,1.0,0.0
+49,Dallas CBD,15,1.0,0.0,0.0
+49,Dallas CBD,33,0.0,1.0,0.0
+49,Dallas CBD,34,0.0,1.0,0.0
+49,Dallas CBD,38,1.0,0.0,0.0
+49,Dallas CBD,42,1.0,0.0,1.0
+49,Dallas CBD,49,0.0,1.0,0.0
+49,Dallas CBD,56,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),2,0.0,1.0,0.0
+49,Dallas Executive Airport (RBD),4,0.0,0.0,4.0
+49,Dallas Executive Airport (RBD),5,0.0,1.0,0.0
+49,Dallas Executive Airport (RBD),7,0.0,2.0,0.0
+49,Dallas Executive Airport (RBD),10,0.0,2.0,0.0
+49,Dallas Executive Airport (RBD),11,0.0,1.0,0.0
+49,Dallas Executive Airport (RBD),12,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),13,0.0,0.0,3.0
+49,Dallas Executive Airport (RBD),15,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),18,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),19,0.0,1.0,0.0
+49,Dallas Executive Airport (RBD),22,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),32,0.0,1.0,0.0
+49,Dallas Executive Airport (RBD),35,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),40,1.0,0.0,0.0
+49,Dallas Executive Airport (RBD),42,0.0,0.0,1.0
+49,Dallas Executive Airport (RBD),45,2.0,0.0,0.0
+49,Dallas Executive Airport (RBD),46,0.0,1.0,0.0
+49,Dallas Executive Airport (RBD),56,1.0,0.0,0.0
+49,Dallas Love Field Airport,3,0.0,2.0,0.0
+49,Dallas Love Field Airport,4,0.0,0.0,4.0
+49,Dallas Love Field Airport,5,0.0,1.0,0.0
+49,Dallas Love Field Airport,6,0.0,3.0,0.0
+49,Dallas Love Field Airport,8,0.0,2.0,0.0
+49,Dallas Love Field Airport,11,0.0,4.0,0.0
+49,Dallas Love Field Airport,12,2.0,0.0,0.0
+49,Dallas Love Field Airport,13,0.0,4.0,3.0
+49,Dallas Love Field Airport,14,0.0,1.0,0.0
+49,Dallas Love Field Airport,18,1.0,0.0,0.0
+49,Dallas Love Field Airport,19,0.0,1.0,0.0
+49,Dallas Love Field Airport,22,0.0,1.0,0.0
+49,Dallas Love Field Airport,28,0.0,1.0,0.0
+49,Dallas Love Field Airport,33,0.0,1.0,0.0
+49,Dallas Love Field Airport,34,0.0,1.0,0.0
+49,Dallas Love Field Airport,35,3.0,0.0,0.0
+49,Dallas Love Field Airport,39,0.0,1.0,0.0
+49,Dallas Love Field Airport,40,2.0,0.0,0.0
+49,Dallas Love Field Airport,42,0.0,0.0,1.0
+49,Dallas Love Field Airport,43,1.0,0.0,0.0
+49,Dallas Love Field Airport,45,0.0,1.0,0.0
+49,Dallas Love Field Airport,46,0.0,2.0,0.0
+49,Dallas Love Field Airport,47,0.0,1.0,0.0
+49,Denton Municipal Airport,4,0.0,1.0,4.0
+49,Denton Municipal Airport,6,1.0,0.0,0.0
+49,Denton Municipal Airport,11,0.0,1.0,0.0
+49,Denton Municipal Airport,13,0.0,1.0,3.0
+49,Denton Municipal Airport,17,1.0,0.0,0.0
+49,Denton Municipal Airport,41,1.0,0.0,0.0
+49,Denton Municipal Airport,42,0.0,0.0,1.0
+49,Denton Municipal Airport,50,0.0,1.0,0.0
+49,Denton Municipal Airport,51,1.0,0.0,0.0
+49,Fort Worth City Center,2,0.0,1.0,0.0
+49,Fort Worth City Center,4,0.0,1.0,4.0
+49,Fort Worth City Center,7,0.0,2.0,0.0
+49,Fort Worth City Center,8,3.0,0.0,0.0
+49,Fort Worth City Center,10,1.0,0.0,0.0
+49,Fort Worth City Center,11,2.0,0.0,0.0
+49,Fort Worth City Center,12,0.0,2.0,0.0
+49,Fort Worth City Center,13,0.0,1.0,3.0
+49,Fort Worth City Center,14,1.0,0.0,0.0
+49,Fort Worth City Center,15,0.0,1.0,0.0
+49,Fort Worth City Center,31,1.0,0.0,0.0
+49,Fort Worth City Center,32,0.0,1.0,0.0
+49,Fort Worth City Center,34,0.0,1.0,0.0
+49,Fort Worth City Center,36,2.0,0.0,0.0
+49,Fort Worth City Center,37,0.0,1.0,0.0
+49,Fort Worth City Center,38,0.0,1.0,0.0
+49,Fort Worth City Center,39,0.0,1.0,0.0
+49,Fort Worth City Center,42,0.0,0.0,1.0
+49,Fort Worth City Center,44,1.0,0.0,0.0
+49,Fort Worth City Center,53,1.0,0.0,0.0
+49,Fort Worth Meacham International Airport,1,0.0,1.0,0.0
+49,Fort Worth Meacham International Airport,4,0.0,1.0,4.0
+49,Fort Worth Meacham International Airport,5,1.0,0.0,0.0
+49,Fort Worth Meacham International Airport,7,0.0,2.0,0.0
+49,Fort Worth Meacham International Airport,8,1.0,0.0,0.0
+49,Fort Worth Meacham International Airport,9,1.0,0.0,0.0
+49,Fort Worth Meacham International Airport,10,0.0,2.0,0.0
+49,Fort Worth Meacham International Airport,11,0.0,1.0,0.0
+49,Fort Worth Meacham International Airport,13,0.0,0.0,3.0
+49,Fort Worth Meacham International Airport,14,0.0,1.0,0.0
+49,Fort Worth Meacham International Airport,16,1.0,0.0,0.0
+49,Fort Worth Meacham International Airport,18,0.0,1.0,0.0
+49,Fort Worth Meacham International Airport,42,0.0,0.0,1.0
+49,Fort Worth Meacham International Airport,43,1.0,0.0,0.0
+49,Fort Worth Meacham International Airport,46,0.0,1.0,0.0
+49,Fort Worth Meacham International Airport,56,1.0,0.0,0.0
+49,McKinney National Airport,2,0.0,1.0,0.0
+49,McKinney National Airport,4,0.0,0.0,4.0
+49,McKinney National Airport,5,0.0,1.0,0.0
+49,McKinney National Airport,10,1.0,0.0,0.0
+49,McKinney National Airport,12,2.0,0.0,0.0
+49,McKinney National Airport,13,1.0,0.0,3.0
+49,McKinney National Airport,15,1.0,0.0,0.0
+49,McKinney National Airport,16,0.0,1.0,0.0
+49,McKinney National Airport,18,1.0,0.0,0.0
+49,McKinney National Airport,19,0.0,1.0,0.0
+49,McKinney National Airport,37,1.0,0.0,0.0
+49,McKinney National Airport,42,2.0,0.0,1.0
+49,McKinney National Airport,43,1.0,0.0,0.0
+49,McKinney National Airport,44,0.0,1.0,0.0
+49,McKinney National Airport,46,0.0,1.0,0.0
+49,McKinney National Airport,47,0.0,1.0,0.0
+49,McKinney National Airport,50,0.0,1.0,0.0
+49,Mesquite Metro Airport,4,0.0,1.0,4.0
+49,Mesquite Metro Airport,7,0.0,2.0,0.0
+49,Mesquite Metro Airport,8,1.0,0.0,0.0
+49,Mesquite Metro Airport,9,1.0,0.0,0.0
+49,Mesquite Metro Airport,11,0.0,1.0,0.0
+49,Mesquite Metro Airport,12,1.0,0.0,0.0
+49,Mesquite Metro Airport,13,1.0,0.0,3.0
+49,Mesquite Metro Airport,14,0.0,1.0,0.0
+49,Mesquite Metro Airport,30,1.0,0.0,0.0
+49,Mesquite Metro Airport,33,1.0,0.0,0.0
+49,Mesquite Metro Airport,38,1.0,0.0,0.0
+49,Mesquite Metro Airport,42,0.0,0.0,1.0
+49,Mesquite Metro Airport,44,1.0,0.0,0.0
+49,Mesquite Metro Airport,47,0.0,1.0,0.0

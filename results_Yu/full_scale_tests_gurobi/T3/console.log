@@ -1,0 +1,129 @@
+CONFIG FILE: C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\src\config.py
+ACTIVE PROFILE: medium
+CONFIGURED COSTS:
+{'added_departure': 40.0,
+ 'cancelled_departure': 40.0,
+ 'charging_reservation': 20.0,
+ 'commitment': 20.0,
+ 'emergency_capacity': 40.0}
+COSTS PASSED TO MODEL:
+{'added_departure': 40.0,
+ 'cancelled_departure': 40.0,
+ 'charging_reservation': 20.0,
+ 'commitment': 20.0,
+ 'emergency_capacity': 40.0}
+PRESET: full
+
+[1] Building spatial and temporal demand...
+    destinations=9 periods=56 booked=800 on-demand=1200.0
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+    Eq. (10) data cut : passes
+    exact first-stage MILP : feasible
+
+[2] Generating correlated scenarios (Section 5.1)...
+    50 raw scenarios
+    on-demand mean 1187.48 (sd 178.73)
+    aircraft   mean 589.58 (sd 82.56)
+    arrival SoC mean 42.20, duration counts {1: 13957, 2: 15522}
+
+[3] Tail-preserving scenario reduction (Section 5.2)...
+    S3   prob=0.060 stratum=tail    aircraft=498
+    S21  prob=0.080 stratum=central aircraft=492
+    S26  prob=0.040 stratum=central aircraft=786
+    S27  prob=0.020 stratum=tail    aircraft=455
+    S29  prob=0.260 stratum=central aircraft=551
+    S32  prob=0.200 stratum=central aircraft=578
+    S40  prob=0.120 stratum=central aircraft=605
+    S41  prob=0.020 stratum=tail    aircraft=493
+    S44  prob=0.040 stratum=central aircraft=633
+    S49  prob=0.160 stratum=central aircraft=493
+    N_eff=6.19  max weight=0.260  tail=3 central=7
+
+[4] Assembling optimization input...
+
+[5] Building the aggregated formulation...
+    variables=209433 (integer=45034, binary=0) constraints=32462
+
+[6] Solving...
+Set parameter Username
+Set parameter LicenseID to value 2890605
+Academic license - for non-commercial use only - expires 2027-12-02
+[warning] this model has 45034 integer variables (0 binary). That is far above the ~20000 at which a 5%-gap solve in the Table 2 budget is realistic for an open-source solver, so expect a time-limited incumbent rather than a proved optimum. Its objective is then NOT comparable with a solved formulation -- use --compare to check equality properly, --formulation aggregated to get a policy, or shrink the instance with --max-initial-fleet / --n-periods / --n-destinations.
+[info] solving with GUROBI
+Set parameter Username
+Set parameter LicenseID to value 2890605
+Academic license - for non-commercial use only - expires 2027-12-02
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Set parameter Presolve to value 2
+Gurobi status= 9
+
+[warning] GUROBI DID NOT SOLVE the model (TimeLimit: achieved MIP gap 256.71% (target 5.00%), dual bound 83610.1192).
+          The objective below is a time-limited incumbent and must NOT be compared head-to-head with a solved formulation. Obtain a proved optimum with a longer time_limit, or shrink the instance and/or use --formulation aggregated.
+
+    TimeLimit  objective=-53352.22554658013
+    achieved gap 256.71% (target 5.00%), dual bound 83610.11920110705
+    [note] incumbent, not a proved optimum -- do not compare this objective against a solved formulation.
+
+==============================================================================
+ SOLUTION REPORT  (aggregated formulation)
+==============================================================================
+Solver            : GUROBI (TimeLimit)
+Scenarios         : 10 (retained)
+Horizon           : 56 periods x 15 min
+
+-- first stage --------------------------------------------------------------
+  Initial fleet: 0.00, cost $0.00
+  Reserved charger units (total): 356.00, cost $7120.00
+  Planned departures (total): 315.00, cost $6300.00
+
+-- expected recourse components ----------------------------------------------
+  Revenue                      96253.27
+  Charging energy               1458.78
+  Flight operating             18861.12
+  Emergency charging            2275.20
+  Added departures              4083.20
+  Cancelled departures          3779.20
+  Unserved booked              33408.00
+  Unserved on-demand           46448.00
+  Expected profit             -14060.23
+
+-- risk ---------------------------------------------------------------------
+  alpha = 0.90, theta = 22.00
+  VaR(zeta)                           1123.00
+  CVaR_alpha(L)                       1144.20
+  theta * CVaR penalty               25172.40
+  marginal penalty (booked)            590.00
+  marginal penalty (on-demand)         320.00
+
+-- service ------------------------------------------------------------------
+  Booked demand                 800.0
+  Booked served                 577.3   rate  72.16%
+  On-demand requests           1130.8
+  On-demand served              666.3   rate  58.92%
+
+-- reconciliation -----------------------------------------------------------
+  recomputed objective              -52652.63
+  solver objective                  -53352.23
+  |difference|                       7.00e+02
+  [warning] the decomposition does not reconcile with the solver
+
+-- served / unserved passengers by scenario ---------------------------------
+  scenario   prob    booked  bk_srvd  bk_unsv   ondemd  od_srvd  od_unsv    srvd    unsv   rate%
+  3         0.060     800.0    512.0    288.0   1024.0    544.0    480.0  1056.0   768.0    57.9
+  21        0.080     800.0    464.0    336.0    907.0    456.0    451.0   920.0   787.0    53.9
+  26        0.040     800.0    584.0    216.0   1625.0    956.0    669.0  1540.0   885.0    63.5
+  27        0.020     800.0    530.0    270.0    858.0    530.0    328.0  1060.0   598.0    63.9
+  29        0.260     800.0    662.0    138.0   1221.0    847.0    374.0  1509.0   512.0    74.7
+  32        0.200     800.0    556.0    244.0   1125.0    682.0    443.0  1238.0   687.0    64.3
+  40        0.120     800.0    527.0    273.0   1191.0    683.0    508.0  1210.0   781.0    60.8
+  41        0.020     800.0    538.0    262.0   1010.0    428.0    582.0   966.0   844.0    53.4
+  44        0.040     800.0    570.0    230.0   1282.0    566.0    716.0  1136.0   946.0    54.6
+  49        0.160     800.0    596.0    204.0    986.0    491.0    495.0  1087.0   699.0    60.9
+  E[row]    1.000                                                         1243.6   687.2
+  totals are passengers per scenario; E[row] is the probability-weighted mean over the 10 retained scenarios.
+==============================================================================
+
+[7] Exported 17 CSV files
+[runner] T3 done: time_limit_with_incumbent, objective -53352.22554658013, gap 2.5671346104973605, wall 3609s

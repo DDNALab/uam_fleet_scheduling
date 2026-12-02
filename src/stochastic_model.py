@@ -1164,6 +1164,80 @@ def _gurobi_reason():
     return "no Gurobi licence found, or use --solver highs"
 
 
+_GUROBI_SIZE_LIMITED = None
+
+
+def _gurobi_size_limited():
+    """
+    True when the active Gurobi licence is the size-limited trial licence.
+
+    Probed once by optimizing an empty 2001-variable model: a size-limited
+    licence refuses it with error 10010 (SIZE_LIMIT_EXCEEDED).
+    """
+    global _GUROBI_SIZE_LIMITED
+
+    if _GUROBI_SIZE_LIMITED is None:
+        import gurobipy as gp
+
+        try:
+            with gp.Env(empty=True) as env:
+                env.setParam("OutputFlag", 0)
+                env.start()
+                with gp.Model(env=env) as probe:
+                    probe.addVars(2001)
+                    probe.optimize()
+            _GUROBI_SIZE_LIMITED = False
+        except gp.GurobiError as error:
+            _GUROBI_SIZE_LIMITED = getattr(error, "errno", None) == 10010
+
+    return _GUROBI_SIZE_LIMITED
+
+
+def _gurobi_facts(grb):
+    """
+    Raw Gurobi termination facts, in the model's own (maximization) sense.
+
+    Every lookup is guarded on its own: this is reporting only and must never
+    change how the solve status is classified.
+    """
+    import gurobipy as gp
+
+    facts = {}
+
+    def record(key, getter):
+        try:
+            facts[key] = getter()
+        except Exception as error:  # pragma: no cover - attribute may be absent
+            facts[key] = None
+            facts.setdefault("_unavailable", {})[key] = str(error)
+
+    names = {
+        getattr(gp.GRB.Status, name): name
+        for name in dir(gp.GRB.Status)
+        if name.isupper()
+    }
+
+    record("gurobi_version", lambda: ".".join(map(str, gp.gurobi.version())))
+    record("model_status", lambda: names.get(grb.Status, str(grb.Status)))
+    record("sol_count", lambda: int(grb.SolCount))
+    record("objective", lambda: float(grb.ObjVal) if grb.SolCount else None)
+    record("objective_bound", lambda: float(grb.ObjBound))
+    record("mip_gap", lambda: float(grb.MIPGap) if grb.SolCount else None)
+    record("mip_node_count", lambda: int(grb.NodeCount))
+    record("simplex_iteration_count", lambda: int(grb.IterCount))
+    record("run_time_seconds", lambda: float(grb.Runtime))
+    record("work_units", lambda: float(grb.Work))
+    for param in ("Threads", "TimeLimit", "MIPGap", "MIPFocus", "Cuts", "Presolve", "Seed"):
+        record("param_%s" % param, lambda p=param: grb.getParamInfo(p)[2])
+    record("num_cols", lambda: int(grb.NumVars))
+    record("num_rows", lambda: int(grb.NumConstrs))
+    record("num_nonzeros", lambda: int(grb.NumNZs))
+    record("num_integer_vars", lambda: int(grb.NumIntVars))
+    record("num_binary_vars", lambda: int(grb.NumBinVars))
+
+    return facts
+
+
 def _make_solver(
     solver_name,
     model,
@@ -1188,8 +1262,11 @@ def _make_solver(
 
     if solver_name == "GUROBI":
 
+        # ``msg=False`` makes PuLP set ``OutputFlag=0``, which also stops
+        # Gurobi writing ``LogFile``; with a log path the output stays on and
+        # only the console copy is switched off.
         solver = pulp.GUROBI(
-            msg=verbose,
+            msg=bool(verbose or log_path),
             timeLimit=time_limit,
             gapRel=gap_rel,
             warmStart=warm_start,
@@ -1202,9 +1279,14 @@ def _make_solver(
         if not solver.available():
             return None, _gurobi_reason()
 
+        if log_path and not verbose:
+            solver.solver_params["LogToConsole"] = 0
+
+        # Only the pip-bundled trial licence caps model size (2000 variables /
+        # 2000 constraints); a full licence must not be rejected by size.
         size = formulation_size(model)
 
-        if size["variables"] > 2000 or size["constraints"] > 2000:
+        if (size["variables"] > 2000 or size["constraints"] > 2000) and _gurobi_size_limited():
             return None, (
                 "size-limited licence: model has %d variables / %d constraints, "
                 "trial cap is 2000 each; use --solver highs"
@@ -1511,6 +1593,65 @@ def solve_model(
 
             print(
                 "[warning] could not verify the HiGHS solve status (%s); "
+                "reporting the run as NOT proven optimal." % error
+            )
+
+    elif solver_name == "GUROBI":
+
+        try:
+
+            grb = model.solverModel
+
+            solver_info.update(_gurobi_facts(grb))
+
+            # PuLP maps TIME_LIMIT to "Not Solved" even when an incumbent was
+            # loaded, and OPTIMAL also covers stopping inside MIPGap, so the
+            # status is rebuilt from Gurobi's own attributes.
+            state = solver_info.get("model_status")
+
+            has_solution = (solver_info.get("sol_count") or 0) > 0
+
+            # ModelSense is -1 (maximize), so ObjBound is already our bound.
+            bound = solver_info.get("objective_bound")
+            if bound is not None and not math.isfinite(bound):
+                bound = None
+
+            gap = solver_info.get("mip_gap")
+            if gap is not None and not math.isfinite(gap):
+                gap = None
+
+            if state in {"INFEASIBLE", "INF_OR_UNBD"}:
+                status = "Infeasible"
+                proven_optimal = False
+            elif state == "UNBOUNDED":
+                status = "Unbounded"
+                proven_optimal = False
+            elif not has_solution:
+                status = "NoSolution"
+                proven_optimal = False
+            elif state == "TIME_LIMIT":
+                status = "TimeLimit"
+                proven_optimal = False
+            elif state == "OPTIMAL" and (gap is None or gap <= 1e-9):
+                status = "Optimal"
+                proven_optimal = True
+            elif state == "OPTIMAL":
+                status = "GapReached(%.2f%%)" % (100.0 * gap)
+                proven_optimal = False
+            else:
+                status = "NotProven(%s)" % state
+                proven_optimal = False
+
+        except Exception as error:  # pragma: no cover - introspection is best effort
+
+            proven_optimal = False
+
+            has_solution = True
+
+            status = "NotVerified"
+
+            print(
+                "[warning] could not verify the Gurobi solve status (%s); "
                 "reporting the run as NOT proven optimal." % error
             )
 

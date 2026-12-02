@@ -1,0 +1,931 @@
+{
+  "experiment": "T1",
+  "raw_sha256": "6e6e75bbf5032fec85a2c1053e1a91f2fdaf6fd22830732f7a526fb83bcddb98",
+  "raw": {
+    "scenarios": 30,
+    "probabilities": [
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333,
+      0.03333333333333333
+    ],
+    "max_probability": 0.03333333333333333,
+    "min_probability": 0.03333333333333333,
+    "effective_scenarios": 30.0,
+    "total_demand": {
+      "mean": 2014.5999999999995,
+      "std": 195.67210668190123
+    },
+    "ondemand_demand": {
+      "mean": 1214.6,
+      "std": 195.67210668190123
+    },
+    "incoming_aircraft": {
+      "mean": 599.8000000000001,
+      "std": 87.06296572021884
+    },
+    "charging_workload_unit_periods": {
+      "mean": 918.4333333333333,
+      "std": 166.85815999092029
+    },
+    "charging_energy_kwh": {
+      "mean": 18416.42037577678,
+      "std": 3314.303000306096
+    },
+    "arrival_soc": {
+      "mean": 42.08702844012128,
+      "std": 6.950554480851747,
+      "min": 20.0,
+      "max": 59.9494467098271
+    },
+    "charging_duration_expected_counts": {
+      "1": 281.1666666666667,
+      "2": 318.63333333333327
+    },
+    "charging_duration_shares": {
+      "1": 0.46876736690007786,
+      "2": 0.5312326330999221
+    },
+    "peak_period_demand": {
+      "mean": 113.50000000000001,
+      "std": 29.154473641850114
+    },
+    "peak_period_arrivals": {
+      "mean": 34.86666666666666,
+      "std": 11.164626679333656
+    },
+    "corr_demand_aircraft": 0.9350265727633275,
+    "corr_demand_charging_workload": 0.9643869547419357,
+    "per_scenario": [
+      {
+        "id": 0,
+        "total_demand": 2172.0,
+        "ondemand": 1372.0,
+        "aircraft": 686,
+        "charging_workload": 1085.0,
+        "charging_energy_kwh": 21818.4554043015,
+        "soc_mean": 41.08606492936454,
+        "soc_min": 21.27816828430401,
+        "soc_max": 59.272624516086566,
+        "duration_counts": {
+          "1": 287,
+          "2": 399
+        },
+        "peak_period_demand": 116.0,
+        "peak_period_demand_period": 11,
+        "peak_period_arrivals": 35.0,
+        "peak_period_arrivals_period": 10
+      },
+      {
+        "id": 1,
+        "total_demand": 1948.0,
+        "ondemand": 1148.0,
+        "aircraft": 539,
+        "charging_workload": 828.0,
+        "charging_energy_kwh": 16616.912003626898,
+        "soc_mean": 41.97349974088905,
+        "soc_min": 22.87968270921414,
+        "soc_max": 59.28580135925965,
+        "duration_counts": {
+          "1": 250,
+          "2": 289
+        },
+        "peak_period_demand": 88.0,
+        "peak_period_demand_period": 40,
+        "peak_period_arrivals": 23.0,
+        "peak_period_arrivals_period": 10
+      },
+      {
+        "id": 2,
+        "total_demand": 1838.0,
+        "ondemand": 1038.0,
+        "aircraft": 497,
+        "charging_workload": 744.0,
+        "charging_energy_kwh": 15016.371116318802,
+        "soc_mean": 42.53270328092408,
+        "soc_min": 24.242353606222125,
+        "soc_max": 58.458213205220865,
+        "duration_counts": {
+          "1": 250,
+          "2": 247
+        },
+        "peak_period_demand": 82.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 26.0,
+        "peak_period_arrivals_period": 36
+      },
+      {
+        "id": 3,
+        "total_demand": 1824.0,
+        "ondemand": 1024.0,
+        "aircraft": 498,
+        "charging_workload": 726.0,
+        "charging_energy_kwh": 14551.633340883987,
+        "soc_mean": 43.436229753771485,
+        "soc_min": 23.714961826205318,
+        "soc_max": 59.83987851997445,
+        "duration_counts": {
+          "1": 270,
+          "2": 228
+        },
+        "peak_period_demand": 103.0,
+        "peak_period_demand_period": 42,
+        "peak_period_arrivals": 21.0,
+        "peak_period_arrivals_period": 44
+      },
+      {
+        "id": 4,
+        "total_demand": 2397.0,
+        "ondemand": 1597.0,
+        "aircraft": 766,
+        "charging_workload": 1256.0,
+        "charging_energy_kwh": 25207.862502371554,
+        "soc_mean": 40.083239375300764,
+        "soc_min": 22.05084118070015,
+        "soc_max": 58.45891315130646,
+        "duration_counts": {
+          "1": 276,
+          "2": 490
+        },
+        "peak_period_demand": 204.0,
+        "peak_period_demand_period": 41,
+        "peak_period_arrivals": 65.0,
+        "peak_period_arrivals_period": 41
+      },
+      {
+        "id": 5,
+        "total_demand": 1883.0,
+        "ondemand": 1083.0,
+        "aircraft": 523,
+        "charging_workload": 786.0,
+        "charging_energy_kwh": 15667.435441848822,
+        "soc_mean": 42.76649497332033,
+        "soc_min": 23.425255952659786,
+        "soc_max": 59.71501188256105,
+        "duration_counts": {
+          "1": 260,
+          "2": 263
+        },
+        "peak_period_demand": 126.0,
+        "peak_period_demand_period": 8,
+        "peak_period_arrivals": 35.0,
+        "peak_period_arrivals_period": 8
+      },
+      {
+        "id": 6,
+        "total_demand": 2061.0,
+        "ondemand": 1261.0,
+        "aircraft": 637,
+        "charging_workload": 965.0,
+        "charging_energy_kwh": 19338.547676810238,
+        "soc_mean": 42.40110221662592,
+        "soc_min": 22.23438241075793,
+        "soc_max": 59.566834710767026,
+        "duration_counts": {
+          "1": 309,
+          "2": 328
+        },
+        "peak_period_demand": 97.0,
+        "peak_period_demand_period": 8,
+        "peak_period_arrivals": 38.0,
+        "peak_period_arrivals_period": 7
+      },
+      {
+        "id": 7,
+        "total_demand": 1865.0,
+        "ondemand": 1065.0,
+        "aircraft": 550,
+        "charging_workload": 817.0,
+        "charging_energy_kwh": 16216.08414910368,
+        "soc_mean": 43.19655512544848,
+        "soc_min": 20.68373339065908,
+        "soc_max": 59.78130795498615,
+        "duration_counts": {
+          "1": 283,
+          "2": 267
+        },
+        "peak_period_demand": 97.0,
+        "peak_period_demand_period": 43,
+        "peak_period_arrivals": 30.0,
+        "peak_period_arrivals_period": 13
+      },
+      {
+        "id": 8,
+        "total_demand": 2114.0,
+        "ondemand": 1314.0,
+        "aircraft": 646,
+        "charging_workload": 1005.0,
+        "charging_energy_kwh": 20108.462501949536,
+        "soc_mean": 41.70213551653595,
+        "soc_min": 20.552325836265375,
+        "soc_max": 59.67367973830294,
+        "duration_counts": {
+          "1": 287,
+          "2": 359
+        },
+        "peak_period_demand": 169.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 50.0,
+        "peak_period_arrivals_period": 40
+      },
+      {
+        "id": 9,
+        "total_demand": 2014.0,
+        "ondemand": 1214.0,
+        "aircraft": 602,
+        "charging_workload": 911.0,
+        "charging_energy_kwh": 18334.260493128786,
+        "soc_mean": 42.31310707772759,
+        "soc_min": 23.71795112815496,
+        "soc_max": 59.67576514415077,
+        "duration_counts": {
+          "1": 293,
+          "2": 309
+        },
+        "peak_period_demand": 111.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 34.0,
+        "peak_period_arrivals_period": 40
+      },
+      {
+        "id": 10,
+        "total_demand": 2409.0,
+        "ondemand": 1609.0,
+        "aircraft": 799,
+        "charging_workload": 1291.0,
+        "charging_energy_kwh": 26157.445436041606,
+        "soc_mean": 40.23842822159337,
+        "soc_min": 20.170126964209167,
+        "soc_max": 59.910561643692134,
+        "duration_counts": {
+          "1": 307,
+          "2": 492
+        },
+        "peak_period_demand": 191.0,
+        "peak_period_demand_period": 40,
+        "peak_period_arrivals": 58.0,
+        "peak_period_arrivals_period": 40
+      },
+      {
+        "id": 11,
+        "total_demand": 2079.0,
+        "ondemand": 1279.0,
+        "aircraft": 601,
+        "charging_workload": 946.0,
+        "charging_energy_kwh": 18921.975484951126,
+        "soc_mean": 41.37804343525773,
+        "soc_min": 21.23371431972726,
+        "soc_max": 59.081997701642074,
+        "duration_counts": {
+          "1": 256,
+          "2": 345
+        },
+        "peak_period_demand": 98.0,
+        "peak_period_demand_period": 11,
+        "peak_period_arrivals": 28.0,
+        "peak_period_arrivals_period": 11
+      },
+      {
+        "id": 12,
+        "total_demand": 2202.0,
+        "ondemand": 1402.0,
+        "aircraft": 676,
+        "charging_workload": 1062.0,
+        "charging_energy_kwh": 21176.550700537162,
+        "soc_mean": 41.521583242957014,
+        "soc_min": 23.804268866731082,
+        "soc_max": 59.394629308504875,
+        "duration_counts": {
+          "1": 290,
+          "2": 386
+        },
+        "peak_period_demand": 134.0,
+        "peak_period_demand_period": 9,
+        "peak_period_arrivals": 44.0,
+        "peak_period_arrivals_period": 13
+      },
+      {
+        "id": 13,
+        "total_demand": 1759.0,
+        "ondemand": 959.0,
+        "aircraft": 559,
+        "charging_workload": 785.0,
+        "charging_energy_kwh": 15859.837856702467,
+        "soc_mean": 44.20745185119129,
+        "soc_min": 22.422515480041046,
+        "soc_max": 59.55738675748285,
+        "duration_counts": {
+          "1": 333,
+          "2": 226
+        },
+        "peak_period_demand": 85.0,
+        "peak_period_demand_period": 10,
+        "peak_period_arrivals": 27.0,
+        "peak_period_arrivals_period": 10
+      },
+      {
+        "id": 14,
+        "total_demand": 1843.0,
+        "ondemand": 1043.0,
+        "aircraft": 516,
+        "charging_workload": 758.0,
+        "charging_energy_kwh": 15219.872939257912,
+        "soc_mean": 43.18556564612772,
+        "soc_min": 20.320553086476586,
+        "soc_max": 59.945560568585094,
+        "duration_counts": {
+          "1": 274,
+          "2": 242
+        },
+        "peak_period_demand": 106.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 33.0,
+        "peak_period_arrivals_period": 39
+      },
+      {
+        "id": 15,
+        "total_demand": 1895.0,
+        "ondemand": 1095.0,
+        "aircraft": 528,
+        "charging_workload": 786.0,
+        "charging_energy_kwh": 16009.330642818888,
+        "soc_mean": 42.435725477240204,
+        "soc_min": 23.31107928869489,
+        "soc_max": 59.62274150817385,
+        "duration_counts": {
+          "1": 270,
+          "2": 258
+        },
+        "peak_period_demand": 104.0,
+        "peak_period_demand_period": 44,
+        "peak_period_arrivals": 27.0,
+        "peak_period_arrivals_period": 8
+      },
+      {
+        "id": 16,
+        "total_demand": 2073.0,
+        "ondemand": 1273.0,
+        "aircraft": 653,
+        "charging_workload": 995.0,
+        "charging_energy_kwh": 19839.376484326644,
+        "soc_mean": 42.3800967780501,
+        "soc_min": 20.0,
+        "soc_max": 59.90206879808795,
+        "duration_counts": {
+          "1": 311,
+          "2": 342
+        },
+        "peak_period_demand": 99.0,
+        "peak_period_demand_period": 11,
+        "peak_period_arrivals": 30.0,
+        "peak_period_arrivals_period": 41
+      },
+      {
+        "id": 17,
+        "total_demand": 2246.0,
+        "ondemand": 1446.0,
+        "aircraft": 618,
+        "charging_workload": 993.0,
+        "charging_energy_kwh": 19882.991471344776,
+        "soc_mean": 40.75170421985172,
+        "soc_min": 22.668614746694384,
+        "soc_max": 58.84636762379827,
+        "duration_counts": {
+          "1": 243,
+          "2": 375
+        },
+        "peak_period_demand": 136.0,
+        "peak_period_demand_period": 8,
+        "peak_period_arrivals": 35.0,
+        "peak_period_arrivals_period": 7
+      },
+      {
+        "id": 18,
+        "total_demand": 2067.0,
+        "ondemand": 1267.0,
+        "aircraft": 586,
+        "charging_workload": 912.0,
+        "charging_energy_kwh": 18344.83628882373,
+        "soc_mean": 41.54074419977697,
+        "soc_min": 22.16775397657568,
+        "soc_max": 59.1073611124787,
+        "duration_counts": {
+          "1": 260,
+          "2": 326
+        },
+        "peak_period_demand": 112.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 40.0,
+        "peak_period_arrivals_period": 39
+      },
+      {
+        "id": 19,
+        "total_demand": 1819.0,
+        "ondemand": 1019.0,
+        "aircraft": 534,
+        "charging_workload": 768.0,
+        "charging_energy_kwh": 15494.966764405937,
+        "soc_mean": 43.62109846032358,
+        "soc_min": 21.594225814876488,
+        "soc_max": 59.33109628099039,
+        "duration_counts": {
+          "1": 300,
+          "2": 234
+        },
+        "peak_period_demand": 97.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 24.0,
+        "peak_period_arrivals_period": 39
+      },
+      {
+        "id": 20,
+        "total_demand": 1906.0,
+        "ondemand": 1106.0,
+        "aircraft": 568,
+        "charging_workload": 838.0,
+        "charging_energy_kwh": 16869.949763130033,
+        "soc_mean": 42.999440199855904,
+        "soc_min": 20.039156810436552,
+        "soc_max": 59.264191304282356,
+        "duration_counts": {
+          "1": 298,
+          "2": 270
+        },
+        "peak_period_demand": 113.0,
+        "peak_period_demand_period": 12,
+        "peak_period_arrivals": 39.0,
+        "peak_period_arrivals_period": 12
+      },
+      {
+        "id": 21,
+        "total_demand": 1707.0,
+        "ondemand": 907.0,
+        "aircraft": 492,
+        "charging_workload": 709.0,
+        "charging_energy_kwh": 14286.704848602689,
+        "soc_mean": 43.6018018318502,
+        "soc_min": 21.250065004683222,
+        "soc_max": 59.829009348970075,
+        "duration_counts": {
+          "1": 275,
+          "2": 217
+        },
+        "peak_period_demand": 79.0,
+        "peak_period_demand_period": 43,
+        "peak_period_arrivals": 23.0,
+        "peak_period_arrivals_period": 44
+      },
+      {
+        "id": 22,
+        "total_demand": 1961.0,
+        "ondemand": 1161.0,
+        "aircraft": 568,
+        "charging_workload": 858.0,
+        "charging_energy_kwh": 17039.782820518012,
+        "soc_mean": 42.7276203256754,
+        "soc_min": 20.32407020169175,
+        "soc_max": 59.524639762271335,
+        "duration_counts": {
+          "1": 278,
+          "2": 290
+        },
+        "peak_period_demand": 90.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 30.0,
+        "peak_period_arrivals_period": 4
+      },
+      {
+        "id": 23,
+        "total_demand": 2046.0,
+        "ondemand": 1246.0,
+        "aircraft": 578,
+        "charging_workload": 885.0,
+        "charging_energy_kwh": 17797.22087032304,
+        "soc_mean": 42.008145847242766,
+        "soc_min": 23.24382823498749,
+        "soc_max": 58.468595792276254,
+        "duration_counts": {
+          "1": 271,
+          "2": 307
+        },
+        "peak_period_demand": 107.0,
+        "peak_period_demand_period": 8,
+        "peak_period_arrivals": 28.0,
+        "peak_period_arrivals_period": 8
+      },
+      {
+        "id": 24,
+        "total_demand": 2177.0,
+        "ondemand": 1377.0,
+        "aircraft": 695,
+        "charging_workload": 1080.0,
+        "charging_energy_kwh": 21573.528782302248,
+        "soc_mean": 41.78086490215533,
+        "soc_min": 22.583987524839067,
+        "soc_max": 59.88503010101102,
+        "duration_counts": {
+          "1": 310,
+          "2": 385
+        },
+        "peak_period_demand": 109.0,
+        "peak_period_demand_period": 43,
+        "peak_period_arrivals": 33.0,
+        "peak_period_arrivals_period": 42
+      },
+      {
+        "id": 25,
+        "total_demand": 1915.0,
+        "ondemand": 1115.0,
+        "aircraft": 600,
+        "charging_workload": 901.0,
+        "charging_energy_kwh": 18090.921777840806,
+        "soc_mean": 42.589512457816966,
+        "soc_min": 20.110599543771084,
+        "soc_max": 59.93723807305928,
+        "duration_counts": {
+          "1": 299,
+          "2": 301
+        },
+        "peak_period_demand": 106.0,
+        "peak_period_demand_period": 8,
+        "peak_period_arrivals": 36.0,
+        "peak_period_arrivals_period": 8
+      },
+      {
+        "id": 26,
+        "total_demand": 2425.0,
+        "ondemand": 1625.0,
+        "aircraft": 786,
+        "charging_workload": 1291.0,
+        "charging_energy_kwh": 25539.611453269892,
+        "soc_mean": 40.4607778703795,
+        "soc_min": 20.853259489241065,
+        "soc_max": 59.79882237758447,
+        "duration_counts": {
+          "1": 281,
+          "2": 505
+        },
+        "peak_period_demand": 141.0,
+        "peak_period_demand_period": 38,
+        "peak_period_arrivals": 62.0,
+        "peak_period_arrivals_period": 38
+      },
+      {
+        "id": 27,
+        "total_demand": 1658.0,
+        "ondemand": 858.0,
+        "aircraft": 455,
+        "charging_workload": 647.0,
+        "charging_energy_kwh": 13083.21921179665,
+        "soc_mean": 43.85970187453218,
+        "soc_min": 23.38154840188612,
+        "soc_max": 59.78246015325253,
+        "duration_counts": {
+          "1": 263,
+          "2": 192
+        },
+        "peak_period_demand": 96.0,
+        "peak_period_demand_period": 41,
+        "peak_period_arrivals": 28.0,
+        "peak_period_arrivals_period": 42
+      },
+      {
+        "id": 28,
+        "total_demand": 2114.0,
+        "ondemand": 1314.0,
+        "aircraft": 687,
+        "charging_workload": 1079.0,
+        "charging_energy_kwh": 21524.2115556459,
+        "soc_mean": 41.517518121416046,
+        "soc_min": 21.134977390068503,
+        "soc_max": 59.9494467098271,
+        "duration_counts": {
+          "1": 295,
+          "2": 392
+        },
+        "peak_period_demand": 110.0,
+        "peak_period_demand_period": 36,
+        "peak_period_arrivals": 41.0,
+        "peak_period_arrivals_period": 36
+      },
+      {
+        "id": 29,
+        "total_demand": 2021.0,
+        "ondemand": 1221.0,
+        "aircraft": 551,
+        "charging_workload": 846.0,
+        "charging_energy_kwh": 16904.251490320155,
+        "soc_mean": 42.10979790410798,
+        "soc_min": 23.425008511517465,
+        "soc_max": 59.621614110305,
+        "duration_counts": {
+          "1": 256,
+          "2": 295
+        },
+        "peak_period_demand": 99.0,
+        "peak_period_demand_period": 42,
+        "peak_period_arrivals": 23.0,
+        "peak_period_arrivals_period": 11
+      }
+    ]
+  },
+  "retained": {
+    "scenarios": 4,
+    "probabilities": [
+      0.06666666666666667,
+      0.4333333333333333,
+      0.03333333333333333,
+      0.4666666666666666
+    ],
+    "max_probability": 0.4666666666666666,
+    "min_probability": 0.03333333333333333,
+    "effective_scenarios": 2.432432432432433,
+    "total_demand": {
+      "mean": 1918.6333333333332,
+      "std": 101.14526956588507
+    },
+    "ondemand_demand": {
+      "mean": 1118.6333333333332,
+      "std": 101.14526956588507
+    },
+    "incoming_aircraft": {
+      "mean": 529.0999999999999,
+      "std": 23.360008561642264
+    },
+    "charging_workload_unit_periods": {
+      "mean": 793.2333333333332,
+      "std": 53.398928412052946
+    },
+    "charging_energy_kwh": {
+      "mean": 15890.145165613321,
+      "std": 1027.9472618758296
+    },
+    "arrival_soc": {
+      "mean": 42.69781418598766,
+      "std": 7.123409592321357,
+      "min": 20.320553086476586,
+      "max": 59.945560568585094
+    },
+    "charging_duration_expected_counts": {
+      "1": 264.96666666666664,
+      "2": 264.1333333333333
+    },
+    "charging_duration_shares": {
+      "1": 0.5007875007875008,
+      "2": 0.49921249921249927
+    },
+    "peak_period_demand": {
+      "mean": 102.19999999999999,
+      "std": 3.515679166249389
+    },
+    "peak_period_arrivals": {
+      "mean": 27.366666666666667,
+      "std": 5.036422892843248
+    },
+    "corr_demand_aircraft": 0.9800017173030258,
+    "corr_demand_charging_workload": 0.9942671408534375,
+    "per_scenario": [
+      {
+        "id": 3,
+        "total_demand": 1824.0,
+        "ondemand": 1024.0,
+        "aircraft": 498,
+        "charging_workload": 726.0,
+        "charging_energy_kwh": 14551.633340883987,
+        "soc_mean": 43.436229753771485,
+        "soc_min": 23.714961826205318,
+        "soc_max": 59.83987851997445,
+        "duration_counts": {
+          "1": 270,
+          "2": 228
+        },
+        "peak_period_demand": 103.0,
+        "peak_period_demand_period": 42,
+        "peak_period_arrivals": 21.0,
+        "peak_period_arrivals_period": 44
+      },
+      {
+        "id": 14,
+        "total_demand": 1843.0,
+        "ondemand": 1043.0,
+        "aircraft": 516,
+        "charging_workload": 758.0,
+        "charging_energy_kwh": 15219.872939257912,
+        "soc_mean": 43.18556564612772,
+        "soc_min": 20.320553086476586,
+        "soc_max": 59.945560568585094,
+        "duration_counts": {
+          "1": 274,
+          "2": 242
+        },
+        "peak_period_demand": 106.0,
+        "peak_period_demand_period": 39,
+        "peak_period_arrivals": 33.0,
+        "peak_period_arrivals_period": 39
+      },
+      {
+        "id": 27,
+        "total_demand": 1658.0,
+        "ondemand": 858.0,
+        "aircraft": 455,
+        "charging_workload": 647.0,
+        "charging_energy_kwh": 13083.21921179665,
+        "soc_mean": 43.85970187453218,
+        "soc_min": 23.38154840188612,
+        "soc_max": 59.78246015325253,
+        "duration_counts": {
+          "1": 263,
+          "2": 192
+        },
+        "peak_period_demand": 96.0,
+        "peak_period_demand_period": 41,
+        "peak_period_arrivals": 28.0,
+        "peak_period_arrivals_period": 42
+      },
+      {
+        "id": 29,
+        "total_demand": 2021.0,
+        "ondemand": 1221.0,
+        "aircraft": 551,
+        "charging_workload": 846.0,
+        "charging_energy_kwh": 16904.251490320155,
+        "soc_mean": 42.10979790410798,
+        "soc_min": 23.425008511517465,
+        "soc_max": 59.621614110305,
+        "duration_counts": {
+          "1": 256,
+          "2": 295
+        },
+        "peak_period_demand": 99.0,
+        "peak_period_demand_period": 42,
+        "peak_period_arrivals": 23.0,
+        "peak_period_arrivals_period": 11
+      }
+    ]
+  },
+  "assignment": [
+    {
+      "representative": 3,
+      "probability": 0.06666666666666667,
+      "stratum": "tail",
+      "represents": [
+        2,
+        3
+      ]
+    },
+    {
+      "representative": 14,
+      "probability": 0.4333333333333333,
+      "stratum": "central",
+      "represents": [
+        4,
+        5,
+        8,
+        9,
+        13,
+        14,
+        15,
+        18,
+        19,
+        21,
+        22,
+        25,
+        28
+      ]
+    },
+    {
+      "representative": 27,
+      "probability": 0.03333333333333333,
+      "stratum": "tail",
+      "represents": [
+        27
+      ]
+    },
+    {
+      "representative": 29,
+      "probability": 0.4666666666666666,
+      "stratum": "central",
+      "represents": [
+        0,
+        1,
+        6,
+        7,
+        10,
+        11,
+        12,
+        16,
+        17,
+        20,
+        23,
+        24,
+        26,
+        29
+      ]
+    }
+  ],
+  "comparison": {
+    "total_demand": {
+      "raw_mean": 2014.5999999999995,
+      "retained_mean": 1918.6333333333332,
+      "mean_change_pct": -4.763559350077746,
+      "raw_std": 195.67210668190123,
+      "retained_std": 101.14526956588507,
+      "std_ratio": 0.5169120488405339,
+      "mean_shift_in_raw_sd": -0.4904463303125602
+    },
+    "ondemand_demand": {
+      "raw_mean": 1214.6,
+      "retained_mean": 1118.6333333333332,
+      "mean_change_pct": -7.901092266315388,
+      "raw_std": 195.67210668190123,
+      "retained_std": 101.14526956588507,
+      "std_ratio": 0.5169120488405339,
+      "mean_shift_in_raw_sd": -0.4904463303125625
+    },
+    "incoming_aircraft": {
+      "raw_mean": 599.8000000000001,
+      "retained_mean": 529.0999999999999,
+      "mean_change_pct": -11.787262420806961,
+      "raw_std": 87.06296572021884,
+      "retained_std": 23.360008561642264,
+      "std_ratio": 0.2683116566085149,
+      "mean_shift_in_raw_sd": -0.8120559576065686
+    },
+    "charging_workload_unit_periods": {
+      "raw_mean": 918.4333333333333,
+      "retained_mean": 793.2333333333332,
+      "mean_change_pct": -13.63190941095344,
+      "raw_std": 166.85815999092029,
+      "retained_std": 53.398928412052946,
+      "std_ratio": 0.32002587356206424,
+      "mean_shift_in_raw_sd": -0.7503378918166956
+    },
+    "peak_period_demand": {
+      "raw_mean": 113.50000000000001,
+      "retained_mean": 102.19999999999999,
+      "mean_change_pct": -9.955947136563898,
+      "raw_std": 29.154473641850114,
+      "retained_std": 3.515679166249389,
+      "std_ratio": 0.12058798280627396,
+      "mean_shift_in_raw_sd": -0.38759060234856424
+    },
+    "peak_period_arrivals": {
+      "raw_mean": 34.86666666666666,
+      "retained_mean": 27.366666666666667,
+      "mean_change_pct": -21.51051625239004,
+      "raw_std": 11.164626679333656,
+      "retained_std": 5.036422892843248,
+      "std_ratio": 0.4511053560049568,
+      "mean_shift_in_raw_sd": -0.6717645126355106
+    },
+    "corr_demand_aircraft": {
+      "raw": 0.9350265727633275,
+      "retained": 0.9800017173030258
+    },
+    "corr_demand_charging_workload": {
+      "raw": 0.9643869547419357,
+      "retained": 0.9942671408534375
+    },
+    "arrival_soc_mean": {
+      "raw": 42.08702844012128,
+      "retained": 42.69781418598766
+    },
+    "charging_duration_shares": {
+      "raw": {
+        "1": 0.46876736690007786,
+        "2": 0.5312326330999221
+      },
+      "retained": {
+        "1": 0.5007875007875008,
+        "2": 0.49921249921249927
+      }
+    }
+  },
+  "reuse_check": null
+}
