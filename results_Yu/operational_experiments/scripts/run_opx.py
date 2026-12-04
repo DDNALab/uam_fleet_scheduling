@@ -49,8 +49,11 @@ def make_input(spec, n, stream, training):
         fsr = dict(params.get("first_stage_restrictions") or {})
         fsr["planned_departures_total"] = nmin
         params["first_stage_restrictions"] = fsr
+        params["repair_fallback_n"] = status.pop("n_vector")
         mi = dict(mi, parameters=params)
-        info["minimum_departures"] = {"value": nmin, "status": status}
+        info["minimum_departures"] = dict(status, value=nmin,
+                                          note="exact MILP min sum n; if time-limited, a feasible total that is "
+                                               "not proven minimal")
     return mi, info, raw
 
 

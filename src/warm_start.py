@@ -261,6 +261,17 @@ def repair_first_stage(model_input, policy, threads=None):
     problem += pulp.lpSum(deviation)
     result = solve_model(problem, solver="highs", time_limit=120.0, gap_rel=0.0,
                          threads=threads or 0, verbose=False)
+    fallback = (model_input.get("parameters") or {}).get("repair_fallback_n")
+    used_fallback = False
+    if not result.get("has_solution") and fallback:
+        # Hard first-stage restrictions (e.g. a fixed total of planned departures) can make
+        # the repair MILP time out. Fall back to a known feasible n vector supplied with the
+        # instance; only the protection flow is then recomputed (n fixed).
+        for variable in variables["n"].values():
+            problem += variable == fallback[variable.name], "RepairFallback_%s" % variable.name
+        result = solve_model(problem, solver="highs", time_limit=120.0, gap_rel=0.0,
+                             threads=threads or 0, verbose=False)
+        used_fallback = True
     if not result.get("has_solution"):
         raise RuntimeError("first-stage repair found no feasible commitment plan")
     repaired = dict(policy)
@@ -274,7 +285,7 @@ def repair_first_stage(model_input, policy, threads=None):
     for variable in variables["protection"].values():
         repaired[variable.name] = _value(variable)
     return repaired, {"added_commitments": added, "removed_commitments": removed,
-                      "status": result["status"]}
+                      "status": result["status"], "used_fallback_n": used_fallback}
 
 
 def _recourse_worker(payload):

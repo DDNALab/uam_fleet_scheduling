@@ -13,6 +13,8 @@ train E4_preparation_ablation/train/seed60/no_reservation
 eval E4_preparation_ablation/eval/seed60_screen100
 # ---- Phase I: principal confirmation (500 independent scenarios)
 eval E1_policy_benchmarks/eval/seed60_confirm500
+train  E4_preparation_ablation/train/seed60/min_departures
+eval  E4_preparation_ablation/eval/seed60_screen100
 eval E1_policy_benchmarks/eval/seed60_ws500
 # ---- Phase I: risk frontier
 train E2_risk_aversion/train/seed60/theta10

@@ -1,4 +1,4 @@
-"""
+﻿"""
 Shared library of the operational experiments (results_Yu/operational_experiments).
 
 The optimization methodology is frozen: every stochastic policy is trained with
@@ -270,7 +270,11 @@ def minimum_departures(mi):
     res = quiet(solve_model, prob, solver="highs", time_limit=600.0, gap_rel=0.0, threads=0, verbose=False)
     if not res.get("has_solution"):
         return None, res.get("status")
-    return int(round(pulp.value(prob.objective))), res.get("status")
+    nvec = {v.name: int(round(v.varValue)) for v in data["variables"]["n"].values()}
+    detail = {k: res.get(k) for k in ("status", "objective", "bound", "best_bound", "mip_gap", "gap") if k in res}
+    # a time-limited solve gives a feasible (not proven minimal) total; its n vector is kept as a
+    # feasible fallback for the first-stage repair under the fixed-total restriction
+    return int(round(pulp.value(prob.objective))), dict(detail, n_vector=nvec)
 
 
 def booking_screen(mi):
