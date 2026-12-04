@@ -397,6 +397,155 @@ Bounds computed before this change used starts:
 - **The small-instance validation of §9 was not rerun.** Every bound there was
   still at or above the exact extensive-form optimum.
 
+## 8d. Corollary 8 (ordering of the LP-based bounds)
+
+Let $\mu$ be built from an optimal solution of the master of §8a (any
+iteration, master solved to optimality, cuts $K$), with value $M$. Let
+$D_{LP}(\mu)=\sum_s\pi_s\max_{z_s\in X^{LP}}[V^{LP}_s(z_s)-\mu_s\cdot z_s]$ and
+$D_{MILP}(\mu)$ the same with the MILP subproblems of Proposition 7. Then
+
+$$Z^*\le Z^{LP}\le D_{LP}(\mu)\le M,\qquad Z^*\le D_{MILP}(\mu)\le D_{LP}(\mu).$$
+
+*Proof.* $Z^{LP}\le D_{LP}(\mu)$ and $Z^*\le D_{MILP}(\mu)$: Proposition 7
+(weak duality, $\sum\pi_s\mu_s=0$). $D_{MILP}\le D_{LP}$: each MILP
+subproblem is a restriction of its LP relaxation, with the same tilt.
+$D_{LP}(\mu)\le M$: let $m_s(z)=\min_{k\in K_s}[V_s^{LP}(z^k)+g^k_s(z-z^k)]\ge V^{LP}_s(z)$
+be the cut model. At the master optimum $\bar z$, $\eta_s=m_s(\bar z)$, $g_s$ is a
+supergradient of $m_s$ at $\bar z$ (convex combination of active cuts,
+complementary slackness), and $\bar g=\sum_r\pi_rg_r\in N_{X^{LP}}(\bar z)$
+(master KKT). For $z\in X^{LP}$:
+$m_s(z)-\mu_s z\le m_s(\bar z)-\mu_s\bar z+(g_s-\mu_s)(z-\bar z)=m_s(\bar z)-\mu_s\bar z+\bar g(z-\bar z)\le m_s(\bar z)-\mu_s\bar z$.
+Weighting by $\pi_s$ and using $\sum\pi_s\mu_s=0$: $D_{LP}(\mu)\le\sum_s\pi_s m_s(\bar z)=M$. ∎
+
+At exact L-shaped convergence $M=Z^{LP}$, so $D_{LP}(\mu)=Z^{LP}$: with LP
+subproblems the multipliers reproduce the LP bound; all further tightening by
+$D_{MILP}$ comes from scenario-level integrality. Only the first inequality of
+each chain needs $\sum\pi_s\mu_s=0$; the ordering $D_{LP}\le M$ also needs the
+master optimal and the solver's dual tolerances (checked numerically in §9a).
+
+**Exact vs time-limited subproblems.** In the certificate $U_s$ is the
+solver's *dual* bound. If subproblem $s$ stops at a time limit, $U_s$ is still
+valid but may exceed the subproblem optimum, so $D_{MILP}\le D_{LP}$ is only
+guaranteed for exact optima; every run records which subproblems were exact
+(`lagrangian_subproblem_check`, `certificate_data.npz`).
+
+## 8e. Certificate safeguards (implementation)
+
+`run_a2ld` (since this revision):
+1. **Lagrangian bound accepted only if every subproblem is consistent:**
+   finite dual bound, no error, and dual bound ≥ the subproblem's own
+   incumbent (maximization). Otherwise it is rejected and only the L-shaped
+   bound is used.
+2. **The final LB is the audited objective:** after the audit, LB is set to
+   the objective *recomputed* from the assembled columns of every scenario
+   (Rockafellar–Uryasev with ζ = empirical VaR), not to a solver value. Without
+   a feasible audit there is no LB.
+3. **Crossing bounds are rejected:** if LB > UB + 10⁻⁶·max(1,|UB|), the
+   certificate status is `inconsistent`, no relative gap is reported and
+   `target_met` is false.
+4. **Reconstruction data:** `certificate_data.npz` stores the scenario
+   probabilities, the multipliers $\mu_s$, the box $\max|z_j|$, every
+   subproblem dual bound and status, and the audited $(P_s-C_1, L_s)$;
+   `reconstruct_certificate.py` recomputes LB and UB from these alone.
+5. **No MIP start** in any bound-producing solve (§8c); the Lagrangian pass
+   previously passed a start that the solve already discarded, now none.
+
+## 8f. Proposition 9 (valid fixed-policy bounds for out-of-sample evaluation)
+
+For a fixed first stage $\hat x$ and $N$ out-of-sample scenarios,
+$V(\hat x)=\max_{y,\zeta}\sum_s\pi_s(P_s-C_1)-\theta[\zeta+\sum_s\pi_s(L_s-\zeta)^+/(1-\alpha)]$.
+
+*Lower bound.* Any recourse solutions $y_s$ give $V(\hat x)\ge\sum_s\pi_s(P_s-C_1)-\theta\,{\rm CVaR}_\alpha(L)$
+(Lemma 1 with ζ = empirical VaR). Candidates from several solves are combined
+by common-VaR coordination: with ζ fixed, each scenario keeps the candidate
+maximizing $P_s-\bar\lambda(L_s-\zeta)^+$ (this cannot decrease
+$-\theta\zeta+\sum\pi_s[\cdot]$), then ζ is re-optimized; the objective is
+non-decreasing and the iteration stops at a fixed point.
+
+*Upper bound.* By Proposition 3 with the first stage fixed,
+$V(\hat x)\le\sum_s\pi_sU_s(\lambda_s)$ for every $\lambda$ with
+$0\le\lambda_s\le\bar\lambda$, $\sum_s\pi_s\lambda_s=\theta$, where
+$U_s(\lambda)$ is a dual bound of $\max\{P_s-C_1-\lambda L_s\}$ (recourse only).
+$U_s$ is convex in $\lambda$, so convex combinations of solved values are
+allowed; the best combination is the LP of Proposition 3. In practice
+$\lambda_s=\bar\lambda$ on the ⌈(1−α)N⌉ largest-loss scenarios and 0 elsewhere.
+
+*Residual.* With the LP's $\lambda^*$,
+$UB-LB\le\sum_s\pi_s[U_s(\lambda^*_s)-(P^{\rm inc}_s-C_1-\lambda^*_sL^{\rm inc}_s)]$,
+since $\sum\pi_s\lambda^*_sL_s\le\theta{\rm CVaR}_\alpha(L)$. Scenarios with the
+largest absolute residual are re-optimized (start-free, longer time limit).
+
+*Paired comparison.* For policies A and B on the same scenarios the true
+sample difference lies in $[LB_A-UB_B,\ UB_A-LB_B]$. Sampling error uses
+$\phi^A_s=(P_s-C_1)-\theta{\rm VaR}_A-\bar\lambda(L_s-{\rm VaR}_A)^+$, whose mean is
+exactly the empirical objective and which is the influence-function
+representation of the CVaR estimator; the paired $t$ interval of
+$\phi^A_s-\phi^B_s$ and a paired bootstrap that recomputes VaR/CVaR are reported,
+and the combined interval adds the optimization gaps on each side.
+
+## 8g. Early termination (optional, `--early-stop`)
+
+After each stage that can change a bound (LP-rounded policy evaluated;
+Lagrangian bound), if the running gap is ≤ the target, the current best
+solution is audited and the certificate finalized as in §8e; the algorithm
+stops if the **audited** gap is ≤ the target and continues otherwise.
+Validity is unchanged: LB is an audited feasible objective and UB a valid
+bound at the moment of stopping.
+
+## 9a. Numerical validation of the final A2-LD (small instances)
+
+`validate_a2ld_small.py` → `validation_a2ld/` (one folder per case with
+`certificate_data.npz`, `lagrangian_early.npz`, `lagrangian_exact.npz`
+holding probabilities, multipliers and every subproblem bound and status;
+`summary.csv/json`). The 12 cases of §9 are reused; C12 is replaced by 7
+equal-probability scenarios because the 8-scenario case was not proven
+optimal in 1,800 s. The EF MILP is solved with HiGHS to a relative gap of
+10⁻⁶ (11 cases "Optimal"; C12 stopped at the 10⁻⁶ gap, bound 2,943.802 vs
+incumbent 2,943.800, 1,431 s); LB is compared with the EF **dual bound** and
+UB with the EF **incumbent**. A2-LD runs with its final configuration
+(LP-rounded policy, 90 s Lagrangian subproblems, ζ refinement, audit).
+"Early" = L-shaped stopped after 2 iterations (M far above Z_LP); "exact" =
+run to relative tolerance 10⁻⁷ (41–131 iterations). D_LP and D_MILP use the
+multipliers of that run's final master; D_MILP subproblems are solved to
+optimality (gap 0) and **all** of them were exact (no time limit reached), as
+were all Lagrangian subproblems inside the final A2-LD runs. No MIP start is
+used in any bound solve.
+
+| Case | S | probs | α, θ | Z* (EF) | LB | UB | Z_LP | M (early) | D_LP (early) | D_MILP (early) | D_LP − Z_LP (exact) |
+|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C01 base | 3 | unequal | 0.90, 22 | 2666.9 | 2537.4 | 2674.0 | 2923.3 | 7660.5 | 3248.1 | 3030.0 | −9e-13 |
+| C02 | 5 | unequal | 0.90, 22 | 2601.2 | 2428.6 | 2638.7 | 2929.5 | 7860.1 | 3337.3 | 3049.1 | −5e-13 |
+| C03 | 6 | equal | 0.90, 22 | 2423.4 | 2315.1 | 2456.3 | 2680.9 | 7781.9 | 3252.4 | 3034.0 | 6e-12 |
+| C04 scarce chargers | 4 | unequal | 0.90, 22 | 116.6 | 8.1 | 193.0 | 717.0 | 5851.8 | 1568.0 | 1098.5 | 5e-12 |
+| C05 scarce fleet | 4 | unequal | 0.90, 22 | 2001.3 | 1873.7 | 2018.2 | 2241.8 | 6990.0 | 2792.3 | 2561.1 | 7e-12 |
+| C06 high demand | 4 | unequal | 0.90, 22 | 3887.0 | 3718.3 | 3950.2 | 4180.6 | 9150.5 | 4875.2 | 4645.7 | −8e-12 |
+| C07 risk-neutral | 4 | unequal | 0.90, 0 | 2819.8 | 2613.6 | 2847.7 | 3080.2 | 7034.9 | 3710.1 | 3413.1 | 6e-11 |
+| C08 | 4 | unequal | 0.80, 50 | 2997.6 | 2910.6 | 3002.0 | 3153.2 | 8096.8 | 3600.7 | 3418.9 | 2e-12 |
+| C09 | 5 | unequal | 0.95, 100 | 1703.1 | 1598.0 | 1727.8 | 2029.5 | 6930.6 | 2335.2 | 2029.1 | 2e-11 |
+| C10 booking 60% | 4 | unequal | 0.90, 22 | 5071.9 | 4967.8 | 5106.7 | 5326.1 | 10277.7 | 5832.2 | 5599.2 | 1e-04 |
+| C11 scarce all | 4 | unequal | 0.90, 22 | −2504.8 | −2642.5 | −2476.4 | −1865.5 | −570.6 | −1057.7 | −1691.9 | 2e-12 |
+| C12 | 7 | equal | 0.90, 22 | 2943.8 | 2809.5 | 3022.1 | 3291.9 | 8034.6 | 3697.3 | 3399.1 | 1e-11 |
+
+All checks hold in all 12 cases (tolerance 10⁻⁶ relative):
+- $LB\le Z^*\le UB$ for the final A2-LD; certificate status `valid`;
+- $Z^*\le Z_{LP}\le M$ and $Z_{LP}\le D_{LP}(\mu)\le M$ for the early, exact
+  and final-run multipliers; $Z^*\le D_{MILP}(\mu)\le D_{LP}(\mu)$;
+- at exact convergence $|D_{LP}(\mu)-Z_{LP}|\le10^{-4}$ (relative ≤ 2·10⁻⁸)
+  and $|M-Z_{LP}|\le10^{-5}$ relative;
+- the A2-LD solution, written into the ORIGINAL extensive form, is feasible
+  there and its objective equals the audited LB; the union of the scenario
+  models' rows equals the EF rows;
+- `reconstruct_certificate.py` reproduces LB and UB from the saved data alone.
+
+What the table also shows (not a failure, but a limitation): the bound side is
+tight (UB within 0.15–2.7% of |Z*| except C04, 65.5% on a tiny objective of
+116.6), while the LP-rounded policy can be weak when the instance is very
+scarce (C04: LB 8.1 vs Z* 116.6). On the remaining cases the true gap of LB
+is 2.1–7.3% of |Z*|. The certificate is always valid; its width on small instances is
+dominated by the policy, not by the bound. In C09 the early-multiplier
+$D_{MILP}$ (2,029.1) is already below $Z_{LP}$ (2,029.5): integrality closes
+more than the nonanticipativity mispricing costs.
+
 ## 9. Numerical validation (small instances)
 
 `validate_small.py` covers 12 pilot-preset instances, written to

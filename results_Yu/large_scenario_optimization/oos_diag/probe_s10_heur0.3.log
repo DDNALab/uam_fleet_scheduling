@@ -1,0 +1,68 @@
+MIP has 4015 rows; 24299 cols; 53070 nonzeros; 5010 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+00]
+  Cost    [2e+00, 2e+02]
+  Bound   [0e+00, 0e+00] (continuous)
+  Bound   [1e+00, 4e+01] (non-continuous)
+  RHS     [1e+00, 4e+01]
+Presolving model
+4015 rows, 24299 cols, 53070 nonzeros 0s
+2089 rows, 21967 cols, 46673 nonzeros 0s
+2063 rows, 21889 cols, 46306 nonzeros 0s
+Presolve reductions: rows 2063(-1952); columns 21889(-2410); nonzeros 46306(-6764) 
+
+Solving MIP model with:
+   2063 rows
+   21889 cols (1208 binary, 2484 integer, 97 implied int., 18100 continuous, 0 domain fixed)
+   46306 nonzeros
+   Thread count: 16 available cores, 24 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            336609.224694      Large        0      0      0         0     0.5s
+         0       0         0   0.00%   -95582.704262   336609.224694    128.40%        0      0      4      3952     0.9s
+         0       0         0   0.00%   -94553.115328   336609.224694    128.09%     2181    332    413      5374     7.2s
+ L       0       0         0   0.00%   -94042.105702   -90793.391518      3.58%     7875    518    413     25453    33.3s
+       388     387         1   0.00%   -93985.275661   -90793.391518      3.52%     7443    360    464     41537    41.6s
+ L     388     282         1   0.00%   -93985.275661   -92702.110322      1.38%     6618    461    464     41963    49.7s
+       634     525         2   0.00%   -93985.275661   -92702.110322      1.38%     7160    667    550     61787    57.0s
+       840     728         3   0.00%   -93985.275661   -92702.110322      1.38%     8128    505    666     68085    62.0s
+ L     840     724         3   0.00%   -93985.275661   -92876.741994      1.19%     8780    479    666     68417    73.3s
+      1099     923         5   0.00%   -93985.275661   -92876.741994      1.19%     8933    490   1231     94093    88.1s
+ L    1106     962         8   0.00%   -93985.275661   -92956.741994      1.11%     9058    498   1315    108058   111.1s
+      1420    1273         9   0.00%   -93985.275661   -92956.741994      1.11%     8919    511   1758    177690   142.4s
+      1421    1273        10   0.00%   -93985.275661   -92956.741994      1.11%     9098    525   1758    186478   150.0s
+      1421    1273        10   0.00%   -93985.275661   -92956.741994      1.11%     9098    525   1758    186478   150.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      -92956.7419938
+  Dual bound        -93985.275661
+  Gap               1.11% (tolerance: 0.01%)
+  P-D integral      35.08
+  Solution status   feasible
+                    -92956.7419938 (objective)
+                    3.62132546172e-12 (integrality violation)
+  Timing            150.03
+                    6.98 (Presolve)
+                        MIP    time [calls] = 0.24 [1]
+                        subMIP time [calls] = 6.74 [58]
+                    143.01 (Solve)
+                        MIP    time [calls] = 52.72 [1]
+                        subMIP time [calls] = 90.29 [54]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [58]
+  Max sub-MIP depth 6
+  Nodes             1421
+  Repair LPs        0
+  LP iterations     186478
+                    0 (strong br.)
+                    8151 (separation)
+                    125872 (heuristics)

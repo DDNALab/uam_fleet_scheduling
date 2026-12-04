@@ -1,0 +1,61 @@
+﻿[OOS] 500 scenarios (oos seed 1000060), fingerprint df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+[OOS S50] lam0           500 solves (484 time-limited)  3780 s  LB 83224.1  UB n/a
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+[OOS S50] lammax         100 solves ( 91 time-limited)  1266 s  LB 84163.6  UB 85101.9 (gap 938.3)
+[OOS S50] zeta_fixed     100 solves ( 99 time-limited)  1558 s  LB 84193.4  UB 85101.9 (gap 908.4)
+[OOS S50] reopt1          40 solves ( 29 time-limited)  2634 s  LB 84311.4  UB 85073.5 (gap 762.1)
+[OOS S50] reopt2          40 solves ( 21 time-limited)  4035 s  LB 84377.6  UB 85039.5 (gap 662.0)
+[OOS S50] final LB 84377.6  UB 85039.5  (gap 662.0 = 0.78%)
+[OOS S100] lam0           500 solves (479 time-limited)  3783 s  LB 83977.0  UB n/a
+[OOS S100] lammax         100 solves ( 89 time-limited)  1203 s  LB 84313.1  UB 85174.3 (gap 861.2)
+[OOS S100] zeta_fixed     100 solves ( 95 time-limited)  1523 s  LB 84337.5  UB 85174.3 (gap 836.8)
+[OOS S100] reopt1          40 solves ( 32 time-limited)  2601 s  LB 84431.3  UB 85148.9 (gap 717.5)
+[OOS S100] reopt2          40 solves ( 31 time-limited)  3060 s  LB 84478.2  UB 85122.7 (gap 644.5)
+[OOS S100] final LB 84478.2  UB 85122.7  (gap 644.5 = 0.76%)
+[OOS S200] lam0           500 solves (492 time-limited)  3774 s  LB 83110.5  UB n/a
+[OOS S200] lammax         100 solves ( 98 time-limited)  1360 s  LB 84171.1  UB 85255.7 (gap 1084.6)
+[OOS S200] zeta_fixed     100 solves ( 95 time-limited)  1342 s  LB 84257.0  UB 85255.7 (gap 998.6)
+[OOS S200] reopt1          40 solves ( 33 time-limited)  1830 s  LB 84453.3  UB 85232.3 (gap 778.9)
+[OOS S200] reopt2          40 solves ( 35 time-limited)  3601 s  LB 84511.3  UB 85211.5 (gap 700.2)
+[OOS S200] final LB 84511.3  UB 85211.5  (gap 700.2 = 0.83%)

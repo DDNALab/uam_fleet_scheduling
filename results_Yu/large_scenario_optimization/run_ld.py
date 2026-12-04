@@ -49,8 +49,30 @@ def parse(argv=None):
     p.add_argument("--target-gap", type=float, default=0.05)
     p.add_argument("--no-consensus-candidate", action="store_true",
                    help="skip evaluating the mean of the Lagrangian subproblem plans as a candidate")
+    p.add_argument("--early-stop", action="store_true",
+                   help="audit and stop as soon as the certified gap meets --target-gap")
+    p.add_argument("--lp-lagrangian", action="store_true",
+                   help="also evaluate the Lagrangian bound with LP subproblems (validation)")
     p.add_argument("--force", action="store_true")
     return p.parse_args(argv)
+
+
+def save_certificate_data(out, cdata):
+    """certificate_data.npz: multipliers, probabilities, subproblem bounds and the
+    audited per-scenario objective terms, so that LB and UB can be recomputed
+    without the solver (see reconstruct_certificate.py)."""
+    if not cdata:
+        return
+    arrays, scalars = {}, {}
+    for k, v in cdata.items():
+        if isinstance(v, np.ndarray):
+            arrays[k] = v
+        elif isinstance(v, list):
+            arrays[k] = np.array(v)
+        else:
+            scalars[k] = v
+    np.savez_compressed(out / "certificate_data.npz", **arrays)
+    (out / "certificate_data.json").write_text(json.dumps(jsonable(scalars), indent=1))
 
 
 def main(argv=None):
@@ -86,23 +108,27 @@ def main(argv=None):
                ls_radius=args.ls_radius, ls_tol=args.ls_tol, ls_max_iter=args.ls_max_iter, ls_time=args.ls_time,
                ls_full_every=args.ls_full_every, ls_prune_every=args.ls_prune_every,
                budget=args.budget, target_gap=args.target_gap, reserve=30.0, t0=t0,
-               consensus_candidate=not args.no_consensus_candidate)
+               consensus_candidate=not args.no_consensus_candidate, early_stop=args.early_stop,
+               lp_lagrangian=args.lp_lagrangian)
     record = run_a2ld(mi, cfg, log=lambda m: print(m, flush=True))
     end_to_end = time.perf_counter() - t0
 
     values = record.pop("best_values", {})
     np.savez_compressed(out / "solution.npz", **{str(s): np.asarray(v) for s, v in values.items()})
+    save_certificate_data(out, record.pop("certificate_data", None))
     cert = record["certificate"]
     record["instance"] = scenario_info
     record["argv"] = sys.argv
     record["timings"]["end_to_end_seconds"] = end_to_end
-    record["target_met"] = bool(cert["rel_gap"] is not None and cert["rel_gap"] <= args.target_gap
+    record["target_met"] = bool(cert["status"] == "valid" and cert["rel_gap"] is not None
+                                and cert["rel_gap"] <= args.target_gap
                                 and end_to_end <= args.budget and record.get("audit", {}).get("feasible"))
     record["extensive_form_built"] = False
     (out / "result.json").write_text(json.dumps(jsonable(record), indent=1))
     (out / "certificate.json").write_text(json.dumps(jsonable({
         "lb": cert["lb"], "ub": cert["ub"], "abs_gap": cert["abs_gap"], "rel_gap": cert["rel_gap"],
-        "lb_source": cert["lb_source"], "ub_source": cert["ub_source"],
+        "lb_source": cert["lb_source"], "ub_source": cert["ub_source"], "status": cert["status"],
+        "early_stop": record.get("early_stop"),
         "audit_feasible": record.get("audit", {}).get("feasible"),
         "end_to_end_seconds": end_to_end, "target_met": record["target_met"],
         "ub_lshaped_lp": record.get("lshaped", {}).get("bound"),

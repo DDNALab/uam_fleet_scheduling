@@ -1,0 +1,65 @@
+MIP has 4178 rows; 29654 cols; 63787 nonzeros; 5093 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 4e+00]
+  Cost    [2e+00, 2e+02]
+  Bound   [0e+00, 0e+00] (continuous)
+  Bound   [1e+00, 4e+01] (non-continuous)
+  RHS     [1e+00, 4e+01]
+Presolving model
+4178 rows, 29654 cols, 63787 nonzeros 0s
+2225 rows, 27252 cols, 57009 nonzeros 0s
+Presolve reductions: rows 2225(-1953); columns 27252(-2402); nonzeros 57009(-6778) 
+
+Solving MIP model with:
+   2225 rows
+   27252 cols (1146 binary, 2637 integer, 97 implied int., 23372 continuous, 0 domain fixed)
+   57009 nonzeros
+   Thread count: 16 available cores, 24 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            363340.417978      Large        0      0      0         0     0.6s
+         0       0         0   0.00%   -99538.258772   363340.417978    127.40%        0      0      5      3544     1.0s
+         0       0         0   0.00%   -97268.719111   363340.417978    126.77%     2379    348    311      4401     8.9s
+ L       0       0         0   0.00%   -95609.986252   -91706.067998      4.26%     6523    494    311      7230    21.7s
+ L       0       0         0   0.00%   -95609.986252   -93456.338754      2.30%     6249    497    311     14479    31.3s
+ L       0       0         0   0.00%   -95596.70235    -94652.223351      1.00%     4244    429    311     20254    41.4s
+ L     178     114         0   0.00%   -95596.70235    -94992.592527      0.64%     4642    563    632     32488    61.1s
+       350     239         4   0.00%   -95596.70235    -94992.592527      0.64%     5025    587   1027     51761    66.7s
+       463     342        14   0.00%   -95596.646877   -94992.592527      0.64%     5888    476   1515     55778    86.0s
+       606     391        35   0.00%   -95596.646877   -94992.592527      0.64%     5959    496   1998     74597   106.8s
+       692     453        53   0.00%   -95596.646877   -94992.592527      0.64%     6043    449   2238     95666   129.1s
+       697     502        56   0.00%   -95596.646877   -94992.592527      0.64%     6102    457   2298    130332   150.1s
+       697     502        56   0.00%   -95596.646877   -94992.592527      0.64%     6102    457   2298    130332   150.1s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      -94992.5925274
+  Dual bound        -95596.6468774
+  Gap               0.636% (tolerance: 0.01%)
+  P-D integral      23.15
+  Solution status   feasible
+                    -94992.5925274 (objective)
+  Timing            150.05
+                    8.20 (Presolve)
+                        MIP    time [calls] = 0.26 [1]
+                        subMIP time [calls] = 7.94 [57]
+                    141.80 (Solve)
+                        MIP    time [calls] = 36.28 [1]
+                        subMIP time [calls] = 105.52 [55]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [57]
+  Max sub-MIP depth 6
+  Nodes             697
+  Repair LPs        0
+  LP iterations     130332
+                    0 (strong br.)
+                    5341 (separation)
+                    95727 (heuristics)

@@ -280,9 +280,12 @@ def lshaped_lp(pool, ids, probs, block, loss_max, z0, cfg, log, deadline):
             z, pred = full["z"], full["value"]
     # multipliers at the final (unrestricted) master optimum
     final = master.solve()
+    if "value" not in final:
+        raise RuntimeError("L-shaped final master: %s" % final["status"])
     ub = min(ub, final["value"])
     g, weight = master.aggregated_gradients(final["row_dual"], probs)
-    return {"bound": ub, "lp_value": best_val, "z_best": best_z, "z_master": final["z"],
+    return {"bound": ub, "master_final_value": final["value"], "lp_value": best_val,
+            "z_best": best_z, "z_master": final["z"],
             "gradients": g, "dual_weight_ratio": weight, "iterations": len(history),
             "history": history, "lp_seconds": lp_seconds, "master_seconds": master_seconds,
             "seconds": _now() - t_start,
@@ -381,31 +384,103 @@ def run_a2ld(model_input, cfg, log=print):
         consider("LP-rounded", policy_lp)
         timings["recourse_seconds"] = candidates[-1]["seconds"]
 
-        # ---- 3. Lagrangian MILP subproblems with LP multipliers ------------
+        # data needed to reconstruct the certificate independently
         mu, residual = zero_mean(ls["gradients"], probs, ids)
         box = np.append(ls["ub_finite"][:P - 1], loss_max)
-        t = _now()
-        tasks = []
-        for s in ids:
-            start = np.array(best["rec"][s]["values"], dtype=float)
-            tasks.append((s, dict(mode="lagrange", mu=mu[s], zeta_bounds=(0.0, loss_max),
-                                  time_limit=cfg["t_lag"], gap=cfg["gap_lag"], start=start)))
-        lag = pool.run(tasks)
-        timings["lagrangian_seconds"] = _now() - t
-        ok = all(lag[s].get("bound") is not None and math.isfinite(lag[s]["bound"]) for s in ids)
-        if ok:
-            ub_lag, corr = lagrangian_bound(lag, probs, mu, box)
-            record["ub_lagrangian"] = ub_lag
-            record["lagrangian_residual_correction"] = corr
-            cert.update(ub=ub_lag, source="Lagrangian bound (LP multipliers, MILP subproblems)")
-            log("[LD] Lagrangian bound %.1f (correction %.2g) -> gap %s" % (ub_lag, corr, cert.gap()))
-        record["lagrangian_solves"] = {str(s): {k: lag[s].get(k) for k in
-                                                ("status", "objective", "bound", "gap", "seconds", "nodes")}
-                                       for s in ids}
+        cdata = {"ids": [str(s) for s in ids], "probabilities": np.array([probs[s] for s in ids]),
+                 "coupling_names": list(block["names"][:P]), "box": box,
+                 "mu": np.array([mu[s] for s in ids]), "zero_mean_residual": residual,
+                 "lshaped_bound": ls["bound"], "lshaped_master_final_value": ls["master_final_value"],
+                 "lshaped_best_lp_value": ls["lp_value"]}
+        record["certificate_data"] = cdata
+        record["lshaped"]["master_final_value"] = ls["master_final_value"]
+
+        def audit_and_finalize(stage):
+            """Audit the best assembled solution; LB := its recomputed objective."""
+            t = _now()
+            var = best["parts"]["var"]
+            items = {s: {"x": best["rec"][s]["values"], "policy": best["policy"], "zeta": var,
+                         "rho": max(best["rec"][s]["loss"] - var, 0.0)} for s in ids}
+            audit = pool.audit_assembled(items)
+            timings["audit_seconds"] = timings.get("audit_seconds", 0.0) + _now() - t
+            profits = [audit[s]["profit_minus_c1"] for s in ids]
+            losses = [audit[s]["loss"] for s in ids]
+            lb_audit, parts_a = lower_bound(profits, losses, [probs[s] for s in ids], alpha, theta)
+            feasible = all(a["feasible"] for a in audit.values())
+            record["audit"] = {"stage": stage, "feasible": feasible,
+                               "worst_row_violation": max(a["worst_row_violation"] for a in audit.values()),
+                               "infeasible_scenarios": [str(s) for s, a in audit.items() if not a["feasible"]][:20],
+                               "objective_recomputed": lb_audit, **{"audited_" + k: v for k, v in parts_a.items()},
+                               "objective_difference": lb_audit - best_lb(best, probs, alpha, theta)}
+            cdata.update({"audited_profit_minus_c1": np.array(profits), "audited_loss": np.array(losses),
+                          "audited_objective": lb_audit})
+            status = cert.finalize(lb_audit, feasible)
+            log("[LD] audit after %s: feasible %s, objective %.1f -> certificate %s, gap %s"
+                % (stage, feasible, lb_audit, status, cert.gap_checked()))
+            return status
+
+        def early_stop(stage):
+            """Optional rule: stop as soon as the AUDITED certificate meets the target gap."""
+            if not cfg.get("early_stop"):
+                return False
+            gap = cert.gap()
+            if gap is None or gap > cfg.get("target_gap", 0.05):
+                return False
+            status = audit_and_finalize(stage)
+            gap = cert.gap_checked()
+            if status == "valid" and gap is not None and gap <= cfg.get("target_gap", 0.05):
+                record["early_stop"] = {"stage": stage, "time": _now() - t0, "gap": gap}
+                log("[LD] early termination after %s: audited gap %.4f" % (stage, gap))
+                return True
+            return False
+
+        stopped = early_stop("LP-rounded candidate")
+
+        # ---- 3. Lagrangian MILP subproblems with LP multipliers ------------
+        plans = {}
+        if not stopped:
+            t = _now()
+            # No MIP start: HiGHS 1.16 can return an invalid dual bound with one.
+            tasks = [(s, dict(mode="lagrange", mu=mu[s], zeta_bounds=(0.0, loss_max),
+                              time_limit=cfg["t_lag"], gap=cfg["gap_lag"])) for s in ids]
+            lag = pool.run(tasks)
+            timings["lagrangian_seconds"] = _now() - t
+            check = check_subproblem_bounds(lag, ids)
+            record["lagrangian_subproblem_check"] = check
+            if check["valid"]:
+                ub_lag, corr = lagrangian_bound(lag, probs, mu, box)
+                record["ub_lagrangian"] = ub_lag
+                record["lagrangian_residual_correction"] = corr
+                cert.update(ub=ub_lag, source="Lagrangian bound (LP multipliers, MILP subproblems)")
+                log("[LD] Lagrangian bound %.1f (correction %.2g; %d exact, %d time-limited) -> gap %s"
+                    % (ub_lag, corr, check["exact"], check["time_limited"], cert.gap()))
+            else:
+                log("[LD] Lagrangian bound REJECTED: %s" % check["issues"][:3])
+            record["lagrangian_solves"] = {str(s): {k: lag[s].get(k) for k in
+                                                    ("status", "objective", "bound", "gap", "seconds", "nodes")}
+                                           for s in ids}
+            cdata.update({"lagrangian_subproblem_bound": np.array([_num(lag[s].get("bound")) for s in ids]),
+                          "lagrangian_subproblem_objective": np.array([_num(lag[s].get("objective")) for s in ids]),
+                          "lagrangian_subproblem_status": [str(lag[s].get("status")) for s in ids],
+                          "ub_lagrangian": record.get("ub_lagrangian")})
+            plans = {s: lag[s]["first_stage"] for s in ids if lag[s].get("first_stage")}
+
+            if cfg.get("lp_lagrangian"):
+                # D_LP(mu): same multipliers, integrality relaxed (validation only).
+                t = _now()
+                lagl = pool.run([(s, dict(mode="lagrange", mu=mu[s], zeta_bounds=(0.0, loss_max),
+                                          time_limit=cfg["t_lag"], gap=cfg["gap_lag"], relax=True)) for s in ids])
+                okl = all(lagl[s].get("status") == "Optimal" for s in ids)
+                d_lp = lagrangian_bound(lagl, probs, mu, box) if okl else (None, None)
+                record["lagrangian_lp"] = {"bound": d_lp[0], "correction": d_lp[1], "all_optimal": okl,
+                                           "seconds": _now() - t}
+                cdata["lagrangian_lp_subproblem_bound"] = np.array([_num(lagl[s].get("bound")) for s in ids])
+                cdata["lagrangian_lp_bound"] = d_lp[0]
+            stopped = early_stop("Lagrangian bound")
 
         # ---- 4. candidate: consensus of the Lagrangian subproblem plans ----
-        plans = {s: lag[s]["first_stage"] for s in ids if lag[s].get("first_stage")}
-        if plans and cfg.get("consensus_candidate", True) and _now() < deadline_total - 2 * cfg["t_rec"]:
+        if not stopped and plans and cfg.get("consensus_candidate", True) \
+                and _now() < deadline_total - 2 * cfg["t_rec"]:
             cons = consensus_policy(plans, {s: probs[s] for s in plans}, rule="mean")
             policy_c, rep_c = _quiet(repair_first_stage, model_input,
                                      dict(cons, **{p: 0.0 for p in local_protection(block, P)}))
@@ -418,7 +493,7 @@ def run_a2ld(model_input, cfg, log=print):
         # ---- 5. zeta refinement of the best candidate -----------------------
         refinements = []
         t = _now()
-        for _ in range(cfg.get("refine_steps", 1) if cfg.get("t_refine") else 0):
+        for _ in range(cfg.get("refine_steps", 1) if cfg.get("t_refine") and not stopped else 0):
             if _now() > deadline_total - 2 * cfg["t_refine"]:
                 break
             lb2, parts2, rec2, switched = refine_zeta(pool, ids, probs, best["policy"], best["rec"], best["parts"],
@@ -433,20 +508,9 @@ def run_a2ld(model_input, cfg, log=print):
         timings["zeta_refinement_seconds"] = _now() - t
         record["zeta_refinement"] = refinements
 
-        # ---- 6. audit --------------------------------------------------------
-        t = _now()
-        var = best["parts"]["var"]
-        items = {s: {"x": best["rec"][s]["values"], "policy": best["policy"], "zeta": var,
-                     "rho": max(best["rec"][s]["loss"] - var, 0.0)} for s in ids}
-        audit = pool.audit_assembled(items)
-        timings["audit_seconds"] = _now() - t
-        lb_audit, _ = lower_bound([audit[s]["profit_minus_c1"] for s in ids], [audit[s]["loss"] for s in ids],
-                                  [probs[s] for s in ids], alpha, theta)
-        record["audit"] = {"feasible": all(a["feasible"] for a in audit.values()),
-                           "worst_row_violation": max(a["worst_row_violation"] for a in audit.values()),
-                           "infeasible_scenarios": [str(s) for s, a in audit.items() if not a["feasible"]][:20],
-                           "objective_recomputed": lb_audit,
-                           "objective_difference": lb_audit - best_lb(best, probs, alpha, theta)}
+        # ---- 6. audit; the audited objective is the final lower bound ---------
+        if not stopped:
+            audit_and_finalize("complete algorithm")
         record["best_policy"] = best["policy"]
         record["best_policy_source"] = best["name"]
         record["best_solution"] = {
@@ -468,6 +532,33 @@ def run_a2ld(model_input, cfg, log=print):
 
 def local_protection(block, P):
     return block["names"][P:]
+
+
+def _num(v):
+    return float(v) if v is not None else math.nan
+
+
+def check_subproblem_bounds(results, ids, tol=1e-6):
+    """
+    Safeguard for the Lagrangian bound: every subproblem must return a finite
+    dual bound, and that bound (maximization) may not lie below the subproblem's
+    own incumbent.  Exact optima (status Optimal) are distinguished from
+    time-limited solves, whose dual bound is valid but not tight.
+    """
+    issues, exact, limited = [], 0, 0
+    for s in ids:
+        r = results[s]
+        b, o = r.get("bound"), r.get("objective")
+        if r.get("error") or b is None or not math.isfinite(b):
+            issues.append((str(s), "no finite dual bound: %s" % (r.get("error") or r.get("status"))))
+            continue
+        if o is not None and b < o - tol * max(1.0, abs(o)):
+            issues.append((str(s), "dual bound %.6g below incumbent %.6g" % (b, o)))
+        if r.get("status") == "Optimal":
+            exact += 1
+        else:
+            limited += 1
+    return {"valid": not issues, "issues": issues, "exact": exact, "time_limited": limited}
 
 
 def zero_mean(gradients, probs, ids):

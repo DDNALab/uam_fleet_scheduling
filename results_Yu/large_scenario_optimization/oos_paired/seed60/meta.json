@@ -1,0 +1,31 @@
+{
+ "seed": 60,
+ "oos_seed": 1000060,
+ "scenarios": 500,
+ "alpha": 0.9,
+ "theta": 22.0,
+ "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+ "args": {
+  "runs": [
+   "LD_final/seed60_S50",
+   "LD_final/seed60_S100",
+   "LD/S200"
+  ],
+  "labels": [
+   "S50",
+   "S100",
+   "S200"
+  ],
+  "out": "oos_paired/seed60",
+  "seed": 60,
+  "scenarios": 500,
+  "workers": 20,
+  "t_solve": 150.0,
+  "gap": 0.001,
+  "heuristic_effort": 0.3,
+  "tail_candidates": 100,
+  "t_reopt": 600.0,
+  "reopt_count": 40,
+  "reopt_rounds": 3
+ }
+}

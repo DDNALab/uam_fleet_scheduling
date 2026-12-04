@@ -109,6 +109,15 @@ class ScenarioModel:
         self.zeta_col = self.index[data["zeta"].name]
         self.rho_col = self.index[data["variables"]["rho"][sid].name]
         self.loss_col = self.index[data["variables"]["loss"][sid].name]
+        # service statistics (reporting only)
+        self.unserved_booked_cols = np.array(
+            [self.index[v.name] for v in data["variables"]["unserved_booked"][sid].values() if v.name in self.index],
+            dtype=np.int64)
+        self.unserved_ondemand_cols = np.array(
+            [self.index[v.name] for v in data["variables"]["unserved_ondemand"][sid].values() if v.name in self.index],
+            dtype=np.int64)
+        self.booked_total = float(sum(scen["booked"].values()))
+        self.ondemand_total = float(sum(scen["ondemand"].values()))
 
         h = highspy.Highs()
         h.setOptionValue("output_flag", False)
@@ -237,7 +246,7 @@ class ScenarioModel:
 
     def solve(self, mode, policy=None, zeta=None, mu=None, zeta_bounds=None, lam=None,
               time_limit=60.0, gap=1e-4, start=None, return_values=False, log_path=None, point=None,
-              relax=False):
+              relax=False, heuristic_effort=None):
         """
         Solve in one of the modes described in the module docstring.
 
@@ -288,6 +297,8 @@ class ScenarioModel:
 
             h.setOptionValue("time_limit", float(time_limit))
             h.setOptionValue("mip_rel_gap", float(gap))
+            if heuristic_effort is not None:   # reset to the HiGHS default in 'finally'
+                h.setOptionValue("mip_heuristic_effort", float(heuristic_effort))
             # MIP starts only where the dual bound is NOT used for certification.
             # HiGHS 1.16 can map a user solution into the presolved space with a
             # wrong objective ("feasible in the reduced space" with a different
@@ -337,6 +348,9 @@ class ScenarioModel:
                     f, profit, loss, zeta_v, rho_v = self.objective_parts(x)
                     out.update({"f": f, "profit_minus_c1": profit, "loss": loss,
                                 "zeta": zeta_v, "rho": rho_v,
+                                "unserved_booked": float(x[self.unserved_booked_cols].sum()),
+                                "unserved_ondemand": float(x[self.unserved_ondemand_cols].sum()),
+                                "booked_total": self.booked_total, "ondemand_total": self.ondemand_total,
                                 "first_stage": {nm: float(round(x[i])) for nm, i in
                                                 zip(self.first_stage, self.first_cols)},
                                 "protection": {nm: float(x[self.index[nm]]) for nm in self.protection}})
@@ -344,6 +358,8 @@ class ScenarioModel:
                         out["values"] = x
             return out
         finally:
+            if heuristic_effort is not None:
+                h.setOptionValue("mip_heuristic_effort", 0.05)
             if changed_penalty:
                 h.changeColCost(self.rho_col, -self.cost_max[self.rho_col])
                 h.changeColCost(self.zeta_col, -self.cost_max[self.zeta_col])

@@ -1,0 +1,6 @@
+﻿S50    obj 84377.6 [83440.4, 85247.3]  LB 84377.6 UB 85039.5 (opt gap 662.0 = 0.78%)  profit 87618.2  booked 1.0000  on-demand 0.9763  E[loss] 28.59  VaR 80.0  CVaR 147.30
+S100   obj 84478.2 [83533.9, 85343.6]  LB 84478.2 UB 85122.7 (opt gap 644.5 = 0.76%)  profit 87725.9  booked 1.0000  on-demand 0.9762  E[loss] 28.78  VaR 83.0  CVaR 147.62
+S200   obj 84511.3 [83569.3, 85375.9]  LB 84511.3 UB 85211.5 (opt gap 700.2 = 0.83%)  profit 87748.8  booked 1.0000  on-demand 0.9764  E[loss] 28.57  VaR 80.0  CVaR 147.16
+S50 - S100   diff -100.7  t-CI [-137.8, -63.5]  boot [-133.4, -61.9]  opt-interval [-745.1, 561.3]  combined [-782.3, 600.0]  {'0.005': 'inconclusive', '0.01': 'practically equivalent'}
+S50 - S200   diff -133.7  t-CI [-168.0, -99.4]  boot [-166.3, -98.8]  opt-interval [-833.9, 528.3]  combined [-868.2, 563.2]  {'0.005': 'inconclusive', '0.01': 'inconclusive'}
+S100 - S200  diff -33.0  t-CI [-70.9, 4.8]  boot [-69.5, 0.5]  opt-interval [-733.2, 611.4]  combined [-771.1, 649.3]  {'0.005': 'inconclusive', '0.01': 'practically equivalent'}

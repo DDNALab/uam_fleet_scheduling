@@ -1,0 +1,14 @@
+{
+ "lb": 2910.5989142220988,
+ "ub": 3002.0031469527394,
+ "rel_gap": 0.03140392593565911,
+ "status": "valid",
+ "lb_source": "audited assembled solution (policy LP-rounded)",
+ "ub_source": "Lagrangian bound (LP multipliers, MILP subproblems)",
+ "ub_lshaped_lp": 3153.5215076591817,
+ "ub_lagrangian": 3002.0031469527394,
+ "theta_alpha": {
+  "theta": 50.0,
+  "alpha": 0.8
+ }
+}

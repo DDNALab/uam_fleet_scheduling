@@ -1,0 +1,84 @@
+{
+ "run": "LD_final/seed60_S50",
+ "label": "S50",
+ "policy_source": "LP-rounded",
+ "in_sample_lb": 80522.95801020872,
+ "in_sample_ub": 82962.85267326256,
+ "training_scenarios": 50,
+ "lb": 84377.57240198151,
+ "ub": 85039.54864814089,
+ "abs_gap": 661.9762461593782,
+ "rel_gap": 0.00784540521035223,
+ "metric_objective": 84377.57240198151,
+ "metric_expected_profit_minus_c1": 87618.17240199633,
+ "metric_var": 80.0,
+ "metric_cvar": 147.30000000067372,
+ "metric_theta_cvar": 3240.600000014822,
+ "metric_expected_loss": 28.59400000001979,
+ "metric_booked_service_rate": 0.9999675,
+ "metric_ondemand_service_rate": 0.9763475326586528,
+ "metric_expected_unserved_booked": 0.02599999999999774,
+ "metric_expected_unserved_ondemand": 28.542000000019794,
+ "passes": [
+  {
+   "pass": "lam0",
+   "solves": 500,
+   "time_limited": 484,
+   "seconds": 3780.0278628000233,
+   "lb": 83224.14419538577,
+   "ub": null,
+   "abs_gap": null
+  },
+  {
+   "pass": "lammax",
+   "solves": 100,
+   "time_limited": 91,
+   "seconds": 1266.1397067999933,
+   "lb": 84163.56392372322,
+   "ub": 85101.87578116627,
+   "abs_gap": 938.3118574430409
+  },
+  {
+   "pass": "zeta_fixed",
+   "solves": 100,
+   "time_limited": 99,
+   "seconds": 1557.6305240000074,
+   "lb": 84193.44902326325,
+   "ub": 85101.87578116627,
+   "abs_gap": 908.4267579030129
+  },
+  {
+   "pass": "reopt1",
+   "solves": 40,
+   "time_limited": 29,
+   "seconds": 2633.835123500001,
+   "lb": 84311.42137130145,
+   "ub": 85073.48850422417,
+   "abs_gap": 762.0671329227189
+  },
+  {
+   "pass": "reopt2",
+   "solves": 40,
+   "time_limited": 21,
+   "seconds": 4034.9452564000094,
+   "lb": 84377.57240198151,
+   "ub": 85039.54864814089,
+   "abs_gap": 661.9762461593782
+  }
+ ],
+ "bound_issues": [],
+ "tail_lambda_mass": 0.10000000000000007,
+ "residual_quantiles": [
+  659.7797355536313,
+  1197.786011935558,
+  1378.0181461125082,
+  1441.6764282963559
+ ],
+ "chosen_sources": {
+  "reopt1": 40,
+  "lam0": 333,
+  "zeta_fixed": 34,
+  "reopt2": 40,
+  "lammax": 53
+ }
+}

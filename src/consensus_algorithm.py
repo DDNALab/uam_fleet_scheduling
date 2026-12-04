@@ -76,9 +76,32 @@ class Certificate:
             return None  # relative gap undefined; the absolute gap is reported
         return (self.ub - self.lb) / self.lb
 
+    def finalize(self, lb_audited, audit_feasible, tol=1e-6):
+        """
+        Final certificate (used by A2-LD): the lower bound is the objective
+        RECOMPUTED from the audited assembled solution, never a value reported
+        by a solver.  Without a feasible audit there is no lower bound.  If the
+        bounds cross (LB > UB beyond tolerance) the certificate is rejected:
+        status 'inconsistent', no relative gap.
+        """
+        prior = self.lb_source
+        if not audit_feasible or lb_audited is None or not math.isfinite(lb_audited):
+            self.lb, self.lb_source, self.status = -math.inf, "no audited feasible solution", "no_feasible_solution"
+        else:
+            self.lb, self.lb_source = float(lb_audited), "audited assembled solution (%s)" % prior
+            scale = max(1.0, abs(self.ub)) if math.isfinite(self.ub) else 1.0
+            self.status = "inconsistent" if self.lb > self.ub + tol * scale else "valid"
+        self.history.append({"time": _now() - self.t0, "lb": self.lb, "ub": self.ub,
+                             "rel_gap": self.gap(), "event": "final audited certificate: " + self.status})
+        return self.status
+
+    def gap_checked(self):
+        return None if getattr(self, "status", "valid") != "valid" else self.gap()
+
     def summary(self):
         return {"lb": self.lb, "ub": self.ub, "abs_gap": self.ub - self.lb,
-                "rel_gap": self.gap(), "lb_source": self.lb_source, "ub_source": self.ub_source,
+                "status": getattr(self, "status", "not_finalized"),
+                "rel_gap": self.gap_checked(), "lb_source": self.lb_source, "ub_source": self.ub_source,
                 "time_to_gap": {"%g" % k: v for k, v in self.first_time.items()},
                 "history": self.history}
 
