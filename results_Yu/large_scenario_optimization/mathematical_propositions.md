@@ -466,14 +466,25 @@ non-decreasing and the iteration stops at a fixed point.
 $V(\hat x)\le\sum_s\pi_sU_s(\lambda_s)$ for every $\lambda$ with
 $0\le\lambda_s\le\bar\lambda$, $\sum_s\pi_s\lambda_s=\theta$, where
 $U_s(\lambda)$ is a dual bound of $\max\{P_s-C_1-\lambda L_s\}$ (recourse only).
-$U_s$ is convex in $\lambda$, so convex combinations of solved values are
-allowed; the best combination is the LP of Proposition 3. In practice
+Convex combinations of solved values are allowed because the *exact* penalized
+value function $\Phi_s(\lambda)=\max_y\{P_s-C_1-\lambda L_s\}$ is convex in
+$\lambda$ (a pointwise maximum of affine functions): for
+$\lambda=\sum_kt_k\lambda_k$, $\Phi_s(\lambda)\le\sum_kt_k\Phi_s(\lambda_k)\le\sum_kt_kU_s(\lambda_k)$.
+(The solver bounds $U_s(\cdot)$ themselves need not be convex.) The best
+combination is the LP of Proposition 3. In practice
 $\lambda_s=\bar\lambda$ on the ⌈(1−α)N⌉ largest-loss scenarios and 0 elsewhere.
 
-*Residual.* With the LP's $\lambda^*$,
-$UB-LB\le\sum_s\pi_s[U_s(\lambda^*_s)-(P^{\rm inc}_s-C_1-\lambda^*_sL^{\rm inc}_s)]$,
-since $\sum\pi_s\lambda^*_sL_s\le\theta{\rm CVaR}_\alpha(L)$. Scenarios with the
-largest absolute residual are re-optimized (start-free, longer time limit).
+*Residual (corrected).* With the LP's $\lambda^*$ and the incumbent recourse
+values $(P^{\rm inc}_s,L^{\rm inc}_s)$, the gap decomposes exactly as
+$$UB-LB=\sum_s\pi_s\big[U_s(\lambda^*_s)-(P^{\rm inc}_s-C_1-\lambda^*_sL^{\rm inc}_s)\big]
++\Big(\theta\,{\rm CVaR}_\alpha(L^{\rm inc})-\sum_s\pi_s\lambda^*_sL^{\rm inc}_s\Big).$$
+Because $\sum_s\pi_s\lambda_sL_s\le\theta\,{\rm CVaR}_\alpha(L)$ for every
+$0\le\lambda_s\le\bar\lambda$ with $\sum_s\pi_s\lambda_s=\theta$, the second term is
+nonnegative, so the scenario residual sum is a **lower** bound on $UB-LB$, not an
+upper bound (an earlier version of this note stated the reversed inequality).
+The second term vanishes when $\lambda^*$ is a maximizer of the CVaR dual at the
+incumbent losses. Scenarios with the largest absolute residual are re-optimized
+(start-free, longer time limit).
 
 *Paired comparison.* For policies A and B on the same scenarios the true
 sample difference lies in $[LB_A-UB_B,\ UB_A-LB_B]$. Sampling error uses

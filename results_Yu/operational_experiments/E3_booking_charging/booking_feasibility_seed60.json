@@ -1,0 +1,290 @@
+[
+ {
+  "phi": 0.0,
+  "m": 20,
+  "booked_total": 0,
+  "expected_ondemand": 1999.9999999999982,
+  "cut_ok": null,
+  "exact_ok": null,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {},
+  "note": "no booked demand (phi = 0): booked rate N/A"
+ },
+ {
+  "phi": 0.0,
+  "m": 25,
+  "booked_total": 0,
+  "expected_ondemand": 1999.9999999999982,
+  "cut_ok": null,
+  "exact_ok": null,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {},
+  "note": "no booked demand (phi = 0): booked rate N/A"
+ },
+ {
+  "phi": 0.0,
+  "m": 35,
+  "booked_total": 0,
+  "expected_ondemand": 1999.9999999999982,
+  "cut_ok": null,
+  "exact_ok": null,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {},
+  "note": "no booked demand (phi = 0): booked rate N/A"
+ },
+ {
+  "phi": 0.0,
+  "m": 45,
+  "booked_total": 0,
+  "expected_ondemand": 1999.9999999999982,
+  "cut_ok": null,
+  "exact_ok": null,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {},
+  "note": "no booked demand (phi = 0): booked rate N/A"
+ },
+ {
+  "phi": 0.2,
+  "m": 20,
+  "booked_total": 400,
+  "expected_ondemand": 1599.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 418
+  },
+  "note": null
+ },
+ {
+  "phi": 0.2,
+  "m": 25,
+  "booked_total": 400,
+  "expected_ondemand": 1599.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 418
+  },
+  "note": null
+ },
+ {
+  "phi": 0.2,
+  "m": 35,
+  "booked_total": 400,
+  "expected_ondemand": 1599.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 418
+  },
+  "note": null
+ },
+ {
+  "phi": 0.2,
+  "m": 45,
+  "booked_total": 400,
+  "expected_ondemand": 1599.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 418
+  },
+  "note": null
+ },
+ {
+  "phi": 0.4,
+  "m": 20,
+  "booked_total": 800,
+  "expected_ondemand": 1199.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 466
+  },
+  "note": null
+ },
+ {
+  "phi": 0.4,
+  "m": 25,
+  "booked_total": 800,
+  "expected_ondemand": 1199.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 466
+  },
+  "note": null
+ },
+ {
+  "phi": 0.4,
+  "m": 35,
+  "booked_total": 800,
+  "expected_ondemand": 1199.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 466
+  },
+  "note": null
+ },
+ {
+  "phi": 0.4,
+  "m": 45,
+  "booked_total": 800,
+  "expected_ondemand": 1199.9999999999984,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 466
+  },
+  "note": null
+ },
+ {
+  "phi": 0.6,
+  "m": 20,
+  "booked_total": 1200,
+  "expected_ondemand": 799.9999999999992,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 584
+  },
+  "note": null
+ },
+ {
+  "phi": 0.6,
+  "m": 25,
+  "booked_total": 1200,
+  "expected_ondemand": 799.9999999999992,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 584
+  },
+  "note": null
+ },
+ {
+  "phi": 0.6,
+  "m": 35,
+  "booked_total": 1200,
+  "expected_ondemand": 799.9999999999992,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 584
+  },
+  "note": null
+ },
+ {
+  "phi": 0.6,
+  "m": 45,
+  "booked_total": 1200,
+  "expected_ondemand": 799.9999999999992,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 584
+  },
+  "note": null
+ },
+ {
+  "phi": 0.8,
+  "m": 20,
+  "booked_total": 1600,
+  "expected_ondemand": 399.99999999999955,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 661
+  },
+  "note": null
+ },
+ {
+  "phi": 0.8,
+  "m": 25,
+  "booked_total": 1600,
+  "expected_ondemand": 399.99999999999955,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 661
+  },
+  "note": null
+ },
+ {
+  "phi": 0.8,
+  "m": 35,
+  "booked_total": 1600,
+  "expected_ondemand": 399.99999999999955,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 661
+  },
+  "note": null
+ },
+ {
+  "phi": 0.8,
+  "m": 45,
+  "booked_total": 1600,
+  "expected_ondemand": 399.99999999999955,
+  "cut_ok": true,
+  "exact_ok": true,
+  "structurally_feasible": true,
+  "cut_violations": 0,
+  "exact_detail": {
+   "reason": "Optimal",
+   "departures": 661
+  },
+  "note": null
+ }
+]

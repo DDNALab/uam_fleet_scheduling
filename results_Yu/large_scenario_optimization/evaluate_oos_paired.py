@@ -18,8 +18,13 @@ Upper bound (CVaR dual): theta * CVaR(L) = max { sum_s pi_s lam_s L_s :
     V(x) <= sum_s pi_s U_s(lam_s)   for any such lam,
 
 where U_s(lam) is the HiGHS DUAL bound of  max P_s - C1 - lam L_s  (no MIP
-start).  U_s is convex in lam, so convex combinations of solved lam values are
-allowed; the best combination is an LP (scenario_decomposition.cvar_dual_bound).
+start).  The EXACT penalized value max_y {P_s - C1 - lam L_s} is convex in lam
+(a maximum of affine functions), so it is bounded by convex combinations of the
+dual bounds solved at other lam values (the bounds themselves need not be convex);
+the best combination is an LP (scenario_decomposition.cvar_dual_bound).
+Gap decomposition (see mathematical_propositions.md section 8f):
+UB - LB = sum pi [U_s(lam_s) - (P_s - C1 - lam_s L_s)] + (theta CVaR - sum pi lam_s L_s),
+with a nonnegative last term, so the residual sum is a lower bound on UB - LB.
 
 Passes per policy (all saved as soon as they finish; finished passes are reloaded):
   1. lam = 0 for every scenario                                 (bounds + candidates)

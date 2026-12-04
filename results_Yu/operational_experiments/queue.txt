@@ -1,5 +1,5 @@
 ﻿# Operational experiment queue (run_opx.py queue queue.txt). Re-read after every step;
-# finished steps are skipped because their outputs exist.
+# finished steps are skipped because their outputs exist.  Order = priority.
 # ---- Phase I, seed 60: principal policies
 train E1_policy_benchmarks/train/seed60/TS-CVaR
 train E1_policy_benchmarks/train/seed60/TS-RN
@@ -11,6 +11,9 @@ train E4_preparation_ablation/train/seed60/no_fleet
 train E4_preparation_ablation/train/seed60/min_departures
 train E4_preparation_ablation/train/seed60/no_reservation
 eval E4_preparation_ablation/eval/seed60_screen100
+# ---- Phase I: principal confirmation (500 independent scenarios)
+eval E1_policy_benchmarks/eval/seed60_confirm500
+eval E1_policy_benchmarks/eval/seed60_ws500
 # ---- Phase I: risk frontier
 train E2_risk_aversion/train/seed60/theta10
 train E2_risk_aversion/train/seed60/theta50
@@ -27,6 +30,118 @@ eval E2_risk_aversion/eval/seed60_screen100_alpha080
 eval E2_risk_aversion/eval/seed60_screen100_alpha095
 eval E2_risk_aversion/eval/seed60_screen100_omega11
 eval E2_risk_aversion/eval/seed60_screen100_omega41
-# ---- Phase I: principal confirmation (500 independent scenarios)
-eval E1_policy_benchmarks/eval/seed60_confirm500
-eval E1_policy_benchmarks/eval/seed60_ws500
+# ---- Phase II: dependence (E6)
+train E6_dependence/train/seed60/U2_full
+train E6_dependence/train/seed60/U0m_independent_marginal
+train E6_dependence/train/seed60/U0r_independent_raw
+train E6_dependence/train/seed60/U1_arrival_demand_only
+train E6_dependence/train/seed60/U3_stronger
+eval E6_dependence/eval/seed60_screen100_own_U2_full
+eval E6_dependence/eval/seed60_screen100_own_U0m_independent_marginal
+eval E6_dependence/eval/seed60_screen100_own_U0r_independent_raw
+eval E6_dependence/eval/seed60_screen100_own_U1_arrival_demand_only
+eval E6_dependence/eval/seed60_screen100_own_U3_stronger
+eval E6_dependence/eval/seed60_confirm500_truth_U2_full
+eval E6_dependence/eval/seed60_confirm500_truth_U0m_independent_marginal
+# ---- Phase II: booking share x charging capacity (E3)
+train E3_booking_charging/train/seed60/phi00_m35
+train E3_booking_charging/train/seed60/phi20_m35
+train E3_booking_charging/train/seed60/phi60_m35
+train E3_booking_charging/train/seed60/phi80_m35
+train E3_booking_charging/train/seed60/phi40_m20
+train E3_booking_charging/train/seed60/phi40_m25
+train E3_booking_charging/train/seed60/phi40_m45
+eval E3_booking_charging/eval/seed60_screen100_phi00_m35
+eval E3_booking_charging/eval/seed60_screen100_phi20_m35
+eval E3_booking_charging/eval/seed60_screen100_phi60_m35
+eval E3_booking_charging/eval/seed60_screen100_phi80_m35
+eval E3_booking_charging/eval/seed60_screen100_phi40_m20
+eval E3_booking_charging/eval/seed60_screen100_phi40_m25
+eval E3_booking_charging/eval/seed60_screen100_phi40_m45
+# ---- Phase III: replication seeds 61, 62 (E1, E4 at screening level)
+train E1_policy_benchmarks/train/seed61/TS-RN
+train E1_policy_benchmarks/train/seed61/BO
+train E1_policy_benchmarks/train/seed61/TS-CVaR
+ev E1_policy_benchmarks/train/seed61/EV
+eval E1_policy_benchmarks/eval/seed61_screen100
+train E1_policy_benchmarks/train/seed62/TS-RN
+train E1_policy_benchmarks/train/seed62/BO
+train E1_policy_benchmarks/train/seed62/TS-CVaR
+ev E1_policy_benchmarks/train/seed62/EV
+eval E1_policy_benchmarks/eval/seed62_screen100
+# ---- Phase II: E5 readiness and E7 economics
+train E5_aircraft_readiness/train/seed60/fleetcap20
+train E5_aircraft_readiness/train/seed60/fleetcap60
+train E5_aircraft_readiness/train/seed60/fleetcost20
+train E5_aircraft_readiness/train/seed60/fleetcost80
+train E5_aircraft_readiness/train/seed60/fleetcost160
+train E5_aircraft_readiness/train/seed60/power90
+train E5_aircraft_readiness/train/seed60/power180
+train E5_aircraft_readiness/train/seed60/ratio025
+train E5_aircraft_readiness/train/seed60/ratio035
+eval E5_aircraft_readiness/eval/seed60_screen100_fleetcap20
+eval E5_aircraft_readiness/eval/seed60_screen100_fleetcap60
+eval E5_aircraft_readiness/eval/seed60_screen100_fleetcost20
+eval E5_aircraft_readiness/eval/seed60_screen100_fleetcost80
+eval E5_aircraft_readiness/eval/seed60_screen100_fleetcost160
+eval E5_aircraft_readiness/eval/seed60_screen100_power90
+eval E5_aircraft_readiness/eval/seed60_screen100_power180
+eval E5_aircraft_readiness/eval/seed60_screen100_ratio025
+eval E5_aircraft_readiness/eval/seed60_screen100_ratio035
+train E7_economic_robustness/train/seed60/low_TS-RN
+train E7_economic_robustness/train/seed60/low_TS-CVaR
+train E7_economic_robustness/train/seed60/low_BO
+ev E7_economic_robustness/train/seed60/low_EV
+train E7_economic_robustness/train/seed60/high_TS-RN
+train E7_economic_robustness/train/seed60/high_TS-CVaR
+train E7_economic_robustness/train/seed60/high_BO
+ev E7_economic_robustness/train/seed60/high_EV
+eval E7_economic_robustness/eval/seed60_screen100_low
+eval E7_economic_robustness/eval/seed60_screen100_high
+train E7_economic_robustness/train/seed60/premium_emergency_x1.5
+train E7_economic_robustness/train/seed60/premium_emergency_x4
+train E7_economic_robustness/train/seed60/premium_adjust_x1.5
+train E7_economic_robustness/train/seed60/premium_adjust_x4
+eval E7_economic_robustness/eval/seed60_screen100_premium_emergency_x1.5
+eval E7_economic_robustness/eval/seed60_screen100_premium_emergency_x4
+eval E7_economic_robustness/eval/seed60_screen100_premium_adjust_x1.5
+eval E7_economic_robustness/eval/seed60_screen100_premium_adjust_x4
+# ---- Lower priority: E4 replication, combos, E3 corners, E4 confirmation
+train E4_preparation_ablation/train/seed61/no_fleet
+train E4_preparation_ablation/train/seed61/min_departures
+train E4_preparation_ablation/train/seed61/no_reservation
+eval E4_preparation_ablation/eval/seed61_screen100
+train E4_preparation_ablation/train/seed62/no_fleet
+train E4_preparation_ablation/train/seed62/min_departures
+train E4_preparation_ablation/train/seed62/no_reservation
+eval E4_preparation_ablation/eval/seed62_screen100
+train E4_preparation_ablation/train/seed60/no_fleet+no_reservation
+train E4_preparation_ablation/train/seed60/min_departures+no_reservation
+eval E4_preparation_ablation/eval/seed60_screen100_no_fleet+no_reservation
+eval E4_preparation_ablation/eval/seed60_screen100_min_departures+no_reservation
+eval E4_preparation_ablation/eval/seed60_confirm500
+# ---- E3 grid corners (heatmap completion)
+train E3_booking_charging/train/seed60/phi00_m20
+eval E3_booking_charging/eval/seed60_screen100_phi00_m20
+train E3_booking_charging/train/seed60/phi00_m25
+eval E3_booking_charging/eval/seed60_screen100_phi00_m25
+train E3_booking_charging/train/seed60/phi00_m45
+eval E3_booking_charging/eval/seed60_screen100_phi00_m45
+train E3_booking_charging/train/seed60/phi20_m20
+eval E3_booking_charging/eval/seed60_screen100_phi20_m20
+train E3_booking_charging/train/seed60/phi20_m25
+eval E3_booking_charging/eval/seed60_screen100_phi20_m25
+train E3_booking_charging/train/seed60/phi20_m45
+eval E3_booking_charging/eval/seed60_screen100_phi20_m45
+train E3_booking_charging/train/seed60/phi60_m20
+eval E3_booking_charging/eval/seed60_screen100_phi60_m20
+train E3_booking_charging/train/seed60/phi60_m25
+eval E3_booking_charging/eval/seed60_screen100_phi60_m25
+train E3_booking_charging/train/seed60/phi60_m45
+eval E3_booking_charging/eval/seed60_screen100_phi60_m45
+train E3_booking_charging/train/seed60/phi80_m20
+eval E3_booking_charging/eval/seed60_screen100_phi80_m20
+train E3_booking_charging/train/seed60/phi80_m25
+eval E3_booking_charging/eval/seed60_screen100_phi80_m25
+train E3_booking_charging/train/seed60/phi80_m45
+eval E3_booking_charging/eval/seed60_screen100_phi80_m45
