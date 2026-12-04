@@ -5,20 +5,20 @@
  "in_sample_lb": 83290.9158855388,
  "in_sample_ub": 85707.02354921594,
  "training_scenarios": 200,
- "lb": 84511.28299084294,
- "ub": 85211.46172503658,
- "abs_gap": 700.1787341936433,
- "rel_gap": 0.00828503259463603,
- "metric_objective": 84511.28299084294,
- "metric_expected_profit_minus_c1": 87748.80299084287,
+ "lb": 84543.0604272495,
+ "ub": 85186.0845432644,
+ "abs_gap": 643.0241160149017,
+ "rel_gap": 0.007605876966900589,
+ "metric_objective": 84543.0604272495,
+ "metric_expected_profit_minus_c1": 87779.70042724944,
  "metric_var": 80.0,
- "metric_cvar": 147.15999999999704,
- "metric_theta_cvar": 3237.519999999935,
- "metric_expected_loss": 28.57399999973038,
- "metric_booked_service_rate": 0.9999625,
- "metric_ondemand_service_rate": 0.9763707359763041,
- "metric_expected_unserved_booked": 0.0299999999999879,
- "metric_expected_unserved_ondemand": 28.5139999997304,
+ "metric_cvar": 147.11999999999705,
+ "metric_theta_cvar": 3236.639999999935,
+ "metric_expected_loss": 28.54999999962671,
+ "metric_booked_service_rate": 0.9999675,
+ "metric_ondemand_service_rate": 0.9763839950149108,
+ "metric_expected_unserved_booked": 0.025999999999987908,
+ "metric_expected_unserved_ondemand": 28.49799999962673,
  "passes": [
   {
    "pass": "lam0",
@@ -64,21 +64,31 @@
    "lb": 84511.28299084294,
    "ub": 85211.46172503658,
    "abs_gap": 700.1787341936433
+  },
+  {
+   "pass": "reopt3",
+   "solves": 40,
+   "time_limited": 36,
+   "seconds": 3600.6975985000026,
+   "lb": 84543.0604272495,
+   "ub": 85186.0845432644,
+   "abs_gap": 643.0241160149017
   }
  ],
  "bound_issues": [],
  "tail_lambda_mass": 0.10000000000000007,
  "residual_quantiles": [
-  688.2798467679459,
-  1196.5414794326587,
-  1378.0793015067777,
+  635.3619086068429,
+  1081.1453407075344,
+  1226.466194032225,
   2179.1465849098677
  ],
  "chosen_sources": {
   "reopt1": 40,
-  "lam0": 339,
-  "zeta_fixed": 35,
+  "lam0": 305,
+  "lammax": 46,
+  "reopt3": 36,
   "reopt2": 38,
-  "lammax": 48
+  "zeta_fixed": 35
  }
 }

@@ -1,0 +1,32 @@
+﻿# Operational experiment queue (run_opx.py queue queue.txt). Re-read after every step;
+# finished steps are skipped because their outputs exist.
+# ---- Phase I, seed 60: principal policies
+train E1_policy_benchmarks/train/seed60/TS-CVaR
+train E1_policy_benchmarks/train/seed60/TS-RN
+train E1_policy_benchmarks/train/seed60/BO
+ev E1_policy_benchmarks/train/seed60/EV
+eval E1_policy_benchmarks/eval/seed60_screen100
+# ---- Phase I: preparation ablation
+train E4_preparation_ablation/train/seed60/no_fleet
+train E4_preparation_ablation/train/seed60/min_departures
+train E4_preparation_ablation/train/seed60/no_reservation
+eval E4_preparation_ablation/eval/seed60_screen100
+# ---- Phase I: risk frontier
+train E2_risk_aversion/train/seed60/theta10
+train E2_risk_aversion/train/seed60/theta50
+train E2_risk_aversion/train/seed60/theta100
+eval E2_risk_aversion/eval/seed60_screen100_theta0
+eval E2_risk_aversion/eval/seed60_screen100_theta10
+eval E2_risk_aversion/eval/seed60_screen100_theta50
+eval E2_risk_aversion/eval/seed60_screen100_theta100
+train E2_risk_aversion/train/seed60/alpha080
+train E2_risk_aversion/train/seed60/alpha095
+train E2_risk_aversion/train/seed60/omega11
+train E2_risk_aversion/train/seed60/omega41
+eval E2_risk_aversion/eval/seed60_screen100_alpha080
+eval E2_risk_aversion/eval/seed60_screen100_alpha095
+eval E2_risk_aversion/eval/seed60_screen100_omega11
+eval E2_risk_aversion/eval/seed60_screen100_omega41
+# ---- Phase I: principal confirmation (500 independent scenarios)
+eval E1_policy_benchmarks/eval/seed60_confirm500
+eval E1_policy_benchmarks/eval/seed60_ws500

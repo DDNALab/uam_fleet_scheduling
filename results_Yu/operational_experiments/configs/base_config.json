@@ -1,0 +1,422 @@
+{
+ "check": [
+  {
+   "parameter": "horizon start (min)",
+   "stated": 360,
+   "actual": 360,
+   "match": true
+  },
+  {
+   "parameter": "horizon end (min)",
+   "stated": 1200,
+   "actual": 1200,
+   "match": true
+  },
+  {
+   "parameter": "period length (min)",
+   "stated": 15,
+   "actual": 15,
+   "match": true
+  },
+  {
+   "parameter": "periods",
+   "stated": 56,
+   "actual": 56,
+   "match": true
+  },
+  {
+   "parameter": "expected passengers",
+   "stated": 2000,
+   "actual": 2000,
+   "match": true
+  },
+  {
+   "parameter": "booking share",
+   "stated": 0.4,
+   "actual": 0.4,
+   "match": true
+  },
+  {
+   "parameter": "known booked passengers",
+   "stated": 800,
+   "actual": 800,
+   "match": true
+  },
+  {
+   "parameter": "expected on-demand",
+   "stated": 1200,
+   "actual": 1200.0,
+   "match": true
+  },
+  {
+   "parameter": "destinations",
+   "stated": 9,
+   "actual": 9,
+   "match": true
+  },
+  {
+   "parameter": "expected incoming aircraft",
+   "stated": 600,
+   "actual": 600.0,
+   "match": true
+  },
+  {
+   "parameter": "max initial fleet",
+   "stated": 40,
+   "actual": 40,
+   "match": true
+  },
+  {
+   "parameter": "initial allocation cost",
+   "stated": 40,
+   "actual": 40.0,
+   "match": true
+  },
+  {
+   "parameter": "charging capacity",
+   "stated": 35,
+   "actual": 35,
+   "match": true
+  },
+  {
+   "parameter": "max departures per period",
+   "stated": 17,
+   "actual": 17,
+   "match": true
+  },
+  {
+   "parameter": "aircraft seats",
+   "stated": 4,
+   "actual": 4,
+   "match": true
+  },
+  {
+   "parameter": "battery kWh",
+   "stated": 110,
+   "actual": 110.0,
+   "match": true
+  },
+  {
+   "parameter": "charging power kW",
+   "stated": 120,
+   "actual": 120.0,
+   "match": true
+  },
+  {
+   "parameter": "required departure SoC %",
+   "stated": 70,
+   "actual": 70.0,
+   "match": true
+  },
+  {
+   "parameter": "arrival SoC min %",
+   "stated": 20,
+   "actual": 20.0,
+   "match": true
+  },
+  {
+   "parameter": "arrival SoC max %",
+   "stated": 60,
+   "actual": 60.0,
+   "match": true
+  },
+  {
+   "parameter": "max wait (periods of 15 min)",
+   "stated": 2,
+   "actual": 2,
+   "match": true
+  },
+  {
+   "parameter": "reservation cost",
+   "stated": 20,
+   "actual": 20.0,
+   "match": true
+  },
+  {
+   "parameter": "commitment cost",
+   "stated": 20,
+   "actual": 20.0,
+   "match": true
+  },
+  {
+   "parameter": "added departure cost",
+   "stated": 40,
+   "actual": 40.0,
+   "match": true
+  },
+  {
+   "parameter": "cancelled departure cost",
+   "stated": 40,
+   "actual": 40.0,
+   "match": true
+  },
+  {
+   "parameter": "emergency capacity cost",
+   "stated": 40,
+   "actual": 40.0,
+   "match": true
+  },
+  {
+   "parameter": "unserved booked penalty",
+   "stated": 150,
+   "actual": 150.0,
+   "match": true
+  },
+  {
+   "parameter": "unserved on-demand penalty",
+   "stated": 100,
+   "actual": 100.0,
+   "match": true
+  },
+  {
+   "parameter": "CVaR alpha",
+   "stated": 0.9,
+   "actual": 0.9,
+   "match": true
+  },
+  {
+   "parameter": "CVaR weight",
+   "stated": 22,
+   "actual": 22.0,
+   "match": true
+  },
+  {
+   "parameter": "omega_B",
+   "stated": 2,
+   "actual": 2.0,
+   "match": true
+  },
+  {
+   "parameter": "omega_O",
+   "stated": 1,
+   "actual": 1.0,
+   "match": true
+  },
+  {
+   "parameter": "demand factor loading",
+   "stated": 0.35,
+   "actual": 0.35,
+   "match": true
+  },
+  {
+   "parameter": "arrival factor loading",
+   "stated": 0.35,
+   "actual": 0.35,
+   "match": true
+  },
+  {
+   "parameter": "factor std",
+   "stated": 1.0,
+   "actual": 1.0,
+   "match": true
+  },
+  {
+   "parameter": "SoC stress coefficient",
+   "stated": 8,
+   "actual": 8.0,
+   "match": true
+  },
+  {
+   "parameter": "SoC factor coefficient",
+   "stated": 3,
+   "actual": 3.0,
+   "match": true
+  },
+  {
+   "parameter": "SoC std",
+   "stated": 6,
+   "actual": 6.0,
+   "match": true
+  },
+  {
+   "parameter": "SoC intercept",
+   "stated": 50,
+   "actual": 50.0,
+   "match": true
+  }
+ ],
+ "mismatches": 0,
+ "economics": {
+  "destination_fares": {
+   "Arlington Municipal Airport": 69.77555150360841,
+   "Dallas CBD": 69.55225861908957,
+   "Dallas Executive Airport (RBD)": 74.35233542688464,
+   "Dallas Love Field Airport": 54.691958056068984,
+   "Denton Municipal Airport": 88.09153546196248,
+   "Fort Worth City Center": 78.6888983436582,
+   "Fort Worth Meacham International Airport": 78.52156312673637,
+   "McKinney National Airport": 118.01026760348698,
+   "Mesquite Metro Airport": 114.39541411525398
+  },
+  "destination_distances": {
+   "Arlington Municipal Airport": 16.591850501202803,
+   "Dallas CBD": 16.517419539696526,
+   "Dallas Executive Airport (RBD)": 18.11744514229488,
+   "Dallas Love Field Airport": 11.563986018689661,
+   "Denton Municipal Airport": 22.697178487320826,
+   "Fort Worth City Center": 19.56296611455273,
+   "Fort Worth Meacham International Airport": 19.50718770891212,
+   "McKinney National Airport": 32.67008920116233,
+   "Mesquite Metro Airport": 31.465138038417994
+  },
+  "destination_flight_cost": {
+   "Arlington Municipal Airport": 53.183701002405606,
+   "Dallas CBD": 53.03483907939305,
+   "Dallas Executive Airport (RBD)": 56.23489028458976,
+   "Dallas Love Field Airport": 43.12797203737932,
+   "Denton Municipal Airport": 65.39435697464165,
+   "Fort Worth City Center": 59.12593222910546,
+   "Fort Worth Meacham International Airport": 59.01437541782424,
+   "McKinney National Airport": 85.34017840232465,
+   "Mesquite Metro Airport": 82.93027607683598
+  },
+  "base_price": 0.1482,
+  "peak_multiplier": 1.5,
+  "shoulder_multiplier": 1.05,
+  "off_multiplier": 0.6,
+  "peak_hour_windows": [
+   [
+    16,
+    21
+   ]
+  ],
+  "flight_cost_base": 20,
+  "flight_cost_per_mile": 2
+ },
+ "parameters": {
+  "periods": 56,
+  "bin_size": 15,
+  "horizon": {
+   "start": 360,
+   "end": 1200,
+   "bin_size": 15
+  },
+  "los_periods": 2,
+  "battery_capacity": 110.0,
+  "charging_rate": 120.0,
+  "soc_min": 70.0,
+  "evtol_capacity": 4,
+  "charging_facilities": 35,
+  "max_departures": 17,
+  "max_initial_fleet": 40,
+  "initial_aircraft_cost": 40.0,
+  "base_price": 0.1482,
+  "peak_multiplier": 1.5,
+  "shoulder_multiplier": 1.05,
+  "off_multiplier": 0.6,
+  "peak_hour_windows": [
+   [
+    16,
+    21
+   ]
+  ],
+  "off_hour_windows": [
+   [
+    0,
+    6
+   ],
+   [
+    21,
+    24
+   ]
+  ],
+  "fare_intercept": 20.0,
+  "fare_per_mile": 3.0,
+  "flight_cost_base": 20,
+  "flight_cost_per_mile": 2,
+  "costs": {
+   "charging_reservation": 20.0,
+   "commitment": 20.0,
+   "added_departure": 40.0,
+   "cancelled_departure": 40.0,
+   "emergency_capacity": 40.0
+  },
+  "unserved_booked": 150.0,
+  "unserved_ondemand": 100.0,
+  "cvar": {
+   "alpha": 0.9,
+   "weight": 22.0,
+   "weight_booked": 2.0,
+   "weight_ondemand": 1.0
+  },
+  "total_passengers": 2000,
+  "booking_share": 0.4,
+  "aircraft_passenger_ratio": 0.3,
+  "expected_incoming_aircraft": 600.0,
+  "soc": {
+   "intercept": 50.0,
+   "stress_coefficient": 8.0,
+   "factor_coefficient": 3.0,
+   "std": 6.0,
+   "min": 20.0,
+   "max": 60.0
+  },
+  "correlation": {
+   "factor_std": 1.0,
+   "demand_beta": 0.35,
+   "arrival_beta": 0.35,
+   "smoothing_sigma": 1.0
+  },
+  "raw_scenarios": 1,
+  "optimization_scenarios": 1,
+  "out_of_sample_scenarios": 500,
+  "seed": 60,
+  "reduction": {
+   "kappa_p": 1.0,
+   "kappa_e": 1.0,
+   "kappa_c": 0.05,
+   "tail_fraction": 0.3,
+   "tail_min": 2
+  },
+  "solver": {
+   "gap_rel": 0.05,
+   "time_limit": 3600
+  },
+  "hub": "DFW Airport",
+  "destinations": [
+   "Arlington Municipal Airport",
+   "Dallas CBD",
+   "Dallas Executive Airport (RBD)",
+   "Dallas Love Field Airport",
+   "Denton Municipal Airport",
+   "Fort Worth City Center",
+   "Fort Worth Meacham International Airport",
+   "McKinney National Airport",
+   "Mesquite Metro Airport"
+  ],
+  "preset": "full",
+  "destination_fares": {
+   "Arlington Municipal Airport": 69.77555150360841,
+   "Dallas CBD": 69.55225861908957,
+   "Dallas Executive Airport (RBD)": 74.35233542688464,
+   "Dallas Love Field Airport": 54.691958056068984,
+   "Denton Municipal Airport": 88.09153546196248,
+   "Fort Worth City Center": 78.6888983436582,
+   "Fort Worth Meacham International Airport": 78.52156312673637,
+   "McKinney National Airport": 118.01026760348698,
+   "Mesquite Metro Airport": 114.39541411525398
+  },
+  "destination_distances": {
+   "Arlington Municipal Airport": 16.591850501202803,
+   "Dallas CBD": 16.517419539696526,
+   "Dallas Executive Airport (RBD)": 18.11744514229488,
+   "Dallas Love Field Airport": 11.563986018689661,
+   "Denton Municipal Airport": 22.697178487320826,
+   "Fort Worth City Center": 19.56296611455273,
+   "Fort Worth Meacham International Airport": 19.50718770891212,
+   "McKinney National Airport": 32.67008920116233,
+   "Mesquite Metro Airport": 31.465138038417994
+  },
+  "destination_flight_cost": {
+   "Arlington Municipal Airport": 53.183701002405606,
+   "Dallas CBD": 53.03483907939305,
+   "Dallas Executive Airport (RBD)": 56.23489028458976,
+   "Dallas Love Field Airport": 43.12797203737932,
+   "Denton Municipal Airport": 65.39435697464165,
+   "Fort Worth City Center": 59.12593222910546,
+   "Fort Worth Meacham International Airport": 59.01437541782424,
+   "McKinney National Airport": 85.34017840232465,
+   "Mesquite Metro Airport": 82.93027607683598
+  }
+ }
+}

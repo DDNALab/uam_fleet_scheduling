@@ -43,7 +43,9 @@ from economics import charging_cost_per_kwh
 from stochastic_model import (
     add_first_stage_constraints,
     admissible_departures,
+    departure_capacity,
     feasible_starts,
+    first_stage_restrictions,
     formulation_size,
     name,
 )
@@ -221,11 +223,16 @@ def build_aggregated_model(model_input, group_energy_tolerance=None, options=Non
         for t in periods
     }
 
+    # Optional ablation (first_stage_restrictions): no advance charger reservation.
+    reservation_cap = (
+        0 if first_stage_restrictions(parameters).get("reservation_zero") else facilities
+    )
+
     b = {
         t: pulp.LpVariable(
             name("ChargingReservation", t),
             lowBound=0,
-            upBound=facilities,
+            upBound=reservation_cap,
             cat="Integer",
         )
         for t in periods
@@ -802,7 +809,7 @@ def add_constraints_and_objective(model_data):
         for k in periods:
 
             model += (
-                departure_totals[k] <= max_departures,
+                departure_totals[k] <= departure_capacity(parameters, k),
                 name("HubTakeoff", scenario_id, k),
             )
 

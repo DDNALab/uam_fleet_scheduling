@@ -118,6 +118,7 @@ class ScenarioModel:
             dtype=np.int64)
         self.booked_total = float(sum(scen["booked"].values()))
         self.ondemand_total = float(sum(scen["ondemand"].values()))
+        self._report_spec = _report_spec(data, sid, self.index)
 
         h = highspy.Highs()
         h.setOptionValue("output_flag", False)
@@ -244,9 +245,13 @@ class ScenarioModel:
         self.h_lp = None
         return {"sid": self.sid, "mode": "release_lp"}
 
+    def report(self, values):
+        """Operational decomposition of one scenario solution (reporting only)."""
+        return scenario_report(self._report_spec, np.asarray(values, dtype=float))
+
     def solve(self, mode, policy=None, zeta=None, mu=None, zeta_bounds=None, lam=None,
               time_limit=60.0, gap=1e-4, start=None, return_values=False, log_path=None, point=None,
-              relax=False, heuristic_effort=None):
+              relax=False, heuristic_effort=None, detail=False):
         """
         Solve in one of the modes described in the module docstring.
 
@@ -354,6 +359,8 @@ class ScenarioModel:
                                 "first_stage": {nm: float(round(x[i])) for nm, i in
                                                 zip(self.first_stage, self.first_cols)},
                                 "protection": {nm: float(x[self.index[nm]]) for nm in self.protection}})
+                    if detail:
+                        out["report"] = self.report(x)
                     if return_values:
                         out["values"] = x
             return out
@@ -374,6 +381,165 @@ class ScenarioModel:
             for cols in changed_bounds:
                 h.changeColsBounds(len(cols), cols.astype(np.int32), self.lb[cols], self.ub[cols])
             h.clearSolver()
+
+
+def _report_spec(data, sid, index):
+    """Column indices and coefficients needed by :func:`scenario_report`."""
+    from economics import charging_cost_per_kwh
+
+    v = data["variables"]
+    p = data["parameters"]
+    periods = [int(t) for t in data["periods"]]
+    L = len(periods)
+    dests = list(data["destinations"])
+    costs = p["costs"]
+    fare = p["destination_fares"]
+    fcost = p["destination_flight_cost"]
+    los = int(p["los_periods"])
+    scen = data["structure"]["scenarios"][sid]
+
+    def cols(items):
+        return np.array([index[var.name] for var in items], dtype=np.int64)
+
+    def per_period(dct, key=lambda k: k):
+        c, t = [], []
+        for k, var in dct.items():
+            c.append(index[var.name])
+            t.append(int(key(k)) - 1)
+        return np.array(c, dtype=np.int64), np.array(t, dtype=np.int64)
+
+    spec = {"L": L, "los": los, "dests": dests,
+            "x0": index[v["x0"].name],
+            "n": per_period(v["n"], key=lambda k: k[1]),
+            "b": per_period(v["b"]),
+            "A0": index[v["deployed_initial"][sid].name],
+            "D": per_period(v["departure_totals"][sid]),
+            "C": per_period(v["completions"][sid]),
+            "E": per_period(v["emergency_capacity"][sid]),
+            "add": per_period(v["added_departures"][sid], key=lambda k: k[1]),
+            "can": per_period(v["cancelled_departures"][sid], key=lambda k: k[1]),
+            "costs": {k: float(c) for k, c in costs.items()},
+            "fleet_cost": float(p["initial_aircraft_cost"]),
+            "pen_b": float(p["unserved_booked"]), "pen_o": float(p["unserved_ondemand"])}
+    fl = v["flights"][sid]
+    spec["flights"] = (cols(fl.values()), np.array([fcost[d] for (d, k) in fl], dtype=float))
+    # charging: duration-start occupancy and group energy cost
+    ds = v["duration_start"][sid]
+    spec["ds"] = (cols(ds.values()), np.array([t for (h, t) in ds], dtype=np.int64),
+                  np.array([h for (h, t) in ds], dtype=np.int64))
+    gc = v["group_charge"][sid]
+    groups = v["groups"][sid]
+    spec["gc"] = (cols(gc.values()), np.array([groups[key]["energy"] for (key, t) in gc], dtype=float),
+                  np.array([charging_cost_per_kwh(t, p) for (key, t) in gc], dtype=float))
+    for cls, var_key in (("B", "booked_passengers"), ("O", "ondemand_passengers")):
+        fv = v[var_key][sid]
+        keys = list(fv)
+        spec["flow" + cls] = (cols(fv.values()), np.array([k[0] for k in keys], dtype=np.int64),
+                              np.array([k[2] for k in keys], dtype=np.int64),
+                              np.array([fare[k[1]] for k in keys], dtype=float))
+    for cls, var_key in (("B", "unserved_booked"), ("O", "unserved_ondemand")):
+        uv = v[var_key][sid]
+        spec["un" + cls] = (cols(uv.values()), np.array([k[0] for k in uv], dtype=np.int64))
+    req_b = np.zeros(L)
+    for (r, d), c in scen["booked"].items():
+        req_b[int(r) - 1] += c
+    req_o = np.zeros(L)
+    for (r, d), c in scen["ondemand"].items():
+        req_o[int(r) - 1] += c
+    arr = np.zeros(L)
+    dur_arr = {}
+    for g in groups.values():
+        arr[int(g["arrival"]) - 1] += g["N"]
+        dur_arr[int(g["duration"])] = dur_arr.get(int(g["duration"]), 0) + int(g["N"])
+    spec.update(req_b=req_b, req_o=req_o, arrivals=arr, duration_mix=dur_arr,
+                energy_arrived=float(sum(g["energy"] * g["N"] for g in groups.values())))
+    return spec
+
+
+def scenario_report(spec, x):
+    """
+    Operational decomposition of one scenario solution: objective components
+    (they reconcile with the scenario objective P_s - C1), per-period profiles
+    (departures, charge starts/completions, charger occupancy, emergency units,
+    adjustments, arrivals, served and unserved passengers by class) and the
+    waiting-time distribution of served passengers in periods (k - r).
+    """
+    L = spec["L"]
+
+    def prof(key):
+        c, t = spec[key]
+        out = np.zeros(L)
+        np.add.at(out, t, x[c])
+        return out
+
+    D, C, E = prof("D"), prof("C"), prof("E")
+    add, can = prof("add"), prof("can")
+    b, n = prof("b"), prof("n")
+    c_ds, t_ds, h_ds = spec["ds"]
+    w = x[c_ds]
+    starts = np.zeros(L)
+    np.add.at(starts, t_ds - 1, w)
+    occ = np.zeros(L)
+    for val, t, h in zip(w, t_ds, h_ds):
+        if val > 1e-9:
+            occ[t - 1:t - 1 + h] += val
+    c_gc, energy, price = spec["gc"]
+    chi = x[c_gc]
+    costs = spec["costs"]
+    out = {}
+    served, wait, rev = {}, {}, {}
+    for cls in ("B", "O"):
+        c, r, k, fare = spec["flow" + cls]
+        y = x[c]
+        rev[cls] = float(fare @ y)
+        prof_k = np.zeros(L)
+        np.add.at(prof_k, k - 1, y)
+        served[cls] = prof_k
+        hist = np.zeros(spec["los"] + 1)
+        np.add.at(hist, np.clip(k - r, 0, spec["los"]), y)
+        wait[cls] = hist
+        cu, ru = spec["un" + cls]
+        un = np.zeros(L)
+        np.add.at(un, ru - 1, x[cu])
+        out["unserved_" + cls + "_by_request"] = un
+    fc, fcost = spec["flights"]
+    comp = {
+        "revenue_booked": rev["B"], "revenue_ondemand": rev["O"],
+        "charging_cost": float(energy @ (chi * price)),
+        "operating_cost": float(fcost @ x[fc]),
+        "emergency_cost": costs["emergency_capacity"] * float(E.sum()),
+        "added_cost": costs["added_departure"] * float(add.sum()),
+        "cancelled_cost": costs["cancelled_departure"] * float(can.sum()),
+        "penalty_booked": spec["pen_b"] * float(out["unserved_B_by_request"].sum()),
+        "penalty_ondemand": spec["pen_o"] * float(out["unserved_O_by_request"].sum()),
+        "fleet_cost": spec["fleet_cost"] * float(x[spec["x0"]]),
+        "reservation_cost": costs["charging_reservation"] * float(b.sum()),
+        "commitment_cost": costs["commitment"] * float(n.sum()),
+    }
+    comp["net_profit"] = (comp["revenue_booked"] + comp["revenue_ondemand"] - comp["charging_cost"]
+                          - comp["operating_cost"] - comp["emergency_cost"] - comp["added_cost"]
+                          - comp["cancelled_cost"] - comp["penalty_booked"] - comp["penalty_ondemand"]
+                          - comp["fleet_cost"] - comp["reservation_cost"] - comp["commitment_cost"])
+    scal = {"x0": float(x[spec["x0"]]), "deployed_initial": float(x[spec["A0"]]),
+            "planned_departures": float(n.sum()), "reserved_charger_periods": float(b.sum()),
+            "departures": float(D.sum()), "added": float(add.sum()), "cancelled": float(can.sum()),
+            "emergency_charger_periods": float(E.sum()), "charges": float(starts.sum()),
+            "charged_energy_kwh": float(energy @ chi), "arrivals": float(spec["arrivals"].sum()),
+            "booked_requests": float(spec["req_b"].sum()), "ondemand_requests": float(spec["req_o"].sum()),
+            "served_booked": float(served["B"].sum()), "served_ondemand": float(served["O"].sum()),
+            "unserved_booked": float(out["unserved_B_by_request"].sum()),
+            "unserved_ondemand": float(out["unserved_O_by_request"].sum()),
+            "duration_mix": {str(h): c for h, c in sorted(spec["duration_mix"].items())}}
+    prof_out = {"departures": D, "completions": C, "charge_starts": starts, "occupancy": occ,
+                "emergency": E, "reserved": b, "planned": n, "added": add, "cancelled": can,
+                "arrivals": spec["arrivals"], "booked_requests": spec["req_b"],
+                "ondemand_requests": spec["req_o"], "served_booked": served["B"],
+                "served_ondemand": served["O"], "unserved_booked": out["unserved_B_by_request"],
+                "unserved_ondemand": out["unserved_O_by_request"]}
+    rnd = lambda a: [round(float(v), 4) for v in a]
+    return {"components": comp, "scalars": scal,
+            "profiles": {k: rnd(v) for k, v in prof_out.items()},
+            "wait_booked": rnd(wait["B"]), "wait_ondemand": rnd(wait["O"])}
 
 
 def first_stage_block(model):
@@ -586,6 +752,14 @@ def _worker_main(conn, model_input, sids, options, src_path):
                 report.update({"profit_minus_c1": profit, "loss": loss})
                 out[sid] = report
             conn.send(("audit", out))
+        elif kind == "report":
+            out = {}
+            for sid, values in message[1].items():
+                try:
+                    out[sid] = models[sid].report(values)
+                except Exception as exc:
+                    out[sid] = {"error": repr(exc)}
+            conn.send(("report", out))
         elif kind == "bundles":
             out = []
             for bid, sids_b, probs_b, lam_b, start_named, time_limit, gap in message[1]:
@@ -659,6 +833,20 @@ class ScenarioPool:
         for w, batch in enumerate(per):
             if batch:
                 self.conns[w].send(("audit", batch))
+        for w, batch in enumerate(per):
+            if batch:
+                out.update(self.conns[w].recv()[1])
+        return out
+
+    def reports(self, values_by_sid):
+        """Operational reports (ScenarioModel.report) of given column vectors."""
+        per = [{} for _ in range(self.workers)]
+        for sid, values in values_by_sid.items():
+            per[self.owner[sid]][sid] = values
+        for w, batch in enumerate(per):
+            if batch:
+                self.conns[w].send(("report", batch))
+        out = {}
         for w, batch in enumerate(per):
             if batch:
                 out.update(self.conns[w].recv()[1])

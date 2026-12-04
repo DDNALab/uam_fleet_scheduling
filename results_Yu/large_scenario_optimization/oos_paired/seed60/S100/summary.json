@@ -5,20 +5,20 @@
  "in_sample_lb": 83457.30964986364,
  "in_sample_ub": 85791.60488366654,
  "training_scenarios": 100,
- "lb": 84478.24214789117,
- "ub": 85122.71422532659,
- "abs_gap": 644.4720774354209,
- "rel_gap": 0.0076288528389023644,
- "metric_objective": 84478.24214789117,
- "metric_expected_profit_minus_c1": 87725.88214789117,
+ "lb": 84513.39008333653,
+ "ub": 85096.1775909063,
+ "abs_gap": 582.7875075697666,
+ "rel_gap": 0.006895800854694084,
+ "metric_objective": 84513.39008333653,
+ "metric_expected_profit_minus_c1": 87757.95008333655,
  "metric_var": 83.0,
- "metric_cvar": 147.62,
- "metric_theta_cvar": 3247.6400000000003,
- "metric_expected_loss": 28.776000000026958,
- "metric_booked_service_rate": 0.9999549999999999,
- "metric_ondemand_service_rate": 0.9762132848936237,
- "metric_expected_unserved_booked": 0.0360000000000625,
- "metric_expected_unserved_ondemand": 28.704000000026838,
+ "metric_cvar": 147.48000000000036,
+ "metric_theta_cvar": 3244.5600000000077,
+ "metric_expected_loss": 28.68800000002799,
+ "metric_booked_service_rate": 0.9999625,
+ "metric_ondemand_service_rate": 0.9762762653265966,
+ "metric_expected_unserved_booked": 0.030000000000001636,
+ "metric_expected_unserved_ondemand": 28.62800000002799,
  "passes": [
   {
    "pass": "lam0",
@@ -64,21 +64,31 @@
    "lb": 84478.24214789117,
    "ub": 85122.71422532659,
    "abs_gap": 644.4720774354209
+  },
+  {
+   "pass": "reopt3",
+   "solves": 40,
+   "time_limited": 28,
+   "seconds": 2717.398459100019,
+   "lb": 84513.39008333653,
+   "ub": 85096.1775909063,
+   "abs_gap": 582.7875075697666
   }
  ],
  "bound_issues": [],
  "tail_lambda_mass": 0.10000000000000007,
  "residual_quantiles": [
-  618.0442747103298,
-  1135.6311015329295,
-  1294.6041966387018,
+  573.6185317025993,
+  1019.8959945762036,
+  1151.121042228237,
   1796.4599916852676
  ],
  "chosen_sources": {
-  "reopt1": 38,
-  "lam0": 344,
-  "zeta_fixed": 31,
-  "reopt2": 39,
-  "lammax": 48
+  "lam0": 311,
+  "reopt3": 38,
+  "lammax": 46,
+  "reopt2": 38,
+  "reopt1": 37,
+  "zeta_fixed": 30
  }
 }

@@ -1,0 +1,1 @@
+﻿First no-initial-fleet run with the default A2-LD recourse budget (60 s, default heuristic effort): 98/100 recourse solves time-limited, audited LB -72,799 vs UB 82,601. Superseded by the run with the documented recourse fallback (120 s, mip_heuristic_effort 0.3).

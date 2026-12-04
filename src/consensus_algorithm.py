@@ -111,10 +111,11 @@ def _quiet(function, *args, **kwargs):
         return function(*args, **kwargs)
 
 
-def evaluate_policy(pool, ids, probs, policy, alpha, theta, time_limit, gap):
-    """Fixed-policy recourse of every scenario (parallel) and the assembled objective."""
+def evaluate_policy(pool, ids, probs, policy, alpha, theta, time_limit, gap, effort=None):
+    """Fixed-policy recourse of every scenario (parallel) and the assembled objective.
+    ``effort``: optional HiGHS mip_heuristic_effort of the recourse solves (primal only)."""
     rec = pool.run([(s, dict(mode="recourse", policy=policy, time_limit=time_limit, gap=gap,
-                             return_values=True)) for s in ids])
+                             return_values=True, heuristic_effort=effort)) for s in ids])
     missing = [s for s in ids if not rec[s].get("has_solution")]
     limit = time_limit
     while missing and limit < 8 * time_limit:
@@ -122,7 +123,7 @@ def evaluate_policy(pool, ids, probs, policy, alpha, theta, time_limit, gap):
         # nobody); "no solution" only means HiGHS' heuristics ran out of time.
         limit *= 2
         rec.update(pool.run([(s, dict(mode="recourse", policy=policy, time_limit=limit, gap=gap,
-                                      return_values=True)) for s in missing]))
+                                      return_values=True, heuristic_effort=effort)) for s in missing]))
         missing = [s for s in ids if not rec[s].get("has_solution")]
     if missing:
         raise RuntimeError("no recourse solution for scenarios %s" % missing[:10])
@@ -131,7 +132,7 @@ def evaluate_policy(pool, ids, probs, policy, alpha, theta, time_limit, gap):
     return lb, parts, rec
 
 
-def refine_zeta(pool, ids, probs, policy, rec, parts, alpha, theta, time_limit, gap):
+def refine_zeta(pool, ids, probs, policy, rec, parts, alpha, theta, time_limit, gap, effort=None):
     """
     One block-coordinate step on zeta: with zeta = current VaR fixed, re-solve
     every scenario's recourse for  P_s - C1 - theta/(1-alpha) (L_s - zeta)^+
@@ -144,7 +145,7 @@ def refine_zeta(pool, ids, probs, policy, rec, parts, alpha, theta, time_limit, 
     for s in ids:
         start = np.array(rec[s]["values"], dtype=float)
         tasks.append((s, dict(mode="recourse", policy=policy, zeta=zeta, time_limit=time_limit,
-                              gap=gap, start=start, return_values=True)))
+                              gap=gap, start=start, return_values=True, heuristic_effort=effort)))
     new = pool.run(tasks)
     merged, switched = {}, 0
     for s in ids:

@@ -344,7 +344,8 @@ def run_a2ld(model_input, cfg, log=print):
     def consider(name, policy):
         nonlocal best
         t = _now()
-        lb, parts, rec = evaluate_policy(pool, ids, probs, policy, alpha, theta, cfg["t_rec"], cfg["gap_rec"])
+        lb, parts, rec = evaluate_policy(pool, ids, probs, policy, alpha, theta, cfg["t_rec"], cfg["gap_rec"],
+                                         effort=cfg.get("heuristic_effort"))
         sec = _now() - t
         entry = {"name": name, "lb": lb, **parts, "seconds": sec}
         log("[LD] candidate %-22s objective %.1f (VaR %.1f, CVaR %.2f) in %.0f s"
@@ -497,7 +498,8 @@ def run_a2ld(model_input, cfg, log=print):
             if _now() > deadline_total - 2 * cfg["t_refine"]:
                 break
             lb2, parts2, rec2, switched = refine_zeta(pool, ids, probs, best["policy"], best["rec"], best["parts"],
-                                                      alpha, theta, cfg["t_refine"], cfg["gap_rec"])
+                                                      alpha, theta, cfg["t_refine"], cfg["gap_rec"],
+                                                      effort=cfg.get("heuristic_effort"))
             refinements.append({"lb": lb2, "var": parts2["var"], "cvar": parts2["cvar"], "switched": switched})
             log("[LD] zeta refinement: %.1f (%d scenarios changed)" % (lb2, switched))
             if lb2 > best_lb(best, probs, alpha, theta):

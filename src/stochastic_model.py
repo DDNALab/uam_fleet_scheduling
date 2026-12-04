@@ -100,6 +100,33 @@ def occupancy_starts(starts, duration, t):
     return [k for k in starts if k <= t <= k + int(duration) - 1]
 
 
+def departure_capacity(parameters, t):
+    """
+    Hub takeoff capacity of period ``t`` (1-based).
+
+    ``max_departures`` (one value for every period) unless the parameter block
+    carries ``max_departures_by_period`` -- used by the temporal-resolution
+    experiment to keep the hourly throughput of the 15-minute grid when the
+    per-period capacity is not an integer (e.g. 17 per 15 min = 11.33 per 10 min).
+    """
+    by_period = parameters.get("max_departures_by_period")
+
+    if by_period:
+        return int(by_period[int(t) - 1])
+
+    return int(parameters["max_departures"])
+
+
+def first_stage_restrictions(parameters):
+    """
+    Optional restrictions of the first stage (operational ablations only).
+
+    ``{"reservation_zero": True}`` fixes ``b_t = 0``; ``{"planned_departures_total": N}``
+    adds ``sum_{d,t} n_dt == N``.  Absent (the default) the model is unchanged.
+    """
+    return dict(parameters.get("first_stage_restrictions") or {})
+
+
 def name(*parts):
     """Build a solver-safe variable/constraint name."""
     pieces = []
@@ -143,15 +170,23 @@ def add_first_stage_constraints(model, model_data):
     protection = variables["protection"]
 
     capacity = int(parameters["evtol_capacity"])
-    max_departures = int(parameters["max_departures"])
 
     # Hub takeoff throughput on the advance plan.
     for t in periods:
 
         model += (
             pulp.lpSum(n[destination, t] for destination in destinations)
-            <= max_departures,
+            <= departure_capacity(parameters, t),
             name("PlannedDepartureCapacity", t),
+        )
+
+    # Optional ablation: a fixed total number of planned departures.
+    total = first_stage_restrictions(parameters).get("planned_departures_total")
+
+    if total is not None:
+        model += (
+            pulp.lpSum(n.values()) == int(total),
+            name("PlannedDepartureTotal"),
         )
 
     # Every booked passenger is covered by protected seat capacity inside their
