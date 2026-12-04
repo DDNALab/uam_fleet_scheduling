@@ -1,0 +1,783 @@
+{
+  "name": "validation/seed64",
+  "argv": [
+    "run_full.py",
+    "--name",
+    "validation/seed64",
+    "--seed",
+    "64",
+    "--relax-implied-integers",
+    "--passenger-flow",
+    "--warm-start",
+    "consensus-mean",
+    "--ws-subset-time",
+    "300",
+    "--ws-subset-gap",
+    "0.01",
+    "--ws-recourse-time",
+    "120",
+    "--ws-recourse-gap",
+    "0.002",
+    "--ws-parallel"
+  ],
+  "options": {
+    "relax_implied_integers": true,
+    "passenger_flow": true,
+    "tight_bounds": false,
+    "release_inequalities": false
+  },
+  "warm_start": "consensus-mean",
+  "solver_profile": "default",
+  "highs_options": {},
+  "budget_seconds": 3600.0,
+  "gap_target": 0.05,
+  "threads": 16,
+  "instance": {
+    "seed": 64,
+    "raw": 50,
+    "retained": 10,
+    "no_reduction": false
+  },
+  "timings": {
+    "instance_seconds": 1.6193416000023717,
+    "model_construction_seconds": 3.2043101000017487,
+    "construction_variables_seconds": 1.6502819000015734,
+    "construction_constraints_seconds": 1.5540214000066044,
+    "construction_construction_seconds": 3.2043033000081778,
+    "warm_start_seconds": 424.67652259999886,
+    "solve_call_seconds": 24.318411100000958,
+    "solver_run_seconds": 22.321911000006367,
+    "recovery_seconds": 0.14447119999385905,
+    "verification_seconds": 4.22948660000111,
+    "end_to_end_seconds": 454.48063700000057,
+    "end_to_end_including_verification_seconds": 458.7101249000116
+  },
+  "scenarios": {
+    "raw_source": "C:\\Users\\yuj2\\OneDrive\\code\\coord_schedule_UAM\\results_Yu\\computational_improvements\\scenarios\\seed64_raw50\\raw_scenarios.pkl.gz",
+    "raw_sha256": "508fa09586ae294003757d72c33c715cac7ea69f5896565dc44d27110bc9dd39",
+    "raw_regenerated_identical": true,
+    "retained_identity_vs_regeneration": {
+      "ids_equal": true,
+      "ids": [
+        5,
+        13,
+        16,
+        17,
+        26,
+        30,
+        36,
+        38,
+        40,
+        44
+      ],
+      "max_probability_difference": 0.0,
+      "realizations_sha256_equal": true,
+      "sha256": "a1c9cd647d2e67efc75e3d7600910881a5a7c666a34c7696548f772ab5cc580b"
+    },
+    "retained": [
+      {
+        "id": 5,
+        "probability": 0.17999999999999997,
+        "stratum": "central",
+        "aircraft": 616,
+        "ondemand": 1318
+      },
+      {
+        "id": 13,
+        "probability": 0.039999999999999994,
+        "stratum": "tail",
+        "aircraft": 538,
+        "ondemand": 1164
+      },
+      {
+        "id": 16,
+        "probability": 0.2599999999999999,
+        "stratum": "central",
+        "aircraft": 609,
+        "ondemand": 1200
+      },
+      {
+        "id": 17,
+        "probability": 0.2599999999999999,
+        "stratum": "central",
+        "aircraft": 510,
+        "ondemand": 1031
+      },
+      {
+        "id": 26,
+        "probability": 0.019999999999999997,
+        "stratum": "tail",
+        "aircraft": 506,
+        "ondemand": 1209
+      },
+      {
+        "id": 30,
+        "probability": 0.039999999999999994,
+        "stratum": "tail",
+        "aircraft": 516,
+        "ondemand": 1095
+      },
+      {
+        "id": 36,
+        "probability": 0.039999999999999994,
+        "stratum": "central",
+        "aircraft": 597,
+        "ondemand": 1279
+      },
+      {
+        "id": 38,
+        "probability": 0.019999999999999997,
+        "stratum": "central",
+        "aircraft": 728,
+        "ondemand": 1485
+      },
+      {
+        "id": 40,
+        "probability": 0.059999999999999984,
+        "stratum": "central",
+        "aircraft": 579,
+        "ondemand": 1143
+      },
+      {
+        "id": 44,
+        "probability": 0.07999999999999999,
+        "stratum": "central",
+        "aircraft": 667,
+        "ondemand": 1305
+      }
+    ],
+    "max_probability": 0.2599999999999999,
+    "n_eff": 5.458515283842798
+  },
+  "size": {
+    "variables": 216276,
+    "integer_variables": 6711,
+    "continuous_variables": 209565,
+    "constraints": 32956,
+    "nonzeros": 479424
+  },
+  "blocks": {
+    "AddedDepartures": {
+      "block": "v+ added departures",
+      "integer": 0,
+      "continuous": 5040
+    },
+    "BookedFlow": {
+      "block": "yB booked allocation",
+      "integer": 0,
+      "continuous": 10740
+    },
+    "BookingProtection": {
+      "block": "q booking protection",
+      "integer": 0,
+      "continuous": 1074
+    },
+    "CVaRExcess": {
+      "block": "rho CVaR excess",
+      "integer": 0,
+      "continuous": 10
+    },
+    "CVaR": {
+      "block": "zeta VaR",
+      "integer": 0,
+      "continuous": 1
+    },
+    "CancelledDepartures": {
+      "block": "v- cancelled departures",
+      "integer": 0,
+      "continuous": 5040
+    },
+    "ChargeCompletions": {
+      "block": "C charge completions",
+      "integer": 0,
+      "continuous": 560
+    },
+    "ChargingReservation": {
+      "block": "b charger reservation",
+      "integer": 56,
+      "continuous": 0
+    },
+    "DepartureTotal": {
+      "block": "D departure totals",
+      "integer": 0,
+      "continuous": 560
+    },
+    "DeployedInitialFleet": {
+      "block": "A0 deployed initial fleet",
+      "integer": 0,
+      "continuous": 10
+    },
+    "DurationStart": {
+      "block": "w duration-start count",
+      "integer": 1090,
+      "continuous": 0
+    },
+    "EmergencyCharge": {
+      "block": "b+ emergency charging",
+      "integer": 0,
+      "continuous": 560
+    },
+    "Flights": {
+      "block": "f realized departures",
+      "integer": 5040,
+      "continuous": 0
+    },
+    "GroupCharge": {
+      "block": "chi group-start flow",
+      "integer": 0,
+      "continuous": 168427
+    },
+    "InitialFleet": {
+      "block": "x0 initial ready fleet",
+      "integer": 1,
+      "continuous": 0
+    },
+    "OndemandFlow": {
+      "block": "yO on-demand allocation",
+      "integer": 0,
+      "continuous": 10439
+    },
+    "PlannedDepartures": {
+      "block": "n planned departures",
+      "integer": 504,
+      "continuous": 0
+    },
+    "ServiceLoss": {
+      "block": "L service loss",
+      "integer": 0,
+      "continuous": 10
+    },
+    "UnservedBookedTotal": {
+      "block": "UB unserved booked total",
+      "integer": 10,
+      "continuous": 0
+    },
+    "UnservedBooked": {
+      "block": "etaB unserved booked",
+      "integer": 0,
+      "continuous": 3590
+    },
+    "UnservedOndemandTotal": {
+      "block": "UO unserved on-demand total",
+      "integer": 10,
+      "continuous": 0
+    },
+    "UnservedOndemand": {
+      "block": "etaO unserved on-demand",
+      "integer": 0,
+      "continuous": 3504
+    }
+  },
+  "warm_start_report": {
+    "method": "consensus-mean",
+    "wait_and_see": {
+      "5": {
+        "status": "TimeLimit",
+        "objective": 99280.07612101693,
+        "bound": 100522.66328575865,
+        "gap": 0.012515977155647322,
+        "seconds": 300.33882879999874
+      },
+      "13": {
+        "status": "TimeLimit",
+        "objective": 90646.23260999101,
+        "bound": 92677.58440097814,
+        "gap": 0.022409665934229307,
+        "seconds": 300.3463616000081
+      },
+      "16": {
+        "status": "TimeLimit",
+        "objective": 93913.28118767534,
+        "bound": 95696.15360257405,
+        "gap": 0.018984241550827494,
+        "seconds": 300.3824680999969
+      },
+      "17": {
+        "status": "TimeLimit",
+        "objective": 86976.18384493723,
+        "bound": 88270.12716077644,
+        "gap": 0.014876984234499584,
+        "seconds": 300.35391640001035
+      },
+      "26": {
+        "status": "TimeLimit",
+        "objective": 92180.51586019357,
+        "bound": 94084.94722692226,
+        "gap": 0.020659803744391796,
+        "seconds": 300.3208995999885
+      },
+      "30": {
+        "status": "TimeLimit",
+        "objective": 89629.27698952751,
+        "bound": 90693.24889944965,
+        "gap": 0.011870807683137367,
+        "seconds": 300.9202565999876
+      },
+      "36": {
+        "status": "TimeLimit",
+        "objective": 97621.47776784569,
+        "bound": 98861.33165457881,
+        "gap": 0.012700626082320083,
+        "seconds": 300.3342377999943
+      },
+      "38": {
+        "status": "TimeLimit",
+        "objective": 90527.51475620747,
+        "bound": 91810.33798974022,
+        "gap": 0.01417053408554496,
+        "seconds": 300.37587400000484
+      },
+      "40": {
+        "status": "TimeLimit",
+        "objective": 89640.3702780728,
+        "bound": 91542.98274399011,
+        "gap": 0.021224950990430116,
+        "seconds": 300.29961259999254
+      },
+      "44": {
+        "status": "TimeLimit",
+        "objective": 92631.4579985868,
+        "bound": 94504.63550981329,
+        "gap": 0.020221829081593725,
+        "seconds": 300.3180874999962
+      }
+    },
+    "wait_and_see_seconds": 302.15275200000906,
+    "consensus_rule": "mean",
+    "repair": {
+      "added_commitments": 2,
+      "removed_commitments": 4,
+      "status": "Optimal"
+    },
+    "first_stage_seconds": 302.436151300004,
+    "policy": {
+      "x0": 40,
+      "planned_departures": 495,
+      "reserved_charger_periods": 663
+    },
+    "recourse_parallel": true,
+    "recourse": {
+      "5": {
+        "status": "TimeLimit",
+        "objective": 94003.3276036293,
+        "bound": 95657.63935080565,
+        "gap": 0.01759843815478478,
+        "seconds": 120.33934099999897,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 4.999999999999957
+      },
+      "13": {
+        "status": "TimeLimit",
+        "objective": 85929.70309788601,
+        "bound": 88298.1234266923,
+        "gap": 0.02756230085081697,
+        "seconds": 120.44931079998787,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 10.0
+      },
+      "16": {
+        "status": "TimeLimit",
+        "objective": 91007.19053474648,
+        "bound": 92983.05299651469,
+        "gap": 0.021711058765328025,
+        "seconds": 120.35626850000699,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 9.0
+      },
+      "17": {
+        "status": "TimeLimit",
+        "objective": 82638.0021074938,
+        "bound": 82940.30250715643,
+        "gap": 0.0036581281244942496,
+        "seconds": 120.2740613999922,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 0.0
+      },
+      "26": {
+        "status": "TimeLimit",
+        "objective": 83270.27781104344,
+        "bound": 84993.10714425711,
+        "gap": 0.020689607126362308,
+        "seconds": 120.24985509998805,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 13.0
+      },
+      "30": {
+        "status": "TimeLimit",
+        "objective": 85775.74216783463,
+        "bound": 86186.82110123297,
+        "gap": 0.004792484716637608,
+        "seconds": 120.33383930000127,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 0.0
+      },
+      "36": {
+        "status": "TimeLimit",
+        "objective": 92026.3635677394,
+        "bound": 93752.79864036173,
+        "gap": 0.01876022267631572,
+        "seconds": 120.32404869998572,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 7.0
+      },
+      "38": {
+        "status": "TimeLimit",
+        "objective": 84679.4653204837,
+        "bound": 86018.21907993118,
+        "gap": 0.015809662406117676,
+        "seconds": 120.34036879999621,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 125.00000000000001
+      },
+      "40": {
+        "status": "TimeLimit",
+        "objective": 84737.06281338971,
+        "bound": 86470.1638397572,
+        "gap": 0.020452691759959923,
+        "seconds": 120.34529869999096,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 18.0
+      },
+      "44": {
+        "status": "TimeLimit",
+        "objective": 88774.86352095414,
+        "bound": 90779.4611505908,
+        "gap": 0.022580689511998438,
+        "seconds": 120.31430589999945,
+        "attempts": [
+          {
+            "time_limit": 120.0,
+            "status": "TimeLimit"
+          }
+        ],
+        "loss": 53.0
+      }
+    },
+    "recourse_seconds": 121.73652120000042,
+    "assembled_cvar": {
+      "var": 18.0,
+      "cvar": 67.4,
+      "losses": {
+        "5": 4.999999999999957,
+        "13": 10.0,
+        "16": 9.0,
+        "17": 0.0,
+        "26": 13.0,
+        "30": 0.0,
+        "36": 7.0,
+        "38": 125.00000000000001,
+        "40": 18.0,
+        "44": 53.0
+      }
+    },
+    "audit_target_model": {
+      "variables": 216276,
+      "missing_set_to_zero": 0,
+      "missing_examples": [],
+      "bound_violations": 0,
+      "bound_examples": [],
+      "integrality_violations": 0,
+      "integrality_examples": [],
+      "row_violations_by_family": {},
+      "worst_row_violation": 2.8954616482224083e-13,
+      "feasible": true,
+      "objective": 86944.02912208326
+    },
+    "start_objective": 86944.02912208326,
+    "generation_seconds": 424.673959000007
+  },
+  "solver_time_limit": 3139.999663099996,
+  "memory": {
+    "working_set_mb": 502.41015625,
+    "peak_working_set_mb": 859.4296875,
+    "private_mb": 1247.40234375,
+    "peak_private_mb": 1707.15234375
+  },
+  "result": {
+    "status": "GapReached(4.65%)",
+    "objective": 86944.02912208326,
+    "bound": 90983.79179666916,
+    "gap": 0.046463946004982,
+    "has_solution": true,
+    "proven_optimal": false
+  },
+  "solver_info": {
+    "solve_wall_seconds": 24.144824699993478,
+    "highs_version": "1.16.0",
+    "model_status": "kOptimal",
+    "primal_solution_status": 2,
+    "objective_function_value_min_sense": -86944.02912208502,
+    "mip_dual_bound_min_sense": -90983.79179666916,
+    "mip_gap": 0.046463946004982,
+    "mip_node_count": 1,
+    "simplex_iteration_count": 77612,
+    "highs_run_time_seconds": 22.321911000006367,
+    "threads_option": 16,
+    "time_limit_option": 3139.999663099996,
+    "mip_rel_gap_option": 0.05,
+    "num_cols": 216276,
+    "num_rows": 32956,
+    "num_nonzeros": 479424,
+    "mip_start": {
+      "columns": 216276,
+      "provided": 216276,
+      "missing_set_to_zero": 0,
+      "set_solution_status": "HighsStatus.kOk"
+    }
+  },
+  "log": {
+    "original": {
+      "rows": 32956,
+      "cols": 216276,
+      "nonzeros": 479424,
+      "integer": 6711,
+      "binary": 0
+    },
+    "presolved": {
+      "rows": 32142,
+      "rows_removed": 814,
+      "cols": 216061,
+      "cols_removed": 215,
+      "nonzeros": 475443,
+      "nonzeros_removed": 3981
+    },
+    "presolved_types": {
+      "cols": 216061,
+      "binary": 2,
+      "integer": 6708,
+      "implied_integer": 1530,
+      "continuous": 207821
+    },
+    "root_relaxation": null,
+    "time_to_first_incumbent_s": 2.9,
+    "report": {
+      "status": "Optimal",
+      "primal_bound_min_sense": -86944.0291221,
+      "dual_bound_min_sense": -90983.7917967,
+      "gap": "4.65% (tolerance: 5%)",
+      "timing_total_s": 22.29,
+      "presolve_s": 0.77,
+      "solve_s": 21.52,
+      "postsolve_s": 0.0,
+      "nodes": 1,
+      "lp_iterations": 77612
+    }
+  },
+  "milestones": {
+    "root_lp_objective": 90983.791797,
+    "root_lp_seconds": 22.3,
+    "root_lp_iterations": 77612.0,
+    "bound_after_root_cuts": 452390.810014,
+    "seconds_at_root_node": 22.3,
+    "left_root_node": true,
+    "first_incumbent_seconds": 2.9,
+    "first_incumbent_objective": 86944.029122,
+    "first_incumbent_source": "",
+    "incumbent_sources": {},
+    "final_nodes": 1
+  },
+  "user_solution_rows_in_log": 0,
+  "recovery": {
+    "implied": {
+      "changed": {
+        "added_departures": 0,
+        "cancelled_departures": 0,
+        "emergency_capacity": 0,
+        "deployed_initial": 0
+      },
+      "max_abs_change": 1.3291328821865578e-13
+    },
+    "passengers": {
+      "scenarios": {
+        "5": {
+          "UB": 0,
+          "UO": 5,
+          "columns": 2882,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 161057.5220559804,
+          "revenue_after": 161057.52205598043,
+          "revenue_change": 2.9103830456733704e-11
+        },
+        "13": {
+          "UB": 0,
+          "UO": 10,
+          "columns": 2808,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 148476.76972842874,
+          "revenue_after": 148476.76972842877,
+          "revenue_change": 2.9103830456733704e-11
+        },
+        "16": {
+          "UB": 0,
+          "UO": 9,
+          "columns": 2736,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 151222.45170033697,
+          "revenue_after": 151222.45170033697,
+          "revenue_change": 0.0
+        },
+        "17": {
+          "UB": 0,
+          "UO": 0,
+          "columns": 2769,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 139600.9421425049,
+          "revenue_after": 139600.94214250485,
+          "revenue_change": -5.820766091346741e-11
+        },
+        "26": {
+          "UB": 0,
+          "UO": 13,
+          "columns": 2795,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 151543.71715397446,
+          "revenue_after": 151543.71715397443,
+          "revenue_change": -2.9103830456733704e-11
+        },
+        "30": {
+          "UB": 0,
+          "UO": 0,
+          "columns": 2740,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 143860.9323127871,
+          "revenue_after": 143860.93231278704,
+          "revenue_change": -5.820766091346741e-11
+        },
+        "36": {
+          "UB": 0,
+          "UO": 7,
+          "columns": 2875,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 158522.18756992475,
+          "revenue_after": 158522.18756992472,
+          "revenue_change": -2.9103830456733704e-11
+        },
+        "38": {
+          "UB": 0,
+          "UO": 125,
+          "columns": 2915,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 166488.73699185354,
+          "revenue_after": 166488.73699185363,
+          "revenue_change": 8.731149137020111e-11
+        },
+        "40": {
+          "UB": 0,
+          "UO": 18,
+          "columns": 2845,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 146606.812075959,
+          "revenue_after": 146606.81207595902,
+          "revenue_change": 2.9103830456733704e-11
+        },
+        "44": {
+          "UB": 0,
+          "UO": 53,
+          "columns": 2908,
+          "fractional_values_before": 0,
+          "max_integrality_gap_lp": 0.0,
+          "basis_valid": true,
+          "revenue_before": 156771.27414123755,
+          "revenue_after": 156771.27414123743,
+          "revenue_change": -1.1641532182693481e-10
+        }
+      },
+      "seconds": 0.13057419999677222
+    },
+    "seconds": 0.1444684000016423
+  },
+  "verification_original_formulation": {
+    "variables": 216256,
+    "missing_set_to_zero": 0,
+    "missing_examples": [],
+    "bound_violations": 0,
+    "bound_examples": [],
+    "integrality_violations": 0,
+    "integrality_examples": [],
+    "row_violations_by_family": {},
+    "worst_row_violation": 2.886579864025407e-13,
+    "feasible": true,
+    "objective_original_model": 86944.02912208362,
+    "objective_cvar_reconciled": 86944.02912208362,
+    "reconciled_feasible": true,
+    "var": 18.0,
+    "cvar": 67.4
+  },
+  "scenario_losses": {
+    "5": 4.999999999999957,
+    "13": 10.0,
+    "16": 9.0,
+    "17": 0.0,
+    "26": 13.0,
+    "30": 0.0,
+    "36": 7.0,
+    "38": 125.00000000000001,
+    "40": 18.0,
+    "44": 53.0
+  },
+  "absolute_gap": 4039.7626745859016,
+  "target_met": true
+}

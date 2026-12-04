@@ -1,0 +1,1143 @@
+{
+  "method": "consensus-mean",
+  "wait_and_see": {
+    "0": {
+      "status": "TimeLimit",
+      "objective": 92043.30515778378,
+      "bound": 93767.84174262981,
+      "gap": 0.01873614362162967,
+      "seconds": 300.479605799992
+    },
+    "1": {
+      "status": "TimeLimit",
+      "objective": 90670.22935411557,
+      "bound": 92592.25797142506,
+      "gap": 0.021198012081802543,
+      "seconds": 301.38550730000134
+    },
+    "2": {
+      "status": "TimeLimit",
+      "objective": 86483.82037955403,
+      "bound": 87546.40627183129,
+      "gap": 0.012286528134552218,
+      "seconds": 300.3942083000002
+    },
+    "3": {
+      "status": "TimeLimit",
+      "objective": 86526.6417036969,
+      "bound": 87750.14473843758,
+      "gap": 0.014140188624561184,
+      "seconds": 300.316270299998
+    },
+    "4": {
+      "status": "TimeLimit",
+      "objective": 70064.51605237067,
+      "bound": 71647.75943564782,
+      "gap": 0.022596935973890953,
+      "seconds": 300.44512699999905
+    },
+    "5": {
+      "status": "TimeLimit",
+      "objective": 87967.16764409264,
+      "bound": 89970.90547471413,
+      "gap": 0.022778246524055575,
+      "seconds": 300.39390709999134
+    },
+    "6": {
+      "status": "TimeLimit",
+      "objective": 97494.59710943214,
+      "bound": 98723.85391275331,
+      "gap": 0.012608460773894934,
+      "seconds": 300.40313510000124
+    },
+    "7": {
+      "status": "GapReached(0.82%)",
+      "objective": 89238.34720901086,
+      "bound": 89973.69731047598,
+      "gap": 0.008240292704455565,
+      "seconds": 127.42337730000145
+    },
+    "8": {
+      "status": "TimeLimit",
+      "objective": 61902.670725647375,
+      "bound": 62903.76663328501,
+      "gap": 0.016172095580065507,
+      "seconds": 300.7932637999911
+    },
+    "9": {
+      "status": "TimeLimit",
+      "objective": 95381.18656837165,
+      "bound": 97179.6242328462,
+      "gap": 0.018855266213164884,
+      "seconds": 300.40027550001105
+    },
+    "10": {
+      "status": "TimeLimit",
+      "objective": 74350.20337799215,
+      "bound": 75807.01756174078,
+      "gap": 0.019593950218835556,
+      "seconds": 300.40177930000937
+    },
+    "11": {
+      "status": "TimeLimit",
+      "objective": 97276.952152623,
+      "bound": 98893.73417421812,
+      "gap": 0.01662040170685271,
+      "seconds": 300.41528929999913
+    },
+    "12": {
+      "status": "TimeLimit",
+      "objective": 94317.57177580016,
+      "bound": 95566.11159493138,
+      "gap": 0.013237616232305866,
+      "seconds": 300.4107318000024
+    },
+    "13": {
+      "status": "GapReached(0.91%)",
+      "objective": 84312.88940980654,
+      "bound": 85077.59163124199,
+      "gap": 0.009069813960691354,
+      "seconds": 286.1908961000008
+    },
+    "14": {
+      "status": "TimeLimit",
+      "objective": 86653.71133404954,
+      "bound": 88101.26242703263,
+      "gap": 0.016705009753148762,
+      "seconds": 300.3080537999922
+    },
+    "15": {
+      "status": "TimeLimit",
+      "objective": 89254.94655773419,
+      "bound": 90771.19717033519,
+      "gap": 0.016987860853393957,
+      "seconds": 300.3462884000037
+    },
+    "16": {
+      "status": "TimeLimit",
+      "objective": 97807.96296687463,
+      "bound": 98855.97016229748,
+      "gap": 0.010714947573106077,
+      "seconds": 300.3410617000045
+    },
+    "17": {
+      "status": "TimeLimit",
+      "objective": 98090.75890287079,
+      "bound": 100899.36096465528,
+      "gap": 0.028632687657824486,
+      "seconds": 300.57676369999535
+    },
+    "18": {
+      "status": "TimeLimit",
+      "objective": 93054.00847715254,
+      "bound": 94308.75871010777,
+      "gap": 0.013484107278006707,
+      "seconds": 300.2934627000068
+    },
+    "19": {
+      "status": "TimeLimit",
+      "objective": 86845.92300779039,
+      "bound": 87930.19193378279,
+      "gap": 0.012484972102769424,
+      "seconds": 300.28627090000373
+    },
+    "20": {
+      "status": "TimeLimit",
+      "objective": 90990.76395125542,
+      "bound": 92271.77866163627,
+      "gap": 0.01407851362877208,
+      "seconds": 300.3907515000028
+    },
+    "21": {
+      "status": "TimeLimit",
+      "objective": 82194.04695199573,
+      "bound": 83314.0729580527,
+      "gap": 0.013626607371103022,
+      "seconds": 300.32391029999417
+    },
+    "22": {
+      "status": "GapReached(0.96%)",
+      "objective": 93396.26860848788,
+      "bound": 94294.55502616553,
+      "gap": 0.009618011844159498,
+      "seconds": 65.62473419999878
+    },
+    "23": {
+      "status": "TimeLimit",
+      "objective": 96767.86349889585,
+      "bound": 97881.92215599734,
+      "gap": 0.011512692507811631,
+      "seconds": 300.35046590000275
+    },
+    "24": {
+      "status": "TimeLimit",
+      "objective": 101521.00572185384,
+      "bound": 103871.81205458002,
+      "gap": 0.023155861351162765,
+      "seconds": 300.4252917999984
+    },
+    "25": {
+      "status": "TimeLimit",
+      "objective": 92350.87449231457,
+      "bound": 93480.60542515507,
+      "gap": 0.012233029075792483,
+      "seconds": 300.34774379999726
+    },
+    "26": {
+      "status": "TimeLimit",
+      "objective": 71656.0413174172,
+      "bound": 73279.28163981365,
+      "gap": 0.0226532235461538,
+      "seconds": 300.38356100000965
+    },
+    "27": {
+      "status": "GapReached(0.86%)",
+      "objective": 79681.0332583901,
+      "bound": 80365.93648577778,
+      "gap": 0.008595561570678433,
+      "seconds": 230.32996270000876
+    },
+    "28": {
+      "status": "TimeLimit",
+      "objective": 85725.11832809556,
+      "bound": 87355.45526497143,
+      "gap": 0.01901819406811153,
+      "seconds": 300.33240430000296
+    },
+    "29": {
+      "status": "TimeLimit",
+      "objective": 94233.60473572776,
+      "bound": 95536.06278227594,
+      "gap": 0.013821587852869415,
+      "seconds": 300.233461900003
+    },
+    "30": {
+      "status": "TimeLimit",
+      "objective": 95032.76720338012,
+      "bound": 96894.36802604937,
+      "gap": 0.01958904152169947,
+      "seconds": 300.3872469999915
+    },
+    "31": {
+      "status": "TimeLimit",
+      "objective": 100857.6308543599,
+      "bound": 103172.16564424547,
+      "gap": 0.022948534189025194,
+      "seconds": 300.3086345000047
+    },
+    "32": {
+      "status": "TimeLimit",
+      "objective": 85535.35648412266,
+      "bound": 86944.19291304944,
+      "gap": 0.016470807942298177,
+      "seconds": 300.33717819998856
+    },
+    "33": {
+      "status": "TimeLimit",
+      "objective": 84233.48933862541,
+      "bound": 85537.66569639303,
+      "gap": 0.015482872287581117,
+      "seconds": 300.341926100009
+    },
+    "34": {
+      "status": "GapReached(0.77%)",
+      "objective": 84969.82898318664,
+      "bound": 85628.23594376456,
+      "gap": 0.007748714672687787,
+      "seconds": 157.95249529999273
+    },
+    "35": {
+      "status": "TimeLimit",
+      "objective": 91440.0912278281,
+      "bound": 92804.33545019756,
+      "gap": 0.014919541352703548,
+      "seconds": 300.28649519999453
+    },
+    "36": {
+      "status": "TimeLimit",
+      "objective": 90984.81015623437,
+      "bound": 92306.22913437984,
+      "gap": 0.014523511956285418,
+      "seconds": 300.30777669999225
+    },
+    "37": {
+      "status": "TimeLimit",
+      "objective": 91568.11748885356,
+      "bound": 93201.80284051444,
+      "gap": 0.01784120277299712,
+      "seconds": 300.3348515999969
+    },
+    "38": {
+      "status": "TimeLimit",
+      "objective": 89341.05387891151,
+      "bound": 90422.02653372033,
+      "gap": 0.012099394487476415,
+      "seconds": 300.3980808000051
+    },
+    "39": {
+      "status": "TimeLimit",
+      "objective": 99636.72590325683,
+      "bound": 101433.80285092644,
+      "gap": 0.018036290648634618,
+      "seconds": 300.43105749999813
+    },
+    "40": {
+      "status": "TimeLimit",
+      "objective": 93700.5119442703,
+      "bound": 95087.94790181411,
+      "gap": 0.01480713316025746,
+      "seconds": 300.337408300009
+    },
+    "41": {
+      "status": "TimeLimit",
+      "objective": 85395.2704374303,
+      "bound": 86418.80069228334,
+      "gap": 0.011985795578718204,
+      "seconds": 300.3269419999997
+    },
+    "42": {
+      "status": "TimeLimit",
+      "objective": 94063.89386796225,
+      "bound": 96006.13568873021,
+      "gap": 0.02064811205343158,
+      "seconds": 300.31835849999334
+    },
+    "43": {
+      "status": "TimeLimit",
+      "objective": 87030.45811422412,
+      "bound": 88821.24710115694,
+      "gap": 0.020576577737665167,
+      "seconds": 301.0104569999967
+    },
+    "44": {
+      "status": "TimeLimit",
+      "objective": 94721.66949929085,
+      "bound": 95748.4893961631,
+      "gap": 0.01084039061283233,
+      "seconds": 300.3553501999995
+    },
+    "45": {
+      "status": "GapReached(0.89%)",
+      "objective": 82397.32987735095,
+      "bound": 83127.1183328628,
+      "gap": 0.00885694301742437,
+      "seconds": 16.095180899996194
+    },
+    "46": {
+      "status": "GapReached(0.95%)",
+      "objective": 93482.83024685235,
+      "bound": 94374.91585124102,
+      "gap": 0.009542774882108307,
+      "seconds": 99.75344349999796
+    },
+    "47": {
+      "status": "TimeLimit",
+      "objective": 88767.90171125982,
+      "bound": 89755.9810507585,
+      "gap": 0.011131043096096535,
+      "seconds": 300.25509020000754
+    },
+    "48": {
+      "status": "TimeLimit",
+      "objective": 90192.423964862,
+      "bound": 91913.93105493541,
+      "gap": 0.019087047607710586,
+      "seconds": 301.54886819999956
+    },
+    "49": {
+      "status": "TimeLimit",
+      "objective": 83571.78372783105,
+      "bound": 84891.57082604324,
+      "gap": 0.015792257139199274,
+      "seconds": 300.4159668000066
+    }
+  },
+  "wait_and_see_seconds": 1271.6458967999934,
+  "consensus_rule": "mean",
+  "repair": {
+    "added_commitments": 0,
+    "removed_commitments": 4,
+    "status": "Optimal"
+  },
+  "first_stage_seconds": 1271.9525528999948,
+  "policy": {
+    "x0": 40,
+    "planned_departures": 481,
+    "reserved_charger_periods": 651
+  },
+  "recourse_parallel": true,
+  "recourse": {
+    "0": {
+      "status": "TimeLimit",
+      "objective": 87138.66404782583,
+      "bound": 89011.738085463,
+      "gap": 0.02149532653621108,
+      "seconds": 120.38837810000405,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 71.0
+    },
+    "1": {
+      "status": "TimeLimit",
+      "objective": 88502.69576054605,
+      "bound": 89804.19339710525,
+      "gap": 0.014705740038465804,
+      "seconds": 120.32415139999648,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 6.0
+    },
+    "2": {
+      "status": "TimeLimit",
+      "objective": 82098.17126174677,
+      "bound": 82924.16366888289,
+      "gap": 0.010061032961408306,
+      "seconds": 120.31992780001019,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.9999999999999858
+    },
+    "3": {
+      "status": "TimeLimit",
+      "objective": 79883.81856832597,
+      "bound": 80944.56207147008,
+      "gap": 0.013278577841600258,
+      "seconds": 120.2619074999966,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 6.0
+    },
+    "4": {
+      "status": "TimeLimit",
+      "objective": 63327.858984108316,
+      "bound": 65241.77644461571,
+      "gap": 0.030222361709531614,
+      "seconds": 120.56251409999095,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 284.0
+    },
+    "5": {
+      "status": "TimeLimit",
+      "objective": 84452.70331110775,
+      "bound": 86254.39231334857,
+      "gap": 0.02133370432918535,
+      "seconds": 120.27355169999646,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 8.0
+    },
+    "6": {
+      "status": "TimeLimit",
+      "objective": 94669.50894610159,
+      "bound": 96018.86556180904,
+      "gap": 0.014253339123960054,
+      "seconds": 120.4364929000003,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 3.0
+    },
+    "7": {
+      "status": "TimeLimit",
+      "objective": 84303.98770656726,
+      "bound": 85059.99015931135,
+      "gap": 0.008967576425620901,
+      "seconds": 120.94475789999706,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.0
+    },
+    "8": {
+      "status": "TimeLimit",
+      "objective": 55476.56429274927,
+      "bound": 56142.23547194392,
+      "gap": 0.011999142118479378,
+      "seconds": 120.33411559999513,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 245.0
+    },
+    "9": {
+      "status": "TimeLimit",
+      "objective": 92150.07072359713,
+      "bound": 93886.93128877047,
+      "gap": 0.018848173978975268,
+      "seconds": 120.58893399999943,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 5.0
+    },
+    "10": {
+      "status": "TimeLimit",
+      "objective": 69001.70212933884,
+      "bound": 70230.6228757108,
+      "gap": 0.01781000625272685,
+      "seconds": 120.54739950000658,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 264.0
+    },
+    "11": {
+      "status": "TimeLimit",
+      "objective": 93282.20177065633,
+      "bound": 94603.4140702108,
+      "gap": 0.014163605430357915,
+      "seconds": 120.38731430000917,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 1.0
+    },
+    "12": {
+      "status": "TimeLimit",
+      "objective": 89390.78991103271,
+      "bound": 90543.20199795673,
+      "gap": 0.012891843645986374,
+      "seconds": 120.4108348999871,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 66.0
+    },
+    "13": {
+      "status": "TimeLimit",
+      "objective": 77560.84171076388,
+      "bound": 77836.8618463396,
+      "gap": 0.0035587563193912137,
+      "seconds": 120.3185397000052,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.0
+    },
+    "14": {
+      "status": "TimeLimit",
+      "objective": 78987.79290020007,
+      "bound": 80761.09714130353,
+      "gap": 0.02245035816284856,
+      "seconds": 120.39364219999698,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 10.0
+    },
+    "15": {
+      "status": "TimeLimit",
+      "objective": 84241.48785328846,
+      "bound": 85901.02308427895,
+      "gap": 0.019699737899687497,
+      "seconds": 120.2370668999938,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 7.0
+    },
+    "16": {
+      "status": "TimeLimit",
+      "objective": 94795.60854629822,
+      "bound": 95797.70432569411,
+      "gap": 0.010571120274057847,
+      "seconds": 120.34761609999987,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 1.0
+    },
+    "17": {
+      "status": "TimeLimit",
+      "objective": 90986.54237402615,
+      "bound": 93750.49819353895,
+      "gap": 0.03037763330044157,
+      "seconds": 120.4069240000099,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 38.0
+    },
+    "18": {
+      "status": "TimeLimit",
+      "objective": 87692.78019921592,
+      "bound": 89483.88421840468,
+      "gap": 0.0204247603408083,
+      "seconds": 120.28829199999745,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 25.0
+    },
+    "19": {
+      "status": "TimeLimit",
+      "objective": 80923.79055758267,
+      "bound": 82053.37474897885,
+      "gap": 0.013958616911199317,
+      "seconds": 120.33752860000823,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 5.0
+    },
+    "20": {
+      "status": "TimeLimit",
+      "objective": 85592.56817831015,
+      "bound": 86810.3489912808,
+      "gap": 0.014227646615685617,
+      "seconds": 120.34611199999927,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 5.0
+    },
+    "21": {
+      "status": "TimeLimit",
+      "objective": 75094.61111350115,
+      "bound": 75391.73282075484,
+      "gap": 0.003956631545832226,
+      "seconds": 120.29822500000591,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.0
+    },
+    "22": {
+      "status": "TimeLimit",
+      "objective": 89547.24631253403,
+      "bound": 90845.26060663193,
+      "gap": 0.01449530105668172,
+      "seconds": 120.48733619999257,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 6.0000000000000275
+    },
+    "23": {
+      "status": "TimeLimit",
+      "objective": 92509.57426065103,
+      "bound": 93917.0666839024,
+      "gap": 0.015214559514516618,
+      "seconds": 120.29439979999734,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 5.0
+    },
+    "24": {
+      "status": "TimeLimit",
+      "objective": 97118.19816157935,
+      "bound": 99261.70202281154,
+      "gap": 0.022071083502453067,
+      "seconds": 120.36804460000712,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 8.0
+    },
+    "25": {
+      "status": "TimeLimit",
+      "objective": 87428.90390209995,
+      "bound": 89391.9399483595,
+      "gap": 0.022452941288807055,
+      "seconds": 120.33470289999968,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 9.000000000000002
+    },
+    "26": {
+      "status": "TimeLimit",
+      "objective": 64889.59448411336,
+      "bound": 66686.95306553399,
+      "gap": 0.027698718041156672,
+      "seconds": 120.3615901000012,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 277.0
+    },
+    "27": {
+      "status": "TimeLimit",
+      "objective": 69113.43288449461,
+      "bound": 70237.30658970693,
+      "gap": 0.016261291883599094,
+      "seconds": 120.25917790000676,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 6.0
+    },
+    "28": {
+      "status": "TimeLimit",
+      "objective": 79844.68670974442,
+      "bound": 81445.1233124943,
+      "gap": 0.020044372001455688,
+      "seconds": 120.3772195999918,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 86.0
+    },
+    "29": {
+      "status": "TimeLimit",
+      "objective": 89555.24742438666,
+      "bound": 91149.57446119685,
+      "gap": 0.017802720473258118,
+      "seconds": 120.67235180000716,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 5.0
+    },
+    "30": {
+      "status": "TimeLimit",
+      "objective": 89351.89302917564,
+      "bound": 91349.69800025923,
+      "gap": 0.022358843258436782,
+      "seconds": 120.66018439999607,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 85.0
+    },
+    "31": {
+      "status": "TimeLimit",
+      "objective": 95972.84117379972,
+      "bound": 99179.492826822,
+      "gap": 0.03341207380966458,
+      "seconds": 120.35144240000227,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 15.0
+    },
+    "32": {
+      "status": "TimeLimit",
+      "objective": 80545.494881409,
+      "bound": 81394.23323089289,
+      "gap": 0.010537378294500757,
+      "seconds": 120.32097210000211,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 40.0
+    },
+    "33": {
+      "status": "TimeLimit",
+      "objective": 77872.02201464614,
+      "bound": 79418.70956481843,
+      "gap": 0.01986191587372519,
+      "seconds": 120.28554080000322,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 8.0
+    },
+    "34": {
+      "status": "TimeLimit",
+      "objective": 78483.90997543605,
+      "bound": 78788.60142332377,
+      "gap": 0.003882215450056874,
+      "seconds": 120.37458329999936,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.0
+    },
+    "35": {
+      "status": "TimeLimit",
+      "objective": 88564.81196716169,
+      "bound": 89546.36269488906,
+      "gap": 0.011082852274224614,
+      "seconds": 120.30472299999383,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.999999999999988
+    },
+    "36": {
+      "status": "TimeLimit",
+      "objective": 88181.21014590417,
+      "bound": 89126.64158496869,
+      "gap": 0.01072146138048275,
+      "seconds": 120.40488610000466,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.9999999999999991
+    },
+    "37": {
+      "status": "TimeLimit",
+      "objective": 87995.56135356607,
+      "bound": 89525.65965362507,
+      "gap": 0.017388357736713125,
+      "seconds": 120.38283390000288,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 21.0
+    },
+    "38": {
+      "status": "TimeLimit",
+      "objective": 85318.6113404762,
+      "bound": 86292.86939275273,
+      "gap": 0.011419056604049172,
+      "seconds": 120.25416589999804,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 22.0
+    },
+    "39": {
+      "status": "TimeLimit",
+      "objective": 94184.23948770165,
+      "bound": 96182.92802075579,
+      "gap": 0.021221050824702804,
+      "seconds": 120.74199440001394,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 36.0
+    },
+    "40": {
+      "status": "TimeLimit",
+      "objective": 90724.34166766789,
+      "bound": 92236.89308027453,
+      "gap": 0.0166719469637678,
+      "seconds": 120.63776030000008,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 4.0
+    },
+    "41": {
+      "status": "TimeLimit",
+      "objective": 79934.44813518651,
+      "bound": 80629.78456412641,
+      "gap": 0.00869883317094014,
+      "seconds": 120.52681989999837,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 1.0
+    },
+    "42": {
+      "status": "TimeLimit",
+      "objective": 90697.34699554546,
+      "bound": 92538.1210518766,
+      "gap": 0.020295787223206307,
+      "seconds": 120.35287250000692,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 6.0
+    },
+    "43": {
+      "status": "TimeLimit",
+      "objective": 81914.89605687416,
+      "bound": 83046.7115500953,
+      "gap": 0.013816967947251964,
+      "seconds": 120.31555900000967,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 8.000000000000012
+    },
+    "44": {
+      "status": "TimeLimit",
+      "objective": 89377.65489945396,
+      "bound": 90922.00176937343,
+      "gap": 0.017278892265150975,
+      "seconds": 120.49818510000478,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 36.999999999999986
+    },
+    "45": {
+      "status": "TimeLimit",
+      "objective": 74783.70034886323,
+      "bound": 75326.48552697136,
+      "gap": 0.007258067942289225,
+      "seconds": 120.29071410000324,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 3.0
+    },
+    "46": {
+      "status": "TimeLimit",
+      "objective": 90030.06339203834,
+      "bound": 91069.40490865492,
+      "gap": 0.011544382814552051,
+      "seconds": 120.51918479999586,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.0
+    },
+    "47": {
+      "status": "TimeLimit",
+      "objective": 85128.44102109571,
+      "bound": 85907.92520597251,
+      "gap": 0.00915656595523907,
+      "seconds": 120.24402270000428,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 0.0
+    },
+    "48": {
+      "status": "TimeLimit",
+      "objective": 86949.19747638231,
+      "bound": 88124.76236539261,
+      "gap": 0.013520135011348878,
+      "seconds": 120.23568399999931,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 1.0
+    },
+    "49": {
+      "status": "TimeLimit",
+      "objective": 76835.95323291102,
+      "bound": 77974.82789166959,
+      "gap": 0.014822158258458088,
+      "seconds": 120.26727159999427,
+      "attempts": [
+        {
+          "time_limit": 120.0,
+          "status": "TimeLimit"
+        }
+      ],
+      "loss": 11.0
+    }
+  },
+  "recourse_seconds": 605.3339211999992,
+  "assembled_cvar": {
+    "var": 85.0,
+    "cvar": 231.20000000000002,
+    "losses": {
+      "0": 71.0,
+      "1": 6.0,
+      "2": 0.9999999999999858,
+      "3": 6.0,
+      "4": 284.0,
+      "5": 8.0,
+      "6": 3.0,
+      "7": 0.0,
+      "8": 245.0,
+      "9": 5.0,
+      "10": 264.0,
+      "11": 1.0,
+      "12": 66.0,
+      "13": 0.0,
+      "14": 10.0,
+      "15": 7.0,
+      "16": 1.0,
+      "17": 38.0,
+      "18": 25.0,
+      "19": 5.0,
+      "20": 5.0,
+      "21": 0.0,
+      "22": 6.0000000000000275,
+      "23": 5.0,
+      "24": 8.0,
+      "25": 9.000000000000002,
+      "26": 277.0,
+      "27": 6.0,
+      "28": 86.0,
+      "29": 5.0,
+      "30": 85.0,
+      "31": 15.0,
+      "32": 40.0,
+      "33": 8.0,
+      "34": 0.0,
+      "35": 0.999999999999988,
+      "36": 0.9999999999999991,
+      "37": 21.0,
+      "38": 22.0,
+      "39": 36.0,
+      "40": 4.0,
+      "41": 1.0,
+      "42": 6.0,
+      "43": 8.000000000000012,
+      "44": 36.999999999999986,
+      "45": 3.0,
+      "46": 0.0,
+      "47": 0.0,
+      "48": 1.0,
+      "49": 11.0
+    }
+  },
+  "audit_target_model": {
+    "variables": 1086486,
+    "missing_set_to_zero": 0,
+    "missing_examples": [],
+    "bound_violations": 0,
+    "bound_examples": [],
+    "integrality_violations": 0,
+    "integrality_examples": [],
+    "row_violations_by_family": {},
+    "worst_row_violation": 4.605316128447612e-12,
+    "feasible": true,
+    "objective": 79733.08567162421
+  },
+  "start_objective": 79733.08567162421,
+  "generation_seconds": 1880.1323157999868
+}

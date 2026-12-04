@@ -1,0 +1,2829 @@
+{
+  "V01_base": {
+    "overrides": {},
+    "seed": 11,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2666.945267800033,
+        "bound": 2666.9452678000334,
+        "seconds": 17.18436269999802,
+        "integer_variables": 998
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2666.945267799547,
+        "bound": 2666.945267799547,
+        "seconds": 3.120266400001128,
+        "integer_variables": 998
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2666.9452677996173,
+        "bound": 2666.945267799617,
+        "seconds": 23.73231720000331,
+        "integer_variables": 743
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2666.9452677995496,
+        "bound": 2666.9452677995496,
+        "seconds": 7.143116899998859,
+        "integer_variables": 743
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 2.302491530770112e-12
+        },
+        "seconds": 0.000644500003545545
+      },
+      "audit": {
+        "variables": 1651,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 4.593658786689048e-12,
+        "feasible": true,
+        "objective_original_model": 2666.9452677996037,
+        "objective_cvar_reconciled": 2666.9452677996037,
+        "reconciled_feasible": true,
+        "var": 4.000000000000002,
+        "cvar": 4.000000000000002
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2666.9452677995637,
+        "bound": 2666.9452677995655,
+        "seconds": 53.320716499998525,
+        "integer_variables": 220
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2666.945267799545,
+        "bound": 2666.945267799545,
+        "seconds": 4.840385299998161,
+        "integer_variables": 220
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.3669065879184927e-12
+        },
+        "passengers": {
+          "scenarios": {
+            "2": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 184,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6337.568731913137,
+              "revenue_after": 6337.568731913136,
+              "revenue_change": -9.094947017729282e-13
+            },
+            "5": {
+              "UB": 0,
+              "UO": 4,
+              "columns": 166,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4597.033234038323,
+              "revenue_after": 4597.033234038325,
+              "revenue_change": 1.8189894035458565e-12
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 179,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4890.54915484674,
+              "revenue_after": 4890.54915484674,
+              "revenue_change": 0.0
+            }
+          },
+          "seconds": 0.005277399999613408
+        },
+        "seconds": 0.005895599999348633
+      },
+      "audit": {
+        "variables": 1651,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.3669065879184927e-12,
+        "feasible": true,
+        "objective_original_model": 2666.94526779955,
+        "objective_cvar_reconciled": 2666.94526779955,
+        "reconciled_feasible": true,
+        "var": 3.9999999999999996,
+        "cvar": 3.9999999999999996
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2666.945267799586,
+        "bound": 2666.9452677995864,
+        "seconds": 45.51765609999711,
+        "integer_variables": 220
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2666.945267799545,
+        "bound": 2666.945267799546,
+        "seconds": 7.114351800002623,
+        "integer_variables": 220
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 9.880984919163893e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "2": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 184,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6337.568731913338,
+              "revenue_after": 6337.568731913137,
+              "revenue_change": -2.0099832909181714e-10
+            },
+            "5": {
+              "UB": 0,
+              "UO": 4,
+              "columns": 166,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4597.033234038354,
+              "revenue_after": 4597.033234038325,
+              "revenue_change": -2.9103830456733704e-11
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 179,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4890.549154846674,
+              "revenue_after": 4890.54915484674,
+              "revenue_change": 6.548361852765083e-11
+            }
+          },
+          "seconds": 0.004957000004651491
+        },
+        "seconds": 0.0056208999958471395
+      },
+      "audit": {
+        "variables": 1651,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.952393967665557e-12,
+        "feasible": true,
+        "objective_original_model": 2666.945267799605,
+        "objective_cvar_reconciled": 2666.945267799605,
+        "reconciled_feasible": true,
+        "var": 4.0000000000000036,
+        "cvar": 4.0000000000000036
+      }
+    }
+  },
+  "V02_seed": {
+    "overrides": {},
+    "seed": 12,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2510.534468455996,
+        "bound": 2510.5344684559927,
+        "seconds": 14.328221100004157,
+        "integer_variables": 1002
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2510.534468457191,
+        "bound": 2510.534468457191,
+        "seconds": 0.8421531999993022,
+        "integer_variables": 1002
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2510.5344684571887,
+        "bound": 2510.5344684571915,
+        "seconds": 19.38616180000099,
+        "integer_variables": 747
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2510.534468457189,
+        "bound": 2510.534468457191,
+        "seconds": 0.8484862000041176,
+        "integer_variables": 747
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 0.0
+        },
+        "seconds": 0.0006561999980476685
+      },
+      "audit": {
+        "variables": 1615,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 0.0,
+        "feasible": true,
+        "objective_original_model": 2510.5344684571887,
+        "objective_cvar_reconciled": 2510.5344684571887,
+        "reconciled_feasible": true,
+        "var": 8.0,
+        "cvar": 8.0
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2510.5344684571915,
+        "bound": 2510.5344684571937,
+        "seconds": 29.399177399995096,
+        "integer_variables": 222
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2510.534468457191,
+        "bound": 2510.5344684571915,
+        "seconds": 1.3025724999970407,
+        "integer_variables": 222
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 3.907985046680551e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "0": {
+              "UB": 0,
+              "UO": 8,
+              "columns": 182,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5282.834038952677,
+              "revenue_after": 5282.834038952673,
+              "revenue_change": -3.637978807091713e-12
+            },
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 177,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5437.46873540743,
+              "revenue_after": 5437.468735407429,
+              "revenue_change": -9.094947017729282e-13
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 172,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4964.3467612142285,
+              "revenue_after": 4964.346761214229,
+              "revenue_change": 9.094947017729282e-13
+            }
+          },
+          "seconds": 0.005577700001595076
+        },
+        "seconds": 0.006220399998710491
+      },
+      "audit": {
+        "variables": 1615,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.5187850976872141e-13,
+        "feasible": true,
+        "objective_original_model": 2510.534468457191,
+        "objective_cvar_reconciled": 2510.534468457191,
+        "reconciled_feasible": true,
+        "var": 7.999999999999929,
+        "cvar": 7.999999999999929
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2510.534468457193,
+        "bound": 2510.534468457195,
+        "seconds": 34.75930810000136,
+        "integer_variables": 222
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2510.534468457251,
+        "bound": 2510.534468457251,
+        "seconds": 1.4854583999986062,
+        "integer_variables": 222
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 4.2810199829546036e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "0": {
+              "UB": 0,
+              "UO": 8,
+              "columns": 182,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5282.834038952674,
+              "revenue_after": 5282.834038952673,
+              "revenue_change": -9.094947017729282e-13
+            },
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 177,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5437.4687354074285,
+              "revenue_after": 5437.4687354074285,
+              "revenue_change": 0.0
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 172,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4964.346761214235,
+              "revenue_after": 4964.346761214229,
+              "revenue_change": -5.4569682106375694e-12
+            }
+          },
+          "seconds": 0.004965499996615108
+        },
+        "seconds": 0.005627400001685601
+      },
+      "audit": {
+        "variables": 1615,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.6928680679484387e-12,
+        "feasible": true,
+        "objective_original_model": 2510.534468457182,
+        "objective_cvar_reconciled": 2510.534468457182,
+        "reconciled_feasible": true,
+        "var": 8.0,
+        "cvar": 8.0
+      }
+    }
+  },
+  "V03_seed": {
+    "overrides": {},
+    "seed": 13,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2763.947523541017,
+        "bound": 2763.947523541011,
+        "seconds": 53.910151800002495,
+        "integer_variables": 1039
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2763.947523540981,
+        "bound": 2763.947523540975,
+        "seconds": 1.6442277999958606,
+        "integer_variables": 1039
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2763.947523541234,
+        "bound": 2763.9475235412306,
+        "seconds": 44.098910000000615,
+        "integer_variables": 784
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2763.947523540979,
+        "bound": 2763.9475235409755,
+        "seconds": 3.1959760000027018,
+        "integer_variables": 784
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 4.843458967229745e-12
+        },
+        "seconds": 0.0006369000038830563
+      },
+      "audit": {
+        "variables": 1698,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 4.523048602322888e-12,
+        "feasible": true,
+        "objective_original_model": 2763.9475235410923,
+        "objective_cvar_reconciled": 2763.9475235410923,
+        "reconciled_feasible": true,
+        "var": 9.0,
+        "cvar": 9.0
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2763.94752354101,
+        "bound": 2763.9475235410014,
+        "seconds": 117.78158090000215,
+        "integer_variables": 222
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2763.9475235416367,
+        "bound": 2763.947523541631,
+        "seconds": 7.881934099998034,
+        "integer_variables": 222
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 7.167599846980011e-12
+        },
+        "passengers": {
+          "scenarios": {
+            "2": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 191,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5775.731540110852,
+              "revenue_after": 5775.731540110851,
+              "revenue_change": -9.094947017729282e-13
+            },
+            "3": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 178,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5894.837237499585,
+              "revenue_after": 5894.837237499534,
+              "revenue_change": -5.093170329928398e-11
+            },
+            "6": {
+              "UB": 0,
+              "UO": 9,
+              "columns": 199,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5577.243131299167,
+              "revenue_after": 5577.243131299165,
+              "revenue_change": -1.8189894035458565e-12
+            }
+          },
+          "seconds": 0.005317399998602923
+        },
+        "seconds": 0.005956300003163051
+      },
+      "audit": {
+        "variables": 1698,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 9.238802315407672e-12,
+        "feasible": true,
+        "objective_original_model": 2763.9475235409864,
+        "objective_cvar_reconciled": 2763.9475235409864,
+        "reconciled_feasible": true,
+        "var": 9.0,
+        "cvar": 9.0
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2763.9475235409827,
+        "bound": 2763.9475235409764,
+        "seconds": 75.34679060000053,
+        "integer_variables": 222
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2763.947523540981,
+        "bound": 2763.9475235409745,
+        "seconds": 5.73342259999481,
+        "integer_variables": 222
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.6009416015094757e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "2": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 191,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5775.731540110852,
+              "revenue_after": 5775.731540110851,
+              "revenue_change": -9.094947017729282e-13
+            },
+            "3": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 178,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5894.837237499534,
+              "revenue_after": 5894.837237499534,
+              "revenue_change": 0.0
+            },
+            "6": {
+              "UB": 0,
+              "UO": 9,
+              "columns": 199,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5577.243131299167,
+              "revenue_after": 5577.243131299167,
+              "revenue_change": 0.0
+            }
+          },
+          "seconds": 0.005953799998678733
+        },
+        "seconds": 0.006671700000879355
+      },
+      "audit": {
+        "variables": 1698,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.179678742526704e-13,
+        "feasible": true,
+        "objective_original_model": 2763.947523540978,
+        "objective_cvar_reconciled": 2763.947523540978,
+        "reconciled_feasible": true,
+        "var": 9.0,
+        "cvar": 9.0
+      }
+    }
+  },
+  "V04_scarce_chargers": {
+    "overrides": {
+      "charging_facilities": 2
+    },
+    "seed": 14,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 131.29064145691223,
+        "bound": 131.29064145691333,
+        "seconds": 26.033764699997846,
+        "integer_variables": 987
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 131.2906414554236,
+        "bound": 131.29064145542225,
+        "seconds": 2.439285300002666,
+        "integer_variables": 987
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 131.29064150399233,
+        "bound": 131.2906415039915,
+        "seconds": 33.32479450000392,
+        "integer_variables": 732
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 131.2906414555017,
+        "bound": 131.29064145550092,
+        "seconds": 3.5737716000003275,
+        "integer_variables": 732
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.5173323581383857e-08
+        },
+        "seconds": 0.0006464999969466589
+      },
+      "audit": {
+        "variables": 1644,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.517332359757262e-08,
+        "feasible": true,
+        "objective_original_model": 131.29064158480548,
+        "objective_cvar_reconciled": 131.29064158480526,
+        "reconciled_feasible": true,
+        "var": 43.00000000000001,
+        "cvar": 43.00000000000001
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 131.29064280261082,
+        "bound": 131.29064280260823,
+        "seconds": 165.62256440000056,
+        "integer_variables": 223
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 131.2906414554576,
+        "bound": 131.29064145545692,
+        "seconds": 7.185345700003381,
+        "integer_variables": 223
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 3.102299683810372e-08
+        },
+        "passengers": {
+          "scenarios": {
+            "1": {
+              "UB": 0,
+              "UO": 43,
+              "columns": 188,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4681.669086104952,
+              "revenue_after": 4681.669086104952,
+              "revenue_change": 0.0
+            },
+            "3": {
+              "UB": 0,
+              "UO": 3,
+              "columns": 176,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5243.672260111742,
+              "revenue_after": 5243.672260113182,
+              "revenue_change": 1.4406396076083183e-09
+            },
+            "5": {
+              "UB": 0,
+              "UO": 14,
+              "columns": 151,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4487.64932008219,
+              "revenue_after": 4487.649317926185,
+              "revenue_change": -2.1560044842772186e-06
+            }
+          },
+          "seconds": 0.005269000001135282
+        },
+        "seconds": 0.005915399997320492
+      },
+      "audit": {
+        "variables": 1644,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.2399325033385367e-07,
+        "feasible": true,
+        "objective_original_model": 131.2906414553513,
+        "objective_cvar_reconciled": 131.2906414553513,
+        "reconciled_feasible": true,
+        "var": 43.0,
+        "cvar": 43.0
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 131.29064146690007,
+        "bound": 131.29064146689927,
+        "seconds": 94.09487639999861,
+        "integer_variables": 223
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 131.2906414554559,
+        "bound": 131.29064145545544,
+        "seconds": 5.408053600003768,
+        "integer_variables": 223
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 2.8640623206399596e-10
+        },
+        "passengers": {
+          "scenarios": {
+            "1": {
+              "UB": 0,
+              "UO": 43,
+              "columns": 188,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4681.669086109585,
+              "revenue_after": 4681.669086104952,
+              "revenue_change": -4.6329660108312964e-09
+            },
+            "3": {
+              "UB": 0,
+              "UO": 3,
+              "columns": 176,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5243.672260139609,
+              "revenue_after": 5243.672260113181,
+              "revenue_change": -2.6427187549415976e-08
+            },
+            "5": {
+              "UB": 0,
+              "UO": 14,
+              "columns": 151,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4487.64931792384,
+              "revenue_after": 4487.649317926185,
+              "revenue_change": 2.345586835872382e-09
+            }
+          },
+          "seconds": 0.0059559000001172535
+        },
+        "seconds": 0.00661499999841908
+      },
+      "audit": {
+        "variables": 1644,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.596714037712445e-10,
+        "feasible": true,
+        "objective_original_model": 131.29064145576558,
+        "objective_cvar_reconciled": 131.29064145576558,
+        "reconciled_feasible": true,
+        "var": 43.0,
+        "cvar": 43.0
+      }
+    }
+  },
+  "V05_scarce_fleet": {
+    "overrides": {
+      "max_initial_fleet": 2
+    },
+    "seed": 15,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2755.5988741481756,
+        "bound": 2755.5988741481733,
+        "seconds": 18.173529200001212,
+        "integer_variables": 1046
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2755.5988741481715,
+        "bound": 2755.598874148173,
+        "seconds": 0.25834089999989374,
+        "integer_variables": 1046
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2755.5988741481697,
+        "bound": 2755.59887414817,
+        "seconds": 15.610782299998391,
+        "integer_variables": 791
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2755.5988741481697,
+        "bound": 2755.598874148173,
+        "seconds": 0.16276289999950677,
+        "integer_variables": 791
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 8.006928453596629e-13
+        },
+        "seconds": 0.0006385000015143305
+      },
+      "audit": {
+        "variables": 1747,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.8189894035458565e-12,
+        "feasible": true,
+        "objective_original_model": 2755.5988741481733,
+        "objective_cvar_reconciled": 2755.5988741481733,
+        "reconciled_feasible": true,
+        "var": 17.0,
+        "cvar": 17.0
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2755.5988741481738,
+        "bound": 2755.5988741481747,
+        "seconds": 21.718725699996867,
+        "integer_variables": 224
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2755.5988741481724,
+        "bound": 2755.598874148173,
+        "seconds": 0.49364950000017416,
+        "integer_variables": 224
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.2434497875801753e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "2": {
+              "UB": 0,
+              "UO": 17,
+              "columns": 194,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5601.098023806602,
+              "revenue_after": 5601.0980238065995,
+              "revenue_change": -2.7284841053187847e-12
+            },
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 189,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6073.326826461725,
+              "revenue_after": 6073.326826461724,
+              "revenue_change": -1.8189894035458565e-12
+            },
+            "5": {
+              "UB": 0,
+              "UO": 1,
+              "columns": 190,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6600.413569378865,
+              "revenue_after": 6600.413569378861,
+              "revenue_change": -3.637978807091713e-12
+            }
+          },
+          "seconds": 0.00774729999830015
+        },
+        "seconds": 0.008441999998467509
+      },
+      "audit": {
+        "variables": 1747,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 4.263256414560601e-14,
+        "feasible": true,
+        "objective_original_model": 2755.598874148173,
+        "objective_cvar_reconciled": 2755.598874148173,
+        "reconciled_feasible": true,
+        "var": 16.999999999999996,
+        "cvar": 16.999999999999996
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2755.5988741481738,
+        "bound": 2755.5988741481747,
+        "seconds": 16.647251000002143,
+        "integer_variables": 224
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2755.5988741481688,
+        "bound": 2755.598874148173,
+        "seconds": 0.20311849999416154,
+        "integer_variables": 224
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.3322676295501878e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "2": {
+              "UB": 0,
+              "UO": 17,
+              "columns": 194,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5601.098023806602,
+              "revenue_after": 5601.0980238065995,
+              "revenue_change": -2.7284841053187847e-12
+            },
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 189,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6073.326826461724,
+              "revenue_after": 6073.326826461724,
+              "revenue_change": 0.0
+            },
+            "5": {
+              "UB": 0,
+              "UO": 1,
+              "columns": 190,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6600.413569378863,
+              "revenue_after": 6600.413569378861,
+              "revenue_change": -1.8189894035458565e-12
+            }
+          },
+          "seconds": 0.0056072000006679446
+        },
+        "seconds": 0.00639460000093095
+      },
+      "audit": {
+        "variables": 1747,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 5.3290705182007514e-14,
+        "feasible": true,
+        "objective_original_model": 2755.5988741481738,
+        "objective_cvar_reconciled": 2755.5988741481738,
+        "reconciled_feasible": true,
+        "var": 16.999999999999986,
+        "cvar": 16.999999999999986
+      }
+    }
+  },
+  "V06_high_demand": {
+    "overrides": {
+      "total_passengers": 160
+    },
+    "seed": 16,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3033.7406107992438,
+        "bound": 3033.7406107992447,
+        "seconds": 67.8864293000006,
+        "integer_variables": 1140
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3033.740610795967,
+        "bound": 3033.7406107959678,
+        "seconds": 5.991214499998023,
+        "integer_variables": 1140
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3033.7406107958313,
+        "bound": 3033.740610795832,
+        "seconds": 40.62070049999602,
+        "integer_variables": 885
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3033.740610795963,
+        "bound": 3033.740610795967,
+        "seconds": 3.315139199999976,
+        "integer_variables": 885
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 6.9044769901438485e-12
+        },
+        "seconds": 0.0006722999969497323
+      },
+      "audit": {
+        "variables": 2037,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 9.315881399629689e-12,
+        "feasible": true,
+        "objective_original_model": 3033.740610795775,
+        "objective_cvar_reconciled": 3033.740610795775,
+        "reconciled_feasible": true,
+        "var": 45.99999999999987,
+        "cvar": 45.99999999999987
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3033.7406107960537,
+        "bound": 3033.740610796056,
+        "seconds": 190.15385650000098,
+        "integer_variables": 224
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3033.740610795974,
+        "bound": 3033.7406107959764,
+        "seconds": 14.502485500001058,
+        "integer_variables": 224
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 5.209166431541234e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "0": {
+              "UB": 0,
+              "UO": 46,
+              "columns": 228,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 8627.537342756925,
+              "revenue_after": 8627.537342756925,
+              "revenue_change": 0.0
+            },
+            "5": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 223,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 11570.84933209623,
+              "revenue_after": 11570.849332096217,
+              "revenue_change": -1.2732925824820995e-11
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 216,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 7650.902914590995,
+              "revenue_after": 7650.902914590925,
+              "revenue_change": -7.003109203651547e-11
+            }
+          },
+          "seconds": 0.004415300005348399
+        },
+        "seconds": 0.004814699997950811
+      },
+      "audit": {
+        "variables": 2037,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.0693668173189508e-12,
+        "feasible": true,
+        "objective_original_model": 3033.7406107960064,
+        "objective_cvar_reconciled": 3033.7406107960064,
+        "reconciled_feasible": true,
+        "var": 46.000000000000014,
+        "cvar": 46.000000000000014
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3033.7406107959837,
+        "bound": 3033.740610795983,
+        "seconds": 97.39592000000266,
+        "integer_variables": 224
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3033.740610795965,
+        "bound": 3033.7406107959678,
+        "seconds": 12.073114399994665,
+        "integer_variables": 224
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 8.526512829121202e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "0": {
+              "UB": 0,
+              "UO": 46,
+              "columns": 228,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 8627.537342756936,
+              "revenue_after": 8627.537342756925,
+              "revenue_change": -1.0913936421275139e-11
+            },
+            "5": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 223,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 11570.849332096217,
+              "revenue_after": 11570.849332096217,
+              "revenue_change": 0.0
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 216,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 7650.902914590937,
+              "revenue_after": 7650.902914590925,
+              "revenue_change": -1.1823431123048067e-11
+            }
+          },
+          "seconds": 0.005471600001328625
+        },
+        "seconds": 0.005945900004007854
+      },
+      "audit": {
+        "variables": 2037,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.375077994860476e-13,
+        "feasible": true,
+        "objective_original_model": 3033.7406107959737,
+        "objective_cvar_reconciled": 3033.7406107959737,
+        "reconciled_feasible": true,
+        "var": 45.99999999999985,
+        "cvar": 45.99999999999985
+      }
+    }
+  },
+  "V07_risk_neutral": {
+    "overrides": {
+      "cvar": {
+        "weight": 0.0
+      }
+    },
+    "seed": 17,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2754.4236424344144,
+        "bound": 2754.4236424344167,
+        "seconds": 24.078959899998154,
+        "integer_variables": 992
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2754.4236424331834,
+        "bound": 2754.423642433184,
+        "seconds": 0.6779127999980119,
+        "integer_variables": 992
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2754.423642433393,
+        "bound": 2754.4236424333917,
+        "seconds": 26.200439799999003,
+        "integer_variables": 737
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2754.4236424331834,
+        "bound": 2754.423642433184,
+        "seconds": 2.106190099999367,
+        "integer_variables": 737
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.5227819005758647e-12
+        },
+        "seconds": 0.0007035000016912818
+      },
+      "audit": {
+        "variables": 1693,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 7.497114040688757e-12,
+        "feasible": true,
+        "objective_original_model": 2754.4236424334176,
+        "objective_cvar_reconciled": 2754.4236424334176,
+        "reconciled_feasible": true,
+        "var": 0.0,
+        "cvar": 0.0
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2754.42364243323,
+        "bound": 2754.423642433232,
+        "seconds": 122.5477882999985,
+        "integer_variables": 225
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2754.4236424331834,
+        "bound": 2754.423642433184,
+        "seconds": 7.079254500000388,
+        "integer_variables": 225
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 6.312062003140128e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "1": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 169,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5655.34339609358,
+              "revenue_after": 5655.343396093631,
+              "revenue_change": 5.093170329928398e-11
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 169,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5486.294984844856,
+              "revenue_after": 5486.294984844892,
+              "revenue_change": 3.54702933691442e-11
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 180,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4810.828529182258,
+              "revenue_after": 4810.828529182067,
+              "revenue_change": -1.9099388737231493e-10
+            }
+          },
+          "seconds": 0.005480500003613997
+        },
+        "seconds": 0.006177100003696978
+      },
+      "audit": {
+        "variables": 1693,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 4.013678278624866e-12,
+        "feasible": true,
+        "objective_original_model": 2754.423642433186,
+        "objective_cvar_reconciled": 2754.423642433186,
+        "reconciled_feasible": true,
+        "var": 2.5099055499309918e-14,
+        "cvar": 2.5099055499309918e-14
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2754.4236424333167,
+        "bound": 2754.423642433318,
+        "seconds": 90.67612910000025,
+        "integer_variables": 225
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2754.4236424331834,
+        "bound": 2754.423642433183,
+        "seconds": 2.9090798999968683,
+        "integer_variables": 225
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 3.66310661623786e-11
+        },
+        "passengers": {
+          "scenarios": {
+            "1": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 169,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5655.343396092115,
+              "revenue_after": 5655.343396093631,
+              "revenue_change": 1.5161276678554714e-09
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 169,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5486.2949848450735,
+              "revenue_after": 5486.294984844892,
+              "revenue_change": -1.8189894035458565e-10
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 180,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4810.828529183757,
+              "revenue_after": 4810.828529182067,
+              "revenue_change": -1.6907506505958736e-09
+            }
+          },
+          "seconds": 0.003633699998317752
+        },
+        "seconds": 0.0041551000031176955
+      },
+      "audit": {
+        "variables": 1693,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.0121770088744597e-10,
+        "feasible": true,
+        "objective_original_model": 2754.423642432855,
+        "objective_cvar_reconciled": 2754.423642432855,
+        "reconciled_feasible": true,
+        "var": 0.0,
+        "cvar": 0.0
+      }
+    }
+  },
+  "V08_alpha080_w50": {
+    "overrides": {
+      "cvar": {
+        "alpha": 0.8,
+        "weight": 50.0
+      }
+    },
+    "seed": 18,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2899.6786933541366,
+        "bound": 2899.678693354134,
+        "seconds": 28.801442999996652,
+        "integer_variables": 999
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2899.678693354137,
+        "bound": 2899.678693354134,
+        "seconds": 2.9736177000013413,
+        "integer_variables": 999
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2899.6786933541316,
+        "bound": 2899.678693354129,
+        "seconds": 40.456245199995465,
+        "integer_variables": 744
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2899.678693354156,
+        "bound": 2899.6786933541543,
+        "seconds": 6.690310300000419,
+        "integer_variables": 744
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 5.044853423896711e-12
+        },
+        "seconds": 0.0006633000011788681
+      },
+      "audit": {
+        "variables": 1758,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.5980994305664353e-11,
+        "feasible": true,
+        "objective_original_model": 2899.6786933541352,
+        "objective_cvar_reconciled": 2899.6786933541352,
+        "reconciled_feasible": true,
+        "var": 0.0,
+        "cvar": 0.0
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2899.678693354141,
+        "bound": 2899.678693354139,
+        "seconds": 64.18934430000081,
+        "integer_variables": 226
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2899.6786933541352,
+        "bound": 2899.678693354134,
+        "seconds": 9.124146900001506,
+        "integer_variables": 226
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 2.575717417130354e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "3": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 176,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6098.29818339176,
+              "revenue_after": 6098.298183391753,
+              "revenue_change": -7.275957614183426e-12
+            },
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 178,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5391.994662180292,
+              "revenue_after": 5391.994662180292,
+              "revenue_change": 0.0
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 170,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5128.422635382444,
+              "revenue_after": 5128.422635382436,
+              "revenue_change": -8.185452315956354e-12
+            }
+          },
+          "seconds": 0.005212199997913558
+        },
+        "seconds": 0.005858900003659073
+      },
+      "audit": {
+        "variables": 1758,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.0302869668521453e-13,
+        "feasible": true,
+        "objective_original_model": 2899.678693354134,
+        "objective_cvar_reconciled": 2899.678693354134,
+        "reconciled_feasible": true,
+        "var": 0.0,
+        "cvar": 0.0
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2899.6786933542376,
+        "bound": 2899.678693354237,
+        "seconds": 84.51339539999753,
+        "integer_variables": 226
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2899.678693354144,
+        "bound": 2899.6786933541393,
+        "seconds": 10.068808800002444,
+        "integer_variables": 226
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.9237944570704713e-12
+        },
+        "passengers": {
+          "scenarios": {
+            "3": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 176,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6098.298183391753,
+              "revenue_after": 6098.298183391753,
+              "revenue_change": 0.0
+            },
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 178,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5391.994662180816,
+              "revenue_after": 5391.994662180292,
+              "revenue_change": -5.238689482212067e-10
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 170,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5128.422635382438,
+              "revenue_after": 5128.422635382436,
+              "revenue_change": -1.8189894035458565e-12
+            }
+          },
+          "seconds": 0.004732100002001971
+        },
+        "seconds": 0.005381000002671499
+      },
+      "audit": {
+        "variables": 1758,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.9521051441984127e-12,
+        "feasible": true,
+        "objective_original_model": 2899.678693354134,
+        "objective_cvar_reconciled": 2899.678693354134,
+        "reconciled_feasible": true,
+        "var": 0.0,
+        "cvar": 0.0
+      }
+    }
+  },
+  "V09_alpha095": {
+    "overrides": {
+      "cvar": {
+        "alpha": 0.95
+      }
+    },
+    "seed": 19,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2818.505217158438,
+        "bound": 2818.5052171584375,
+        "seconds": 32.934431399997266,
+        "integer_variables": 1036
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2818.5052171584352,
+        "bound": 2818.505217158461,
+        "seconds": 1.7937412000028417,
+        "integer_variables": 1036
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2818.5052171805855,
+        "bound": 2818.50521718059,
+        "seconds": 35.62785799999983,
+        "integer_variables": 781
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2818.505217158632,
+        "bound": 2818.505217158635,
+        "seconds": 8.229523699999845,
+        "integer_variables": 781
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 6.04016725525014e-10
+        },
+        "seconds": 0.0006342999986372888
+      },
+      "audit": {
+        "variables": 1770,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 6.040168365473164e-10,
+        "feasible": true,
+        "objective_original_model": 2818.505217171526,
+        "objective_cvar_reconciled": 2818.505217171526,
+        "reconciled_feasible": true,
+        "var": 14.0,
+        "cvar": 14.0
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2818.505218636293,
+        "bound": 2818.505218636293,
+        "seconds": 110.86039449999953,
+        "integer_variables": 225
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2818.5052171584384,
+        "bound": 2818.5052171584384,
+        "seconds": 6.294750599998224,
+        "integer_variables": 225
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 8.77974248858493e-08
+        },
+        "passengers": {
+          "scenarios": {
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 188,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6521.254154862852,
+              "revenue_after": 6521.254150840379,
+              "revenue_change": -4.022473149234429e-06
+            },
+            "5": {
+              "UB": 0,
+              "UO": 14,
+              "columns": 191,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6696.110959874664,
+              "revenue_after": 6696.110960029149,
+              "revenue_change": 1.5448495105374604e-07
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 183,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5577.6897170491475,
+              "revenue_after": 5577.689717068203,
+              "revenue_change": 1.9055732991546392e-08
+            }
+          },
+          "seconds": 0.006031199998687953
+        },
+        "seconds": 0.006675899996480439
+      },
+      "audit": {
+        "variables": 1770,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.5006940635184947e-07,
+        "feasible": true,
+        "objective_original_model": 2818.505217158909,
+        "objective_cvar_reconciled": 2818.505217158909,
+        "reconciled_feasible": true,
+        "var": 14.0,
+        "cvar": 14.0
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 2818.5052171584703,
+        "bound": 2818.505217158475,
+        "seconds": 73.71960200000467,
+        "integer_variables": 225
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 2818.505217158441,
+        "bound": 2818.505217158443,
+        "seconds": 7.363539099998889,
+        "integer_variables": 225
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 6.750155989720952e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "4": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 188,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6521.254150840381,
+              "revenue_after": 6521.254150840379,
+              "revenue_change": -1.8189894035458565e-12
+            },
+            "5": {
+              "UB": 0,
+              "UO": 14,
+              "columns": 191,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 6696.110960029157,
+              "revenue_after": 6696.110960029149,
+              "revenue_change": -7.275957614183426e-12
+            },
+            "6": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 183,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 5577.689717068258,
+              "revenue_after": 5577.689717068202,
+              "revenue_change": -5.547917680814862e-11
+            }
+          },
+          "seconds": 0.005899900002987124
+        },
+        "seconds": 0.006553699997311924
+      },
+      "audit": {
+        "variables": 1770,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.149302875091962e-12,
+        "feasible": true,
+        "objective_original_model": 2818.505217158431,
+        "objective_cvar_reconciled": 2818.505217158431,
+        "reconciled_feasible": true,
+        "var": 14.0,
+        "cvar": 14.0
+      }
+    }
+  },
+  "V10_scarce_departures_chargers": {
+    "overrides": {
+      "max_departures": 2,
+      "charging_facilities": 3
+    },
+    "seed": 20,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 1565.746713304975,
+        "bound": 1565.7467133049768,
+        "seconds": 17.19378809999762,
+        "integer_variables": 982
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 1565.7467133049427,
+        "bound": 1565.746713304943,
+        "seconds": 0.7342141000044649,
+        "integer_variables": 982
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 1565.7467133053842,
+        "bound": 1565.746713305382,
+        "seconds": 18.26306620000105,
+        "integer_variables": 727
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 1565.74671330494,
+        "bound": 1565.7467133049431,
+        "seconds": 1.0880938999980572,
+        "integer_variables": 727
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 3.3159697210294325e-11
+        },
+        "seconds": 0.0006356000012601726
+      },
+      "audit": {
+        "variables": 1489,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.3159697210294325e-11,
+        "feasible": true,
+        "objective_original_model": 1565.7467133047858,
+        "objective_cvar_reconciled": 1565.7467133047858,
+        "reconciled_feasible": true,
+        "var": 11.00000000000001,
+        "cvar": 11.00000000000001
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 1565.7467133049445,
+        "bound": 1565.7467133049454,
+        "seconds": 14.177738799997314,
+        "integer_variables": 219
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 1565.7467133049427,
+        "bound": 1565.746713304943,
+        "seconds": 0.7211268000028213,
+        "integer_variables": 219
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.5987211554602254e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "5": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 165,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4113.576910593598,
+              "revenue_after": 4113.576910593597,
+              "revenue_change": -9.094947017729282e-13
+            },
+            "6": {
+              "UB": 0,
+              "UO": 8,
+              "columns": 177,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4701.891198838966,
+              "revenue_after": 4701.891198838968,
+              "revenue_change": 1.8189894035458565e-12
+            },
+            "7": {
+              "UB": 0,
+              "UO": 11,
+              "columns": 172,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4685.691140968837,
+              "revenue_after": 4685.691140968833,
+              "revenue_change": -4.547473508864641e-12
+            }
+          },
+          "seconds": 0.005393599996750709
+        },
+        "seconds": 0.006101300001319032
+      },
+      "audit": {
+        "variables": 1489,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 5.861977570020827e-14,
+        "feasible": true,
+        "objective_original_model": 1565.7467133049427,
+        "objective_cvar_reconciled": 1565.7467133049427,
+        "reconciled_feasible": true,
+        "var": 10.999999999999943,
+        "cvar": 10.999999999999943
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 1565.7467133049536,
+        "bound": 1565.7467133049531,
+        "seconds": 14.658029300000635,
+        "integer_variables": 219
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 1565.7467133049427,
+        "bound": 1565.7467133049431,
+        "seconds": 0.5759226000009221,
+        "integer_variables": 219
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 9.534040223968642e-14
+        },
+        "passengers": {
+          "scenarios": {
+            "5": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 165,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4113.576910593603,
+              "revenue_after": 4113.576910593597,
+              "revenue_change": -6.366462912410498e-12
+            },
+            "6": {
+              "UB": 0,
+              "UO": 8,
+              "columns": 177,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4701.891198838967,
+              "revenue_after": 4701.891198838967,
+              "revenue_change": 0.0
+            },
+            "7": {
+              "UB": 0,
+              "UO": 11,
+              "columns": 172,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4685.691140968858,
+              "revenue_after": 4685.691140968833,
+              "revenue_change": -2.546585164964199e-11
+            }
+          },
+          "seconds": 0.005477600003359839
+        },
+        "seconds": 0.006168299994897097
+      },
+      "audit": {
+        "variables": 1489,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 3.943512183468556e-13,
+        "feasible": true,
+        "objective_original_model": 1565.746713304945,
+        "objective_cvar_reconciled": 1565.746713304945,
+        "reconciled_feasible": true,
+        "var": 10.999999999999893,
+        "cvar": 10.999999999999893
+      }
+    }
+  },
+  "V11_booking60_high_demand": {
+    "overrides": {
+      "booking_share": 0.6,
+      "total_passengers": 140
+    },
+    "seed": 21,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3955.8976770336185,
+        "bound": 3955.8976770336185,
+        "seconds": 34.47663240000111,
+        "integer_variables": 1085
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3955.8976769783685,
+        "bound": 3955.8976769783676,
+        "seconds": 1.5894381000034628,
+        "integer_variables": 1085
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3955.8976769788705,
+        "bound": 3955.897676978867,
+        "seconds": 62.75478419999854,
+        "integer_variables": 830
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3955.8976769784267,
+        "bound": 3955.8976769784244,
+        "seconds": 8.843043900000339,
+        "integer_variables": 830
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 4.406031095527396e-11
+        },
+        "seconds": 0.0006589999975403771
+      },
+      "audit": {
+        "variables": 1861,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 8.327560863108374e-11,
+        "feasible": true,
+        "objective_original_model": 3955.8976769792534,
+        "objective_cvar_reconciled": 3955.897676979254,
+        "reconciled_feasible": true,
+        "var": 4.999999999999979,
+        "cvar": 4.999999999999979
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3955.8976769784076,
+        "bound": 3955.897676978405,
+        "seconds": 74.87186420000216,
+        "integer_variables": 222
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3955.8976769783476,
+        "bound": 3955.8976769783458,
+        "seconds": 9.516292599997541,
+        "integer_variables": 222
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.91402449445377e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "1": {
+              "UB": 0,
+              "UO": 4,
+              "columns": 212,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 8288.100762952345,
+              "revenue_after": 8288.100762952334,
+              "revenue_change": -1.0913936421275139e-11
+            },
+            "6": {
+              "UB": 0,
+              "UO": 5,
+              "columns": 205,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 7799.448609542597,
+              "revenue_after": 7799.4486095425555,
+              "revenue_change": -4.18367562815547e-11
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 197,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 7630.846784062854,
+              "revenue_after": 7630.846784062855,
+              "revenue_change": 9.094947017729282e-13
+            }
+          },
+          "seconds": 0.007962199997564312
+        },
+        "seconds": 0.008909700001822785
+      },
+      "audit": {
+        "variables": 1861,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 7.65609797781508e-13,
+        "feasible": true,
+        "objective_original_model": 3955.8976769783503,
+        "objective_cvar_reconciled": 3955.8976769783503,
+        "reconciled_feasible": true,
+        "var": 4.999999999999296,
+        "cvar": 4.999999999999296
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": 3955.897676978393,
+        "bound": 3955.897676978383,
+        "seconds": 48.2409142999968,
+        "integer_variables": 222
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": 3955.897676978335,
+        "bound": 3955.8976769783367,
+        "seconds": 5.351682100001199,
+        "integer_variables": 222
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 7.958078640513122e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "1": {
+              "UB": 0,
+              "UO": 4,
+              "columns": 212,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 8288.100762952334,
+              "revenue_after": 8288.100762952334,
+              "revenue_change": 0.0
+            },
+            "6": {
+              "UB": 0,
+              "UO": 5,
+              "columns": 205,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 7799.448609542651,
+              "revenue_after": 7799.448609542556,
+              "revenue_change": -9.458744898438454e-11
+            },
+            "7": {
+              "UB": 0,
+              "UO": 0,
+              "columns": 197,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 7630.846784062888,
+              "revenue_after": 7630.846784062856,
+              "revenue_change": -3.183231456205249e-11
+            }
+          },
+          "seconds": 0.006364200002280995
+        },
+        "seconds": 0.007034900001599453
+      },
+      "audit": {
+        "variables": 1861,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 2.3936408410918375e-12,
+        "feasible": true,
+        "objective_original_model": 3955.8976769783358,
+        "objective_cvar_reconciled": 3955.8976769783358,
+        "reconciled_feasible": true,
+        "var": 5.0,
+        "cvar": 5.0
+      }
+    }
+  },
+  "V12_scarce_all_risk_neutral": {
+    "overrides": {
+      "max_initial_fleet": 2,
+      "charging_facilities": 2,
+      "cvar": {
+        "weight": 0.0
+      }
+    },
+    "seed": 22,
+    "F0": {
+      "record": {
+        "status": "Optimal",
+        "objective": -981.9025372419377,
+        "bound": -981.9025372419367,
+        "seconds": 9.082727799999702,
+        "integer_variables": 1021
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": -981.9025372422038,
+        "bound": -981.9025372422043,
+        "seconds": 0.5611387000026298,
+        "integer_variables": 1021
+      },
+      "recovery": null,
+      "audit": null
+    },
+    "F1": {
+      "record": {
+        "status": "Optimal",
+        "objective": -981.9025372421315,
+        "bound": -981.9025372421319,
+        "seconds": 9.256789500002924,
+        "integer_variables": 766
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": -981.9025372422045,
+        "bound": -981.9025372422049,
+        "seconds": 0.4949739000003319,
+        "integer_variables": 766
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 2.5956765625778644e-09
+        },
+        "seconds": 0.0006350999974529259
+      },
+      "audit": {
+        "variables": 1636,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.6420873549805037e-09,
+        "feasible": true,
+        "objective_original_model": -981.9025372421346,
+        "objective_cvar_reconciled": -981.9025372421346,
+        "reconciled_feasible": true,
+        "var": 42.999999999999986,
+        "cvar": 42.999999999999986
+      }
+    },
+    "F2": {
+      "record": {
+        "status": "Optimal",
+        "objective": -981.9025372421474,
+        "bound": -981.9025372421482,
+        "seconds": 3.522386299999198,
+        "integer_variables": 220
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": -981.902537242204,
+        "bound": -981.9025372422043,
+        "seconds": 0.6687174000035156,
+        "integer_variables": 220
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 1.1335377081422848e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "0": {
+              "UB": 0,
+              "UO": 43,
+              "columns": 194,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4100.056367337681,
+              "revenue_after": 4100.056367337689,
+              "revenue_change": 8.185452315956354e-12
+            },
+            "2": {
+              "UB": 2,
+              "UO": 29,
+              "columns": 180,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 3208.9509627764255,
+              "revenue_after": 3208.9509627763955,
+              "revenue_change": -3.001332515850663e-11
+            },
+            "6": {
+              "UB": 0,
+              "UO": 17,
+              "columns": 178,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4423.516182156665,
+              "revenue_after": 4423.516182156666,
+              "revenue_change": 9.094947017729282e-13
+            }
+          },
+          "seconds": 0.006405300002370495
+        },
+        "seconds": 0.007114500003808644
+      },
+      "audit": {
+        "variables": 1636,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 8.455458555545192e-13,
+        "feasible": true,
+        "objective_original_model": -981.90253724221,
+        "objective_cvar_reconciled": -981.90253724221,
+        "reconciled_feasible": true,
+        "var": 43.00000000000014,
+        "cvar": 43.00000000000014
+      }
+    },
+    "F3": {
+      "record": {
+        "status": "Optimal",
+        "objective": -981.9025372416577,
+        "bound": -981.9025372416585,
+        "seconds": 8.404501299999538,
+        "integer_variables": 220
+      },
+      "fixed": {
+        "status": "Optimal",
+        "objective": -981.9025372422038,
+        "bound": -981.9025372422043,
+        "seconds": 0.48464229999808595,
+        "integer_variables": 220
+      },
+      "recovery": {
+        "implied": {
+          "changed": {
+            "added_departures": 0,
+            "cancelled_departures": 0,
+            "emergency_capacity": 0,
+            "deployed_initial": 0
+          },
+          "max_abs_change": 3.1978987337783356e-13
+        },
+        "passengers": {
+          "scenarios": {
+            "0": {
+              "UB": 0,
+              "UO": 43,
+              "columns": 194,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4100.056367337695,
+              "revenue_after": 4100.056367337689,
+              "revenue_change": -5.4569682106375694e-12
+            },
+            "2": {
+              "UB": 2,
+              "UO": 29,
+              "columns": 180,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 3208.9509627773423,
+              "revenue_after": 3208.9509627763955,
+              "revenue_change": -9.467839845456183e-10
+            },
+            "6": {
+              "UB": 0,
+              "UO": 17,
+              "columns": 178,
+              "fractional_values_before": 0,
+              "max_integrality_gap_lp": 0.0,
+              "basis_valid": true,
+              "revenue_before": 4423.516182156661,
+              "revenue_after": 4423.516182156667,
+              "revenue_change": 6.366462912410498e-12
+            }
+          },
+          "seconds": 0.005975600004603621
+        },
+        "seconds": 0.006623299996135756
+      },
+      "audit": {
+        "variables": 1636,
+        "missing_set_to_zero": 0,
+        "missing_examples": [],
+        "bound_violations": 0,
+        "bound_examples": [],
+        "integrality_violations": 0,
+        "integrality_examples": [],
+        "row_violations_by_family": {},
+        "worst_row_violation": 1.2363443602225743e-12,
+        "feasible": true,
+        "objective_original_model": -981.9025372422055,
+        "objective_cvar_reconciled": -981.9025372422055,
+        "reconciled_feasible": true,
+        "var": 42.999999999999964,
+        "cvar": 42.999999999999964
+      }
+    }
+  }
+}

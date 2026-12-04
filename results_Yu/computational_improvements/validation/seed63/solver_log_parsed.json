@@ -1,0 +1,58 @@
+{
+  "available": true,
+  "trace": [
+    {
+      "source": "",
+      "nodes": 0.0,
+      "time_s": 3.0,
+      "best_bound": 423085.629907,
+      "incumbent": 83638.304778,
+      "gap_pct": 405.85
+    },
+    {
+      "source": "",
+      "nodes": 1.0,
+      "time_s": 55.9,
+      "best_bound": 86437.29076,
+      "incumbent": 83638.304778,
+      "gap_pct": 3.35
+    }
+  ],
+  "original": {
+    "rows": 33054,
+    "cols": 226992,
+    "nonzeros": 500800,
+    "integer": 6710,
+    "binary": 0
+  },
+  "presolved": {
+    "rows": 32237,
+    "rows_removed": 817,
+    "cols": 226779,
+    "cols_removed": 213,
+    "nonzeros": 496820,
+    "nonzeros_removed": 3980
+  },
+  "presolved_types": {
+    "cols": 226779,
+    "binary": 2,
+    "integer": 6707,
+    "implied_integer": 1529,
+    "continuous": 218541
+  },
+  "thread_line": "Thread count: 16 available cores, 24 logical processors, using up to 16 workers across 16 threads.",
+  "time_to_first_incumbent_s": 3.0,
+  "first_incumbent": 83638.304778,
+  "report": {
+    "status": "Optimal",
+    "primal_bound_min_sense": -83638.3047781,
+    "dual_bound_min_sense": -86437.2907598,
+    "gap": "3.35% (tolerance: 5%)",
+    "timing_total_s": 55.91,
+    "presolve_s": 0.74,
+    "solve_s": 55.17,
+    "postsolve_s": 0.0,
+    "nodes": 1,
+    "lp_iterations": 95834
+  }
+}

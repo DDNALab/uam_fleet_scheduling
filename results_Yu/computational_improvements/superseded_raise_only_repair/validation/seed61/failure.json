@@ -1,0 +1,266 @@
+{
+  "name": "validation/seed61",
+  "argv": [
+    "run_full.py",
+    "--name",
+    "validation/seed61",
+    "--seed",
+    "61",
+    "--relax-implied-integers",
+    "--passenger-flow",
+    "--warm-start",
+    "consensus-mean",
+    "--ws-subset-time",
+    "300",
+    "--ws-subset-gap",
+    "0.01",
+    "--ws-recourse-time",
+    "120",
+    "--ws-recourse-gap",
+    "0.002",
+    "--ws-parallel"
+  ],
+  "options": {
+    "relax_implied_integers": true,
+    "passenger_flow": true,
+    "tight_bounds": false,
+    "release_inequalities": false
+  },
+  "warm_start": "consensus-mean",
+  "solver_profile": "default",
+  "highs_options": {},
+  "budget_seconds": 3600.0,
+  "gap_target": 0.05,
+  "threads": 16,
+  "instance": {
+    "seed": 61,
+    "raw": 50,
+    "retained": 10,
+    "no_reduction": false
+  },
+  "timings": {
+    "instance_seconds": 5.233333800002583,
+    "model_construction_seconds": 6.191379700001562,
+    "construction_variables_seconds": 3.201770600004238,
+    "construction_constraints_seconds": 2.9896000000007916,
+    "construction_construction_seconds": 6.19137060000503
+  },
+  "scenarios": {
+    "raw_sha256": "2c335072ad00d868f20cff03fe31e87f78a95c55a577a804f58bac01afee5776",
+    "raw_regenerated_identical": true,
+    "retained_identity_vs_regeneration": {
+      "ids_equal": true,
+      "ids": [
+        6,
+        20,
+        25,
+        27,
+        31,
+        35,
+        37,
+        38,
+        45,
+        49
+      ],
+      "max_probability_difference": 0.0,
+      "realizations_sha256_equal": true,
+      "sha256": "be85c0e2f2ac93e83e9d1a69a2b6ec1f59e0ec3bb9fef9b8189acfcb59b71cda"
+    },
+    "raw_source": "generated (saved to C:\\Users\\yuj2\\OneDrive\\code\\coord_schedule_UAM\\results_Yu\\computational_improvements\\scenarios\\seed61_raw50)",
+    "retained": [
+      {
+        "id": 6,
+        "probability": 0.02,
+        "stratum": "tail",
+        "aircraft": 548,
+        "ondemand": 1239
+      },
+      {
+        "id": 20,
+        "probability": 0.02,
+        "stratum": "central",
+        "aircraft": 630,
+        "ondemand": 1378
+      },
+      {
+        "id": 25,
+        "probability": 0.08,
+        "stratum": "central",
+        "aircraft": 598,
+        "ondemand": 1152
+      },
+      {
+        "id": 27,
+        "probability": 0.38000000000000006,
+        "stratum": "central",
+        "aircraft": 509,
+        "ondemand": 1008
+      },
+      {
+        "id": 31,
+        "probability": 0.18,
+        "stratum": "central",
+        "aircraft": 561,
+        "ondemand": 1159
+      },
+      {
+        "id": 35,
+        "probability": 0.14,
+        "stratum": "central",
+        "aircraft": 555,
+        "ondemand": 1166
+      },
+      {
+        "id": 37,
+        "probability": 0.04,
+        "stratum": "central",
+        "aircraft": 640,
+        "ondemand": 1332
+      },
+      {
+        "id": 38,
+        "probability": 0.06,
+        "stratum": "tail",
+        "aircraft": 481,
+        "ondemand": 1033
+      },
+      {
+        "id": 45,
+        "probability": 0.02,
+        "stratum": "tail",
+        "aircraft": 486,
+        "ondemand": 1016
+      },
+      {
+        "id": 49,
+        "probability": 0.06,
+        "stratum": "central",
+        "aircraft": 616,
+        "ondemand": 1121
+      }
+    ],
+    "max_probability": 0.38000000000000006,
+    "n_eff": 4.699248120300751
+  },
+  "size": {
+    "variables": 205833,
+    "integer_variables": 6708,
+    "continuous_variables": 199125,
+    "constraints": 32470,
+    "nonzeros": 458412
+  },
+  "blocks": {
+    "AddedDepartures": {
+      "block": "v+ added departures",
+      "integer": 0,
+      "continuous": 5040
+    },
+    "BookedFlow": {
+      "block": "yB booked allocation",
+      "integer": 0,
+      "continuous": 10740
+    },
+    "BookingProtection": {
+      "block": "q booking protection",
+      "integer": 0,
+      "continuous": 1074
+    },
+    "CVaRExcess": {
+      "block": "rho CVaR excess",
+      "integer": 0,
+      "continuous": 10
+    },
+    "CVaR": {
+      "block": "zeta VaR",
+      "integer": 0,
+      "continuous": 1
+    },
+    "CancelledDepartures": {
+      "block": "v- cancelled departures",
+      "integer": 0,
+      "continuous": 5040
+    },
+    "ChargeCompletions": {
+      "block": "C charge completions",
+      "integer": 0,
+      "continuous": 560
+    },
+    "ChargingReservation": {
+      "block": "b charger reservation",
+      "integer": 56,
+      "continuous": 0
+    },
+    "DepartureTotal": {
+      "block": "D departure totals",
+      "integer": 0,
+      "continuous": 560
+    },
+    "DeployedInitialFleet": {
+      "block": "A0 deployed initial fleet",
+      "integer": 0,
+      "continuous": 10
+    },
+    "DurationStart": {
+      "block": "w duration-start count",
+      "integer": 1087,
+      "continuous": 0
+    },
+    "EmergencyCharge": {
+      "block": "b+ emergency charging",
+      "integer": 0,
+      "continuous": 560
+    },
+    "Flights": {
+      "block": "f realized departures",
+      "integer": 5040,
+      "continuous": 0
+    },
+    "GroupCharge": {
+      "block": "chi group-start flow",
+      "integer": 0,
+      "continuous": 158487
+    },
+    "InitialFleet": {
+      "block": "x0 initial ready fleet",
+      "integer": 1,
+      "continuous": 0
+    },
+    "OndemandFlow": {
+      "block": "yO on-demand allocation",
+      "integer": 0,
+      "continuous": 10063
+    },
+    "PlannedDepartures": {
+      "block": "n planned departures",
+      "integer": 504,
+      "continuous": 0
+    },
+    "ServiceLoss": {
+      "block": "L service loss",
+      "integer": 0,
+      "continuous": 10
+    },
+    "UnservedBookedTotal": {
+      "block": "UB unserved booked total",
+      "integer": 10,
+      "continuous": 0
+    },
+    "UnservedBooked": {
+      "block": "etaB unserved booked",
+      "integer": 0,
+      "continuous": 3590
+    },
+    "UnservedOndemandTotal": {
+      "block": "UO unserved on-demand total",
+      "integer": 10,
+      "continuous": 0
+    },
+    "UnservedOndemand": {
+      "block": "etaO unserved on-demand",
+      "integer": 0,
+      "continuous": 3380
+    }
+  },
+  "error": "RuntimeError: first-stage repair found no feasible commitment plan",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\yuj2\\OneDrive\\code\\coord_schedule_UAM\\results_Yu\\computational_improvements\\run_full.py\", line 306, in main\n    start, ws_report = build_warm_start(args, inst[\"model_input\"], data, model, options,\n  File \"C:\\Users\\yuj2\\OneDrive\\code\\coord_schedule_UAM\\results_Yu\\computational_improvements\\run_full.py\", line 196, in build_warm_start\n    policy, repair = W.repair_first_stage(model_input, W.consensus_policy(policies, probabilities, rule))\n  File \"C:\\Users\\yuj2\\OneDrive\\code\\coord_schedule_UAM\\src\\warm_start.py\", line 259, in repair_first_stage\n    raise RuntimeError(\"first-stage repair found no feasible commitment plan\")\nRuntimeError: first-stage repair found no feasible commitment plan\n"
+}

@@ -1,0 +1,4 @@
+{
+  "stage": "failed",
+  "error": "RuntimeError: first-stage repair found no feasible commitment plan"
+}

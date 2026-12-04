@@ -1,0 +1,4 @@
+{
+  "stage": "failed",
+  "error": "TypeError: bad operand type for unary -: 'NoneType'"
+}

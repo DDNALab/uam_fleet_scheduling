@@ -1,0 +1,87 @@
+{
+ "run": "LD_final/seed60_S50",
+ "seed": 60,
+ "oos_seed": 1000060,
+ "scenarios": 500,
+ "policy_file": null,
+ "in_sample_objective": 80522.95801020872,
+ "out_of_sample_objective": 83837.12190590799,
+ "var": 83.00000000000001,
+ "cvar": 150.85999999999996,
+ "expected_profit_minus_c1": 87156.04190590799,
+ "expected_loss": 26.069999999991246,
+ "profit_mean": 87156.0419059079,
+ "profit_std": 5998.211480522428,
+ "objective_standard_error_of_mean_profit": 268.2481722773561,
+ "loss_mean": 26.06999999999126,
+ "loss_p90": 83.00000000000001,
+ "recourse_max_gap": 0.7197106851145916,
+ "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+ "seconds": 1933.4645684999996,
+ "worker_memory": [
+  {
+   "peak_working_set_mb": 855.0390625,
+   "peak_private_mb": 1649.6484375
+  },
+  {
+   "peak_working_set_mb": 820.79296875,
+   "peak_private_mb": 1617.4140625
+  },
+  {
+   "peak_working_set_mb": 832.3828125,
+   "peak_private_mb": 1632.23046875
+  },
+  {
+   "peak_working_set_mb": 904.0703125,
+   "peak_private_mb": 1684.31640625
+  },
+  {
+   "peak_working_set_mb": 805.8125,
+   "peak_private_mb": 1599.5703125
+  },
+  {
+   "peak_working_set_mb": 866.6953125,
+   "peak_private_mb": 1638.93359375
+  },
+  {
+   "peak_working_set_mb": 775.02734375,
+   "peak_private_mb": 1547.90234375
+  },
+  {
+   "peak_working_set_mb": 813.42578125,
+   "peak_private_mb": 1592.4765625
+  },
+  {
+   "peak_working_set_mb": 772.37109375,
+   "peak_private_mb": 1568.69140625
+  },
+  {
+   "peak_working_set_mb": 817.71484375,
+   "peak_private_mb": 1597.84765625
+  },
+  {
+   "peak_working_set_mb": 777.66015625,
+   "peak_private_mb": 1563.66796875
+  },
+  {
+   "peak_working_set_mb": 841.4609375,
+   "peak_private_mb": 1615.80859375
+  },
+  {
+   "peak_working_set_mb": 805.80859375,
+   "peak_private_mb": 1585.1171875
+  },
+  {
+   "peak_working_set_mb": 874.27734375,
+   "peak_private_mb": 1675.87109375
+  },
+  {
+   "peak_working_set_mb": 977.3125,
+   "peak_private_mb": 1922.19140625
+  },
+  {
+   "peak_working_set_mb": 908.4453125,
+   "peak_private_mb": 1742.71484375
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+﻿[LD] instance: 200 scenarios (unreduced, p = 0.005 each), built in 4.0 s
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+[LD] 200 scenarios, 16 workers, models built in 15.2 s; 562 coupling variables
+[LD] L-shaped it 0: LP value 63557.4  best 63557.4  master bound 812597.0  gap 1.18e+01  cuts 200  (scenario LPs 5 s, master 0 s)
+[LD] L-shaped it 10: LP value 85116.9  best 85116.9  master bound 90990.2  gap 6.90e-02  cuts 2001  (scenario LPs 21 s, master 2 s)
+[LD] L-shaped it 20: LP value 87437.8  best 87437.8  master bound 88547.8  gap 1.27e-02  cuts 2037  (scenario LPs 27 s, master 8 s)
+..\..\.venv\Scripts\python.exe : Traceback (most recent call last):
+At line:1 char:302
++ ... tch {} } }; ..\..\.venv\Scripts\python.exe -u run_ld.py --name LD/S20 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\results_Yu\large_scenario_optimization\run_ld.py", line 121, in 
+<module>
+    main()
+  File "C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\results_Yu\large_scenario_optimization\run_ld.py", line 90, in 
+main
+    record = run_a2ld(mi, cfg, log=lambda m: print(m, flush=True))
+  File "C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\src\lagrangian_decomposition.py", line 353, in run_a2ld
+    ls = lshaped_lp(pool, ids, probs, block, loss_max, z0, cfg, log, ls_deadline)
+  File "C:\Users\yuj2\OneDrive\code\coord_schedule_UAM\src\lagrangian_decomposition.py", line 229, in lshaped_lp
+    raise RuntimeError("scenario LP failed at L-shaped iteration %d: %s" % (it, res[bad[0]]["status"]))
+RuntimeError: scenario LP failed at L-shaped iteration 29: Infeasible

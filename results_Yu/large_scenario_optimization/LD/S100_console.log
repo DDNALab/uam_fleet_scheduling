@@ -1,0 +1,47 @@
+﻿[LD] instance: 100 scenarios (unreduced, p = 0.01 each), built in 3.8 s
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+[LD] 100 scenarios, 16 workers, models built in 10.9 s; 562 coupling variables
+[LD] L-shaped it 0: LP value 63708.9  best 63708.9  master bound 781510.8  gap 1.13e+01  cuts 100  (scenario LPs 2 s, master 0 s)
+[LD] L-shaped it 10: LP value 84034.9  best 85445.2  master bound 92082.2  gap 7.77e-02  cuts 1001  (scenario LPs 10 s, master 1 s)
+[LD] L-shaped it 20: LP value 87205.2  best 87205.2  master bound 89304.7  gap 2.41e-02  cuts 1027  (scenario LPs 13 s, master 3 s)
+[LD] L-shaped it 30: LP value 87590.3  best 87590.3  master bound 88026.4  gap 4.98e-03  cuts 1063  (scenario LPs 16 s, master 12 s)
+[LD] L-shaped it 35: LP value 87660.3  best 87660.3  master bound 87888.6  gap 2.60e-03  cuts 1563  (scenario LPs 17 s, master 18 s)
+[LD] LP relaxation bound 87888.6 after 36 iterations (37 s)
+[LD] candidate LP-rounded             objective 82824.4 (VaR 74.0, CVaR 176.30) in 422 s
+[LD] Lagrangian bound 85773.6 (correction 1.5e-11) -> gap 0.035608012487788845
+[LD] candidate Lagrangian-consensus   objective 81768.3 (VaR 67.0, CVaR 173.90) in 398 s
+[LD] zeta refinement: 83077.7 (30 scenarios changed)
+[LD] done in 2034 s: LB 83077.7  UB 85773.6  gap 0.03245125218234689  target met: True

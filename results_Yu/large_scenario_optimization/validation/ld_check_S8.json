@@ -1,0 +1,27 @@
+{
+ "scenarios": 8,
+ "seed": 60,
+ "ef_lp": 83377.98540437304,
+ "ef_lp_seconds": 94.372500700003,
+ "lshaped_bound": 83548.38971770786,
+ "lshaped_lp_value": 83298.59913661322,
+ "lshaped_iterations": 137,
+ "lshaped_seconds": 225.0926582999964,
+ "lagrangian_milp_bound": 81366.92743091994,
+ "lagrangian_correction": 1.0094591829101773e-11,
+ "lagrangian_statuses": {
+  "0": "Time limit reached",
+  "1": "Time limit reached",
+  "2": "Time limit reached",
+  "3": "Time limit reached",
+  "4": "Time limit reached",
+  "5": "Time limit reached",
+  "6": "Time limit reached",
+  "7": "Time limit reached"
+ },
+ "lagrangian_best_feasible_scenario_values": null,
+ "checks": {
+  "lshaped_bound_valid_and_within_tol": true,
+  "lagrangian_milp_not_above_lp_by_more_than_tol": true
+ }
+}

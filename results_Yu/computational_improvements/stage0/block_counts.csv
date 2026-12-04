@@ -1,0 +1,81 @@
+experiment,prefix,block,integer,continuous
+T1,AddedDepartures,v+ added departures,2016,0
+T1,BookedFlow,yB booked allocation,4296,0
+T1,BookingProtection,q booking protection,0,1074
+T1,CVaR,zeta VaR,0,1
+T1,CVaRExcess,rho CVaR excess,0,4
+T1,CancelledDepartures,v- cancelled departures,2016,0
+T1,ChargeCompletions,C charge completions,0,224
+T1,ChargingReservation,b charger reservation,56,0
+T1,DepartureTotal,D departure totals,0,224
+T1,DeployedInitialFleet,A0 deployed initial fleet,4,0
+T1,DurationStart,w duration-start count,435,0
+T1,EmergencyCharge,b+ emergency charging,224,0
+T1,Flights,f realized departures,2016,0
+T1,GroupCharge,chi group-start flow,0,54872
+T1,InitialFleet,x0 initial ready fleet,1,0
+T1,OndemandFlow,yO on-demand allocation,3940,0
+T1,PlannedDepartures,n planned departures,504,0
+T1,ServiceLoss,L service loss,0,4
+T1,UnservedBooked,etaB unserved booked,1436,0
+T1,UnservedOndemand,etaO unserved on-demand,1325,0
+T2,AddedDepartures,v+ added departures,2016,0
+T2,BookedFlow,yB booked allocation,4296,0
+T2,BookingProtection,q booking protection,0,1074
+T2,CVaR,zeta VaR,0,1
+T2,CVaRExcess,rho CVaR excess,0,4
+T2,CancelledDepartures,v- cancelled departures,2016,0
+T2,ChargeCompletions,C charge completions,0,224
+T2,ChargingReservation,b charger reservation,56,0
+T2,DepartureTotal,D departure totals,0,224
+T2,DeployedInitialFleet,A0 deployed initial fleet,4,0
+T2,DurationStart,w duration-start count,435,0
+T2,EmergencyCharge,b+ emergency charging,224,0
+T2,Flights,f realized departures,2016,0
+T2,GroupCharge,chi group-start flow,0,60308
+T2,InitialFleet,x0 initial ready fleet,1,0
+T2,OndemandFlow,yO on-demand allocation,3976,0
+T2,PlannedDepartures,n planned departures,504,0
+T2,ServiceLoss,L service loss,0,4
+T2,UnservedBooked,etaB unserved booked,1436,0
+T2,UnservedOndemand,etaO unserved on-demand,1333,0
+T3,AddedDepartures,v+ added departures,5040,0
+T3,BookedFlow,yB booked allocation,10740,0
+T3,BookingProtection,q booking protection,0,1074
+T3,CVaR,zeta VaR,0,1
+T3,CVaRExcess,rho CVaR excess,0,10
+T3,CancelledDepartures,v- cancelled departures,5040,0
+T3,ChargeCompletions,C charge completions,0,560
+T3,ChargingReservation,b charger reservation,56,0
+T3,DepartureTotal,D departure totals,0,560
+T3,DeployedInitialFleet,A0 deployed initial fleet,10,0
+T3,DurationStart,w duration-start count,1089,0
+T3,EmergencyCharge,b+ emergency charging,560,0
+T3,Flights,f realized departures,5040,0
+T3,GroupCharge,chi group-start flow,0,162184
+T3,InitialFleet,x0 initial ready fleet,1,0
+T3,OndemandFlow,yO on-demand allocation,10001,0
+T3,PlannedDepartures,n planned departures,504,0
+T3,ServiceLoss,L service loss,0,10
+T3,UnservedBooked,etaB unserved booked,3590,0
+T3,UnservedOndemand,etaO unserved on-demand,3363,0
+T4,AddedDepartures,v+ added departures,25200,0
+T4,BookedFlow,yB booked allocation,53700,0
+T4,BookingProtection,q booking protection,0,1074
+T4,CVaR,zeta VaR,0,1
+T4,CVaRExcess,rho CVaR excess,0,50
+T4,CancelledDepartures,v- cancelled departures,25200,0
+T4,ChargeCompletions,C charge completions,0,2800
+T4,ChargingReservation,b charger reservation,56,0
+T4,DepartureTotal,D departure totals,0,2800
+T4,DeployedInitialFleet,A0 deployed initial fleet,50,0
+T4,DurationStart,w duration-start count,5442,0
+T4,EmergencyCharge,b+ emergency charging,2800,0
+T4,Flights,f realized departures,25200,0
+T4,GroupCharge,chi group-start flow,0,855138
+T4,InitialFleet,x0 initial ready fleet,1,0
+T4,OndemandFlow,yO on-demand allocation,51171,0
+T4,PlannedDepartures,n planned departures,504,0
+T4,ServiceLoss,L service loss,0,50
+T4,UnservedBooked,etaB unserved booked,17950,0
+T4,UnservedOndemand,etaO unserved on-demand,17199,0

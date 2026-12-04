@@ -1,0 +1,109 @@
+﻿Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+EF LP relaxation 85005.355 (3342 s)
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+[LD] L-shaped it 0: LP value 60933.2  best 60933.2  master bound 778585.0  gap 1.18e+01  cuts 50  (scenario LPs 1 s, master 0 s)
+[LD] L-shaped it 10: LP value 81618.4  best 81940.0  master bound 88957.4  gap 8.56e-02  cuts 500  (scenario LPs 5 s, master 0 s)
+[LD] L-shaped it 20: LP value 84648.2  best 84648.2  master bound 86189.5  gap 1.82e-02  cuts 524  (scenario LPs 7 s, master 1 s)
+[LD] L-shaped it 30: LP value 84836.7  best 84836.7  master bound 85306.8  gap 5.54e-03  cuts 544  (scenario LPs 8 s, master 4 s)
+[LD] L-shaped it 40: LP value 84893.6  best 84893.6  master bound 85115.7  gap 2.62e-03  cuts 637  (scenario LPs 9 s, master 8 s)
+{
+ "scenarios": 50,
+ "seed": 60,
+ "ef_lp": 85005.35451663891,
+ "ef_lp_seconds": 3342.385278700007,
+ "lshaped_bound": 85115.66959986874,
+ "lshaped_lp_value": 84893.60858043532,
+ "lshaped_iterations": 41,
+ "lshaped_seconds": 17.806334199995035,
+ "lagrangian_milp_bound": 82976.11429552756,
+ "lagrangian_correction": 1.305456853728515e-11,
+ "lagrangian_statuses": {
+  "0": "Time limit reached",
+  "1": "Time limit reached",
+  "2": "Time limit reached",
+  "3": "Time limit reached",
+  "4": "Time limit reached",
+  "5": "Time limit reached",
+  "6": "Time limit reached",
+  "7": "Time limit reached",
+  "8": "Time limit reached",
+  "9": "Time limit reached",
+  "10": "Time limit reached",
+  "11": "Time limit reached",
+  "12": "Time limit reached",
+  "13": "Time limit reached",
+  "14": "Time limit reached",
+  "15": "Time limit reached",
+  "16": "Time limit reached",
+  "17": "Time limit reached",
+  "18": "Time limit reached",
+  "19": "Time limit reached",
+  "20": "Time limit reached",
+  "21": "Time limit reached",
+  "22": "Time limit reached",
+  "23": "Time limit reached",
+  "24": "Time limit reached",
+  "25": "Time limit reached",
+  "26": "Time limit reached",
+  "27": "Time limit reached",
+  "28": "Time limit reached",
+  "29": "Time limit reached",
+  "30": "Time limit reached",
+  "31": "Time limit reached",
+  "32": "Time limit reached",
+  "33": "Time limit reached",
+  "34": "Time limit reached",
+  "35": "Time limit reached",
+  "36": "Time limit reached",
+  "37": "Time limit reached",
+  "38": "Time limit reached",
+  "39": "Time limit reached",
+  "40": "Time limit reached",
+  "41": "Time limit reached",
+  "42": "Time limit reached",
+  "43": "Time limit reached",
+  "44": "Time limit reached",
+  "45": "Time limit reached",
+  "46": "Time limit reached",
+  "47": "Time limit reached",
+  "48": "Time limit reached",
+  "49": "Time limit reached"
+ },
+ "lagrangian_best_feasible_scenario_values": null,
+ "checks": {
+  "lshaped_bound_valid_and_within_tol": true,
+  "lagrangian_milp_not_above_lp_by_more_than_tol": true
+ }
+}

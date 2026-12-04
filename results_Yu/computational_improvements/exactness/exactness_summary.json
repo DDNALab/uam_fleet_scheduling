@@ -1,0 +1,12 @@
+{
+  "cases": 12,
+  "rows": 48,
+  "failures": [],
+  "tolerance": {
+    "absolute": 0.001,
+    "relative": 1e-07
+  },
+  "mip_rel_gap": 0.0,
+  "threads": 16,
+  "time_limit": 900
+}

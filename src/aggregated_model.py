@@ -131,15 +131,60 @@ def group_starts(group, horizon):
 # Model construction
 # ============================================================
 
-def build_aggregated_model(model_input, group_energy_tolerance=None):
+#: Exact computational options (results_Yu/computational_improvements). All
+#: default to False, which reproduces the original formulation exactly.
+#:
+#: relax_implied_integers
+#:     Declare added/cancelled departures, emergency charging units and the
+#:     deployed initial fleet continuous. Integrality is implied (A0) or an
+#:     integral optimum can be recovered at no cost (v+, v-, b+).
+#: passenger_flow
+#:     Declare individual passenger flows and unserved groups continuous and
+#:     add two integer class totals U^B_s, U^O_s per scenario. Integral
+#:     assignments are recovered by a min-cost flow (passenger_recovery.py).
+#: tight_bounds
+#:     Add valid upper bounds derived from the data (duration-start counts,
+#:     flights, passenger flows, unserved groups, adjustments).
+#: release_inequalities
+#:     Add cumulative charging-release rows sum_{k<=t} w_hk <= released_h(t).
+DEFAULT_OPTIONS = {
+    "relax_implied_integers": False,
+    "passenger_flow": False,
+    "tight_bounds": False,
+    "release_inequalities": False,
+}
+
+
+def resolve_options(options=None):
+    """Merge ``options`` into :data:`DEFAULT_OPTIONS`, rejecting unknown keys."""
+    merged = dict(DEFAULT_OPTIONS)
+
+    for key, value in (options or {}).items():
+        if key not in DEFAULT_OPTIONS:
+            raise ValueError("unknown aggregated-model option %r" % key)
+        merged[key] = bool(value)
+
+    return merged
+
+
+def build_aggregated_model(model_input, group_energy_tolerance=None, options=None):
     """
     Declare variables and index sets for the aggregated reformulation.
+
+    ``options`` switches on the exact computational improvements listed in
+    :data:`DEFAULT_OPTIONS`; ``None`` builds the original formulation.
 
     Returns
     -------
     dict
         ``model_data`` consumed by :func:`add_constraints_and_objective`.
     """
+    options = resolve_options(options)
+
+    # Category of variables whose integrality is implied or recoverable.
+    implied_cat = "Continuous" if options["relax_implied_integers"] else "Integer"
+    passenger_cat = "Continuous" if options["passenger_flow"] else "Integer"
+
     parameters = model_input["parameters"]
     scenarios = model_input["scenarios"]
     booked_demand = model_input["booked_demand"]
@@ -249,7 +294,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
             name("DeployedInitialFleet", scenario_id),
             lowBound=0,
             upBound=max_fleet,
-            cat="Integer",
+            cat=implied_cat,
         )
 
         # ---- group flow (continuous) and duration-start counts (integer) --
@@ -335,7 +380,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
             unserved_booked[r, destination] = pulp.LpVariable(
                 name("UnservedBooked", scenario_id, r, destinations.index(destination)),
                 lowBound=0,
-                cat="Integer",
+                cat=passenger_cat,
             )
 
             for k in windows.get(r, []):
@@ -349,7 +394,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
                         k,
                     ),
                     lowBound=0,
-                    cat="Integer",
+                    cat=passenger_cat,
                 )
 
         for (r, destination) in demand:
@@ -362,7 +407,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
                     destinations.index(destination),
                 ),
                 lowBound=0,
-                cat="Integer",
+                cat=passenger_cat,
             )
 
             for k in windows.get(r, []):
@@ -376,8 +421,21 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
                         k,
                     ),
                     lowBound=0,
-                    cat="Integer",
+                    cat=passenger_cat,
                 )
+
+        # ---- integer class totals of unserved passengers (passenger_flow) --
+        unserved_totals = None
+
+        if options["passenger_flow"]:
+            unserved_totals = {
+                "booked": pulp.LpVariable(
+                    name("UnservedBookedTotal", scenario_id), lowBound=0, cat="Integer"
+                ),
+                "ondemand": pulp.LpVariable(
+                    name("UnservedOndemandTotal", scenario_id), lowBound=0, cat="Integer"
+                ),
+            }
 
         # ---- charge completions and departures per period ----------
         completions = {
@@ -399,7 +457,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
                 name("EmergencyCharge", scenario_id, t),
                 lowBound=0,
                 upBound=facilities,
-                cat="Integer",
+                cat=implied_cat,
             )
             for t in periods
         }
@@ -408,7 +466,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
             (destination, t): pulp.LpVariable(
                 name("AddedDepartures", scenario_id, destinations.index(destination), t),
                 lowBound=0,
-                cat="Integer",
+                cat=implied_cat,
             )
             for destination in destinations
             for t in periods
@@ -423,7 +481,7 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
                     t,
                 ),
                 lowBound=0,
-                cat="Integer",
+                cat=implied_cat,
             )
             for destination in destinations
             for t in periods
@@ -455,6 +513,9 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
         variables["loss"][scenario_id] = loss
         variables["rho"][scenario_id] = rho
 
+        if unserved_totals is not None:
+            variables.setdefault("unserved_totals", {})[scenario_id] = unserved_totals
+
         structure["scenarios"][scenario_id] = {
             "groups": groups,
             "durations": durations,
@@ -472,7 +533,89 @@ def build_aggregated_model(model_input, group_energy_tolerance=None):
         "variables": variables,
         "structure": structure,
         "formulation": "aggregated",
+        "options": options,
     }
+
+
+# ============================================================
+# Valid upper bounds (option ``tight_bounds``)
+# ============================================================
+
+def _tighten(variable, bound):
+    """Lower a variable's upper bound to ``bound`` (never loosens it)."""
+    bound = float(bound)
+
+    if variable.upBound is None or bound < variable.upBound:
+        variable.upBound = bound
+
+
+def _apply_tight_bounds(
+    parameters,
+    periods,
+    groups,
+    duration_start,
+    flights,
+    booked,
+    demand,
+    booked_passengers,
+    ondemand_passengers,
+    unserved_booked,
+    unserved_ondemand,
+    added_departures,
+    cancelled_departures,
+    totals,
+):
+    """
+    Upper bounds implied by the constraints for every feasible point.
+
+    w[h,t] <= min(F, sum of N_g over duration-h groups that may start at t):
+        w = sum_g chi[g,t] and chi[g,t] <= N_g (GroupSize); w[h,t] occupies a
+        charger in t and occupancy <= b_t + b+_t <= F.
+    f[d,k], v+[d,k], v-[d,k] <= J (hub takeoff limit): sum_d f <= J,
+        v+ = f - n + v- <= f because v- <= n, and v- <= n <= J.
+    passenger flows and unserved groups <= the request count (balance rows);
+        class totals <= total class demand.
+    No bound uses demand to limit flights: commitment and cancellation costs
+    can make flights with empty seats optimal.
+    """
+    horizon = len(periods)
+    facilities = int(parameters["charging_facilities"])
+    max_departures = int(parameters["max_departures"])
+
+    for (duration, t), variable in duration_start.items():
+
+        available = sum(
+            group["N"]
+            for group in groups.values()
+            if group["duration"] == duration and t in group_starts(group, horizon)
+        )
+
+        _tighten(variable, min(facilities, available))
+
+    for variable in flights.values():
+        _tighten(variable, max_departures)
+
+    for variable in added_departures.values():
+        _tighten(variable, max_departures)
+
+    for variable in cancelled_departures.values():
+        _tighten(variable, max_departures)
+
+    for (r, destination, k), variable in booked_passengers.items():
+        _tighten(variable, booked[r, destination])
+
+    for (r, destination, k), variable in ondemand_passengers.items():
+        _tighten(variable, demand[r, destination])
+
+    for key, variable in unserved_booked.items():
+        _tighten(variable, booked[key])
+
+    for key, variable in unserved_ondemand.items():
+        _tighten(variable, demand[key])
+
+    if totals is not None:
+        _tighten(totals["booked"], sum(booked.values()))
+        _tighten(totals["ondemand"], sum(demand.values()))
 
 
 # ============================================================
@@ -493,6 +636,7 @@ def add_constraints_and_objective(model_data):
 
     variables = model_data["variables"]
     structure = model_data["structure"]
+    options = resolve_options(model_data.get("options"))
 
     horizon = len(periods)
     capacity = int(parameters["evtol_capacity"])
@@ -747,16 +891,87 @@ def add_constraints_and_objective(model_data):
 
         # Class-weighted count of unserved passengers, used by the CVaR term.
 
-        loss_expression = (
-            omega_booked
-            * pulp.lpSum(
-                unserved_booked[r, destination] for (r, destination) in booked
-            )
-            + omega_ondemand
-            * pulp.lpSum(
-                unserved_ondemand[r, destination] for (r, destination) in demand
-            )
+        booked_unserved_sum = pulp.lpSum(
+            unserved_booked[r, destination] for (r, destination) in booked
         )
+
+        ondemand_unserved_sum = pulp.lpSum(
+            unserved_ondemand[r, destination] for (r, destination) in demand
+        )
+
+        totals = variables.get("unserved_totals", {}).get(scenario_id)
+
+        if totals is not None:
+
+            # Passenger-flow reformulation: the integer class totals carry the
+            # integrality that the (now continuous) individual groups dropped.
+            model += (
+                totals["booked"] == booked_unserved_sum,
+                name("UnservedBookedTotalDef", scenario_id),
+            )
+
+            model += (
+                totals["ondemand"] == ondemand_unserved_sum,
+                name("UnservedOndemandTotalDef", scenario_id),
+            )
+
+            booked_unserved_sum = totals["booked"]
+
+            ondemand_unserved_sum = totals["ondemand"]
+
+        loss_expression = (
+            omega_booked * booked_unserved_sum
+            + omega_ondemand * ondemand_unserved_sum
+        )
+
+        if options["tight_bounds"]:
+            _apply_tight_bounds(
+                parameters,
+                periods,
+                groups,
+                duration_start,
+                flights,
+                booked,
+                demand,
+                booked_passengers,
+                ondemand_passengers,
+                unserved_booked,
+                unserved_ondemand,
+                added_departures,
+                cancelled_departures,
+                totals,
+            )
+
+        if options["release_inequalities"]:
+
+            # Cumulative release by duration: starts of duration h up to t
+            # cannot exceed the duration-h aircraft that arrived by t. Implied
+            # by GroupSize + DurationStartTotal; added only as a cut.
+            for duration in durations:
+
+                for t in periods:
+
+                    started = [
+                        duration_start[duration, k]
+                        for k in periods
+                        if k <= t and (duration, k) in duration_start
+                    ]
+
+                    if not started:
+                        continue
+
+                    released = sum(
+                        group["N"]
+                        for group in groups.values()
+                        if group["duration"] == duration
+                        and group_starts(group, horizon)
+                        and min(group_starts(group, horizon)) <= t
+                    )
+
+                    model += (
+                        pulp.lpSum(started) <= released,
+                        name("ChargeRelease", scenario_id, duration, t),
+                    )
 
         model += (
             variables["loss"][scenario_id] == loss_expression,
@@ -802,14 +1017,8 @@ def add_constraints_and_objective(model_data):
         )
 
         unserved_cost = (
-            penalty_booked
-            * pulp.lpSum(
-                unserved_booked[r, destination] for (r, destination) in booked
-            )
-            + penalty_ondemand
-            * pulp.lpSum(
-                unserved_ondemand[r, destination] for (r, destination) in demand
-            )
+            penalty_booked * booked_unserved_sum
+            + penalty_ondemand * ondemand_unserved_sum
         )
 
         scenario_profit[scenario_id] = (
@@ -826,6 +1035,20 @@ def add_constraints_and_objective(model_data):
     # ========================================================
 
     zeta = pulp.LpVariable(name("CVaR_VaR"), lowBound=None, cat="Continuous")
+
+    if options["tight_bounds"]:
+
+        # Losses lie in [0, L_max]; the Rockafellar-Uryasev function of zeta
+        # decreases below min L and increases above max L, so restricting zeta
+        # to [0, L_max] keeps at least one optimal zeta (an objective-preserving
+        # bound, not a bound valid for every feasible point).
+        loss_max = max(
+            omega_booked * sum(structure["scenarios"][s]["booked"].values())
+            + omega_ondemand * sum(structure["scenarios"][s]["ondemand"].values())
+            for s in scenarios
+        )
+        zeta.lowBound = 0
+        zeta.upBound = float(loss_max)
 
     for scenario_id in scenarios:
 
@@ -890,4 +1113,6 @@ __all__ = [
     "group_starts",
     "formulation_size",
     "GROUP_ENERGY_TOLERANCE",
+    "DEFAULT_OPTIONS",
+    "resolve_options",
 ]

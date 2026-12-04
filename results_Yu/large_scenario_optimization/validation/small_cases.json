@@ -1,0 +1,1463 @@
+{
+  "C01_base_3unequal": {
+    "row": {
+      "case": "C01_base_3unequal",
+      "scenarios": 3,
+      "min_prob": 0.125,
+      "max_prob": 0.625,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 20.7,
+      "z_star": 2666.9452677999825,
+      "ef_bound": 2666.9452677999857,
+      "lb_a2": 2546.945267799545,
+      "ub_independent": 2861.921990549687,
+      "ub_cvar_dual": 2784.9219905496893,
+      "ub_best": 2784.9219905496893,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.09343613534174855,
+      "true_gap_lb": 0.044995299097168165,
+      "ub_ws_excess": 0.07310863297563838,
+      "ub_cvar_dual_excess": 0.04423664938839492,
+      "a2_seconds": 24.2,
+      "feasible_in_original": true,
+      "objective_in_original": 2546.945267799544,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 2546.945267799545,
+      "ub": 2784.9219905496893,
+      "abs_gap": 237.9767227501443,
+      "rel_gap": 0.09343613534174855,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {
+        "0.1": 24.170298700002604
+      },
+      "history": [
+        {
+          "time": 8.870616000000155,
+          "lb": -Infinity,
+          "ub": 2861.921990549687,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 9.298909100005403,
+          "lb": 2546.945267799545,
+          "ub": 2861.921990549687,
+          "rel_gap": 0.12366843007280987,
+          "event": "consensus policy"
+        },
+        {
+          "time": 9.438836900008027,
+          "lb": 2546.945267799545,
+          "ub": 2861.921990549687,
+          "rel_gap": 0.12366843007280987,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 24.170298700002604,
+          "lb": 2546.945267799545,
+          "ub": 2784.9219905496893,
+          "rel_gap": 0.09343613534174855,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 2546.945267799545,
+        "var": 4.0,
+        "cvar": 4.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 2546.945267799545,
+      "var": 4.0,
+      "cvar": 4.0,
+      "expected_profit_minus_c1": 2634.945267799545,
+      "expected_loss": 0.5
+    },
+    "upper_by_lambda": {
+      "2": {
+        "22": 3734.616993237165,
+        "0": 3734.6169932371654,
+        "220": 3734.616993237157
+      },
+      "5": {
+        "22": 2251.938753071381,
+        "0": 2339.9387530713884,
+        "220": 1459.9387530713805
+      },
+      "7": {
+        "22": 2634.840636970357,
+        "0": 2634.8406369703603,
+        "220": 2634.840636970357
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {},
+    "seed": 11
+  },
+  "C02_5unequal": {
+    "row": {
+      "case": "C02_5unequal",
+      "scenarios": 5,
+      "min_prob": 0.08333333333333333,
+      "max_prob": 0.41666666666666663,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 299.7,
+      "z_star": 2601.2296124755676,
+      "ef_bound": 2601.229612475566,
+      "lb_a2": 2450.1272947147686,
+      "ub_independent": 2959.172813186918,
+      "ub_cvar_dual": 2825.3394798536056,
+      "ub_best": 2825.3394798536056,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.15313987397643242,
+      "true_gap_lb": 0.058088804247079226,
+      "ub_ws_excess": 0.13760538438999972,
+      "ub_cvar_dual_excess": 0.08615535756751383,
+      "a2_seconds": 45.5,
+      "feasible_in_original": true,
+      "objective_in_original": 2450.127294714772,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 2450.1272947147686,
+      "ub": 2825.3394798536056,
+      "abs_gap": 375.21218513883696,
+      "rel_gap": 0.15313987397643242,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 17.5348040000099,
+          "lb": -Infinity,
+          "ub": 2959.172813186918,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 19.8888936000003,
+          "lb": 2450.1272947147686,
+          "ub": 2959.172813186918,
+          "rel_gap": 0.20776288626726638,
+          "event": "consensus policy"
+        },
+        {
+          "time": 21.314647100007278,
+          "lb": 2450.1272947147686,
+          "ub": 2959.172813186918,
+          "rel_gap": 0.20776288626726638,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 45.50101330000325,
+          "lb": 2450.1272947147686,
+          "ub": 2825.3394798536056,
+          "rel_gap": 0.15313987397643242,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 2450.1272947147686,
+        "var": 1.0000000000004552,
+        "cvar": 6.833333333333327,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 2450.1272947147686,
+      "var": 1.0000000000004552,
+      "cvar": 6.833333333333327,
+      "expected_profit_minus_c1": 2600.4606280481016,
+      "expected_loss": 0.7500000000000295
+    },
+    "upper_by_lambda": {
+      "0": {
+        "22": 2021.3130300141302,
+        "0": 2197.31303001421,
+        "220": 437.31303001423623
+      },
+      "5": {
+        "22": 2977.6484983548967,
+        "0": 2999.6484983549003,
+        "220": 2779.6484983549226
+      },
+      "8": {
+        "22": 3306.1881091637097,
+        "0": 3306.1881091637106,
+        "220": 3306.188109163793
+      },
+      "10": {
+        "22": 3497.78478360494,
+        "0": 3497.7847836050637
+      },
+      "11": {
+        "22": 2757.715001922843,
+        "0": 2757.715001922846
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {},
+    "seed": 12
+  },
+  "C03_6equal_unreduced": {
+    "row": {
+      "case": "C03_6equal_unreduced",
+      "scenarios": 6,
+      "min_prob": 0.16666666666666666,
+      "max_prob": 0.16666666666666666,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 132.8,
+      "z_star": 2423.3861490644285,
+      "ef_bound": 2423.3861490644395,
+      "lb_a2": 2122.723812857421,
+      "ub_independent": 2914.9813687724763,
+      "ub_cvar_dual": 2742.648035440415,
+      "ub_best": 2742.648035440415,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.29204186565774065,
+      "true_gap_lb": 0.1240670358387091,
+      "ub_ws_excess": 0.202854679142997,
+      "ub_cvar_dual_excess": 0.13174206120606918,
+      "a2_seconds": 44.7,
+      "feasible_in_original": true,
+      "objective_in_original": 2122.7238128574118,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 2122.723812857421,
+      "ub": 2742.648035440415,
+      "abs_gap": 619.9242225829939,
+      "rel_gap": 0.29204186565774065,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 18.7635755000083,
+          "lb": -Infinity,
+          "ub": 2914.9813687724763,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 20.053602400003,
+          "lb": 2122.723812857421,
+          "ub": 2914.9813687724763,
+          "rel_gap": 0.3732268659334392,
+          "event": "consensus policy"
+        },
+        {
+          "time": 21.53195560000313,
+          "lb": 2122.723812857421,
+          "ub": 2914.9813687724763,
+          "rel_gap": 0.3732268659334392,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 44.66422700000112,
+          "lb": 2122.723812857421,
+          "ub": 2742.648035440415,
+          "rel_gap": 0.29204186565774065,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 2122.723812857421,
+        "var": 12.0,
+        "cvar": 12.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 2122.723812857421,
+      "var": 12.0,
+      "cvar": 12.0,
+      "expected_profit_minus_c1": 2386.723812857421,
+      "expected_loss": 3.333333333338693
+    },
+    "upper_by_lambda": {
+      "0": {
+        "22": 3124.550814100483,
+        "0": 3278.5508141004807,
+        "220": 1738.550814100484
+      },
+      "1": {
+        "22": 2874.4312844302485,
+        "0": 2874.431284430229
+      },
+      "2": {
+        "22": 3313.3096921885935,
+        "0": 3313.309692188594
+      },
+      "3": {
+        "22": 3272.016868407764,
+        "0": 3272.0168684077635
+      },
+      "4": {
+        "22": 2915.866584095947,
+        "0": 2937.8665841035963,
+        "220": 2717.8665840966582
+      },
+      "5": {
+        "22": 1989.7129694118235,
+        "0": 2231.712969411825,
+        "220": -188.2870305881773
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {},
+    "seed": 13
+  },
+  "C04_scarce_chargers": {
+    "row": {
+      "case": "C04_scarce_chargers",
+      "scenarios": 4,
+      "min_prob": 0.1,
+      "max_prob": 0.5,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 42.6,
+      "z_star": 116.59301883658998,
+      "ef_bound": 116.59301883659515,
+      "lb_a2": 81.01405340323538,
+      "ub_independent": 985.2829779301364,
+      "ub_cvar_dual": 327.48297793021055,
+      "ub_best": 327.48297793021055,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 3.042298393591206,
+      "true_gap_lb": 0.3051551952970702,
+      "ub_ws_excess": 7.450617264752807,
+      "ub_cvar_dual_excess": 1.8087700378458484,
+      "a2_seconds": 6.8,
+      "feasible_in_original": true,
+      "objective_in_original": 81.01405340323242,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 81.01405340323538,
+      "ub": 327.48297793021055,
+      "abs_gap": 246.46892452697517,
+      "rel_gap": 3.042298393591206,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 1.6881013000092935,
+          "lb": -Infinity,
+          "ub": 985.2829779301364,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 2.500452000007499,
+          "lb": 81.01405340323538,
+          "ub": 985.2829779301364,
+          "rel_gap": 11.161877310669016,
+          "event": "consensus policy"
+        },
+        {
+          "time": 3.2074742000113474,
+          "lb": 81.01405340323538,
+          "ub": 985.2829779301364,
+          "rel_gap": 11.161877310669016,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 6.779765600003884,
+          "lb": 81.01405340323538,
+          "ub": 327.48297793021055,
+          "rel_gap": 3.042298393591206,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 81.01405340323538,
+        "var": 14.0,
+        "cvar": 43.000000000000014,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 81.01405340323538,
+      "var": 14.0,
+      "cvar": 43.000000000000014,
+      "expected_profit_minus_c1": 1027.0140534032357,
+      "expected_loss": 13.500000000000773
+    },
+    "upper_by_lambda": {
+      "1": {
+        "22": -2689.236084857254,
+        "0": -1743.2360848572548,
+        "220": -11203.236084857253
+      },
+      "5": {
+        "22": 870.5401426993772,
+        "0": 1178.5401426993772,
+        "220": -1901.4598573006115
+      },
+      "8": {
+        "22": 2023.6353820132756,
+        "0": 2089.635382013277
+      },
+      "9": {
+        "22": 2071.0471933175904,
+        "0": 2203.0471933179538
+      }
+    },
+    "repair": {
+      "added_commitments": 1,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "charging_facilities": 2
+    },
+    "seed": 14
+  },
+  "C05_scarce_fleet": {
+    "row": {
+      "case": "C05_scarce_fleet",
+      "scenarios": 4,
+      "min_prob": 0.09999999999999998,
+      "max_prob": 0.3999999999999999,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 18.1,
+      "z_star": 2001.3303862784269,
+      "ef_bound": 2001.3303862784283,
+      "lb_a2": 1873.6801531564424,
+      "ub_independent": 2605.384577448216,
+      "ub_cvar_dual": 2180.784577448243,
+      "ub_best": 2180.784577448243,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.1639044015994116,
+      "true_gap_lb": 0.06378268875403247,
+      "ub_ws_excess": 0.3018263227857435,
+      "ub_cvar_dual_excess": 0.08966744941274793,
+      "a2_seconds": 9.5,
+      "feasible_in_original": true,
+      "objective_in_original": 1873.6801531564383,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 1873.6801531564424,
+      "ub": 2180.784577448243,
+      "abs_gap": 307.10442429180057,
+      "rel_gap": 0.1639044015994116,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 3.0662758000107715,
+          "lb": -Infinity,
+          "ub": 2605.384577448216,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 3.24145370000042,
+          "lb": 1873.6801531564424,
+          "ub": 2605.384577448216,
+          "rel_gap": 0.390517251868804,
+          "event": "consensus policy"
+        },
+        {
+          "time": 3.393082400012645,
+          "lb": 1873.6801531564424,
+          "ub": 2605.384577448216,
+          "rel_gap": 0.390517251868804,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 9.521278800006257,
+          "lb": 1873.6801531564424,
+          "ub": 2180.784577448243,
+          "rel_gap": 0.1639044015994116,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 1873.6801531564424,
+        "var": 10.0,
+        "cvar": 25.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 1873.6801531564424,
+      "var": 10.0,
+      "cvar": 25.0,
+      "expected_profit_minus_c1": 2423.6801531564424,
+      "expected_loss": 5.699999999999999
+    },
+    "upper_by_lambda": {
+      "4": {
+        "22": 3391.51662390979,
+        "0": 3391.516623909789
+      },
+      "5": {
+        "22": 3712.004913853833,
+        "0": 3734.004913853828,
+        "220": 3514.004913853847
+      },
+      "8": {
+        "22": 1665.1054829197296,
+        "0": 1885.1054829198167,
+        "220": -314.89451708026945
+      },
+      "9": {
+        "22": 68.45300237614971,
+        "0": 618.4530023761478,
+        "220": -4881.54699762383
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "max_initial_fleet": 2
+    },
+    "seed": 15
+  },
+  "C06_high_demand": {
+    "row": {
+      "case": "C06_high_demand",
+      "scenarios": 4,
+      "min_prob": 0.1,
+      "max_prob": 0.30000000000000004,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 77.6,
+      "z_star": 3886.9745123824696,
+      "ef_bound": 3886.974512382465,
+      "lb_a2": 3598.280265502823,
+      "ub_independent": 5160.619564191402,
+      "ub_cvar_dual": 4249.8195641917955,
+      "ub_best": 4249.8195641917955,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.1810696362191027,
+      "true_gap_lb": 0.07427222534132212,
+      "ub_ws_excess": 0.3276700291580426,
+      "ub_cvar_dual_excess": 0.09334896605404414,
+      "a2_seconds": 51.7,
+      "feasible_in_original": true,
+      "objective_in_original": 3598.2802655028345,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 3598.280265502823,
+      "ub": 4249.8195641917955,
+      "abs_gap": 651.5392986889724,
+      "rel_gap": 0.1810696362191027,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 17.940692100004526,
+          "lb": -Infinity,
+          "ub": 5160.619564191402,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 18.458813499993994,
+          "lb": 3598.280265502823,
+          "ub": 5160.619564191402,
+          "rel_gap": 0.4341905531003038,
+          "event": "consensus policy"
+        },
+        {
+          "time": 18.88723750000645,
+          "lb": 3598.280265502823,
+          "ub": 5160.619564191402,
+          "rel_gap": 0.4341905531003038,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 51.72148730000481,
+          "lb": 3598.280265502823,
+          "ub": 4249.8195641917955,
+          "rel_gap": 0.1810696362191027,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 3598.280265502823,
+        "var": 0.0,
+        "cvar": 46.000000000000014,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 3598.280265502823,
+      "var": 0.0,
+      "cvar": 46.000000000000014,
+      "expected_profit_minus_c1": 4610.280265502824,
+      "expected_loss": 4.6000000000000005
+    },
+    "upper_by_lambda": {
+      "0": {
+        "22": -473.32668772911126,
+        "0": 538.6733122704833,
+        "220": -9581.326687725199
+      },
+      "7": {
+        "22": 5414.675743145178,
+        "0": 5414.675743145171,
+        "220": 5414.675743145177
+      },
+      "8": {
+        "22": 6109.081057410869,
+        "0": 6109.0810574108755,
+        "220": 6109.081057411329
+      },
+      "9": {
+        "22": 5836.083975991662,
+        "0": 5836.083975991662
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "total_passengers": 160
+    },
+    "seed": 16
+  },
+  "C07_risk_neutral": {
+    "row": {
+      "case": "C07_risk_neutral",
+      "scenarios": 4,
+      "min_prob": 0.1,
+      "max_prob": 0.4,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 47.6,
+      "z_star": 2819.788036983339,
+      "ef_bound": 2819.7880369833483,
+      "lb_a2": 2559.7478631564936,
+      "ub_independent": 3056.4627725897785,
+      "ub_cvar_dual": 3056.4627725897644,
+      "ub_best": 3056.4627725897644,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.19404837350689624,
+      "true_gap_lb": 0.09221975922170424,
+      "ub_ws_excess": 0.0839335200030277,
+      "ub_cvar_dual_excess": 0.08393352000302269,
+      "a2_seconds": 22.9,
+      "feasible_in_original": true,
+      "objective_in_original": 2559.747863156487,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 2559.7478631564936,
+      "ub": 3056.4627725897644,
+      "abs_gap": 496.7149094332708,
+      "rel_gap": 0.19404837350689624,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 6.648311400000239,
+          "lb": -Infinity,
+          "ub": 3056.4627725897785,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 7.134582300001057,
+          "lb": 2559.7478631564936,
+          "ub": 3056.4627725897785,
+          "rel_gap": 0.19404837350690174,
+          "event": "consensus policy"
+        },
+        {
+          "time": 7.578779699993902,
+          "lb": 2559.7478631564936,
+          "ub": 3056.4627725897785,
+          "rel_gap": 0.19404837350690174,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 22.881276800006162,
+          "lb": 2559.7478631564936,
+          "ub": 3056.4627725897644,
+          "rel_gap": 0.19404837350689624,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 2559.7478631564936,
+        "var": 4.0,
+        "cvar": 4.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 2559.7478631564936,
+      "var": 4.0,
+      "cvar": 4.0,
+      "expected_profit_minus_c1": 2559.7478631564936,
+      "expected_loss": 2.0
+    },
+    "upper_by_lambda": {
+      "5": {
+        "0": 4113.001727688462
+      },
+      "6": {
+        "0": 3033.4790528352582
+      },
+      "7": {
+        "0": 2766.975363522644
+      },
+      "9": {
+        "0": 3087.5613728208364
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "cvar": {
+        "weight": 0.0
+      }
+    },
+    "seed": 17
+  },
+  "C08_alpha080_w50": {
+    "row": {
+      "case": "C08_alpha080_w50",
+      "scenarios": 4,
+      "min_prob": 0.1,
+      "max_prob": 0.5,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 38.1,
+      "z_star": 2997.6347721159145,
+      "ef_bound": 2997.6347721159173,
+      "lb_a2": 2823.3747550126564,
+      "ub_independent": 3279.904088839119,
+      "ub_cvar_dual": 3279.9040888391405,
+      "ub_best": 3279.904088839119,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.1616963291946755,
+      "true_gap_lb": 0.058132504574683316,
+      "ub_ws_excess": 0.09416401202337321,
+      "ub_cvar_dual_excess": 0.09416401202338034,
+      "a2_seconds": 25.3,
+      "feasible_in_original": true,
+      "objective_in_original": 2823.3747550126536,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 2823.3747550126564,
+      "ub": 3279.904088839119,
+      "abs_gap": 456.5293338264628,
+      "rel_gap": 0.1616963291946755,
+      "lb_source": "consensus policy",
+      "ub_source": "independent scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 4.29142779999529,
+          "lb": -Infinity,
+          "ub": 3279.904088839119,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 6.663023599990993,
+          "lb": 2823.3747550126564,
+          "ub": 3279.904088839119,
+          "rel_gap": 0.1616963291946755,
+          "event": "consensus policy"
+        },
+        {
+          "time": 8.29406430000381,
+          "lb": 2823.3747550126564,
+          "ub": 3279.904088839119,
+          "rel_gap": 0.1616963291946755,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 25.29522359999828,
+          "lb": 2823.3747550126564,
+          "ub": 3279.904088839119,
+          "rel_gap": 0.1616963291946755,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 2823.3747550126564,
+        "var": 0.0,
+        "cvar": 0.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 2823.3747550126564,
+      "var": 0.0,
+      "cvar": 0.0,
+      "expected_profit_minus_c1": 2823.3747550126564,
+      "expected_loss": 0.0
+    },
+    "upper_by_lambda": {
+      "3": {
+        "50": 3374.2735213343576,
+        "0": 3380.2878430596074,
+        "250": 3380.2878430596074
+      },
+      "4": {
+        "50": 2984.213028923561,
+        "0": 2984.213028923561,
+        "250": 2984.2130289235606
+      },
+      "5": {
+        "50": 4002.2356838025967,
+        "0": 4002.235683802668,
+        "250": 4002.23568380262
+      },
+      "8": {
+        "50": 2886.769457345096,
+        "0": 2886.769457345087
+      }
+    },
+    "repair": {
+      "added_commitments": 1,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "cvar": {
+        "alpha": 0.8,
+        "weight": 50.0
+      }
+    },
+    "seed": 18
+  },
+  "C09_alpha095_w100": {
+    "row": {
+      "case": "C09_alpha095_w100",
+      "scenarios": 5,
+      "min_prob": 0.1,
+      "max_prob": 0.30000000000000004,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 103.6,
+      "z_star": 1703.0934897862476,
+      "ef_bound": 1703.0934897862426,
+      "lb_a2": 1523.1621012008868,
+      "ub_independent": 3107.793342432622,
+      "ub_cvar_dual": 1888.7407108536995,
+      "ub_best": 1888.7407108536995,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.2400129371421363,
+      "true_gap_lb": 0.1056497424624315,
+      "ub_ws_excess": 0.8247931549680669,
+      "ub_cvar_dual_excess": 0.10900588968298634,
+      "a2_seconds": 32.7,
+      "feasible_in_original": true,
+      "objective_in_original": 1523.16210120089,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 1523.1621012008868,
+      "ub": 1888.7407108536995,
+      "abs_gap": 365.5786096528127,
+      "rel_gap": 0.2400129371421363,
+      "lb_source": "zeta refinement",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 13.295445899988408,
+          "lb": -Infinity,
+          "ub": 3107.793342432622,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 13.918356800000765,
+          "lb": 1520.4973061848377,
+          "ub": 3107.793342432622,
+          "rel_gap": 1.0439321594265463,
+          "event": "consensus policy"
+        },
+        {
+          "time": 14.500507899996592,
+          "lb": 1523.1621012008868,
+          "ub": 3107.793342432622,
+          "rel_gap": 1.04035626935727,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 15.282741899995017,
+          "lb": 1523.1621012008868,
+          "ub": 3107.793342432622,
+          "rel_gap": 1.04035626935727,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 32.63830349998898,
+          "lb": 1523.1621012008868,
+          "ub": 1888.7407108536995,
+          "rel_gap": 0.2400129371421363,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 1523.1621012008868,
+        "var": 14.0,
+        "cvar": 14.0,
+        "switched": 1
+      },
+      {
+        "lb": 1523.1621012008868,
+        "var": 14.0,
+        "cvar": 14.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 1520.4973061848377,
+      "var": 14.0,
+      "cvar": 14.0,
+      "expected_profit_minus_c1": 2920.4973061848377,
+      "expected_loss": 1.8000000000000005
+    },
+    "upper_by_lambda": {
+      "1": {
+        "100": 3472.6791736038326,
+        "0": 3472.679173603833,
+        "2000": 3472.6791736038326
+      },
+      "4": {
+        "100": 3921.6772646580444,
+        "0": 3921.6772646580384,
+        "2000": 3921.6772646580343
+      },
+      "5": {
+        "100": 843.7139891959536,
+        "0": 2263.713989195947,
+        "2000": -25736.28601080403
+      },
+      "6": {
+        "100": 3015.2708248125787,
+        "0": 3015.2708248126596
+      },
+      "9": {
+        "100": 2975.3479965572806,
+        "0": 3175.3479965572947,
+        "2000": -824.6520034426857
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "cvar": {
+        "alpha": 0.95,
+        "weight": 100.0
+      }
+    },
+    "seed": 19
+  },
+  "C10_booking60": {
+    "row": {
+      "case": "C10_booking60",
+      "scenarios": 4,
+      "min_prob": 0.1,
+      "max_prob": 0.4,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 96.2,
+      "z_star": 5071.874155441576,
+      "ef_bound": 5071.8741554415865,
+      "lb_a2": 4970.196977168502,
+      "ub_independent": 5309.624662696762,
+      "ub_cvar_dual": 5239.224662696757,
+      "ub_best": 5239.224662696757,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.054128173745242446,
+      "true_gap_lb": 0.02004725968288965,
+      "ub_ws_excess": 0.046876263087108724,
+      "ub_cvar_dual_excess": 0.032995792507121355,
+      "a2_seconds": 26.9,
+      "feasible_in_original": true,
+      "objective_in_original": 4970.196977168486,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 4970.196977168502,
+      "ub": 5239.224662696757,
+      "abs_gap": 269.02768552825546,
+      "rel_gap": 0.054128173745242446,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {
+        "0.1": 9.266209900000831
+      },
+      "history": [
+        {
+          "time": 8.87817539999378,
+          "lb": -Infinity,
+          "ub": 5309.624662696762,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 9.266209900000831,
+          "lb": 4970.196977168502,
+          "ub": 5309.624662696762,
+          "rel_gap": 0.06829260230278256,
+          "event": "consensus policy"
+        },
+        {
+          "time": 9.785777099998086,
+          "lb": 4970.196977168502,
+          "ub": 5309.624662696762,
+          "rel_gap": 0.06829260230278256,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 26.882944199998747,
+          "lb": 4970.196977168502,
+          "ub": 5239.224662696757,
+          "rel_gap": 0.054128173745242446,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 4970.196977168502,
+        "var": 0.0,
+        "cvar": 4.000000000000001,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 4970.196977168502,
+      "var": 0.0,
+      "cvar": 4.000000000000001,
+      "expected_profit_minus_c1": 5058.196977168502,
+      "expected_loss": 0.4
+    },
+    "upper_by_lambda": {
+      "1": {
+        "22": 4412.985224103921,
+        "0": 4500.985224103881,
+        "220": 3620.9852241038807
+      },
+      "4": {
+        "22": 6554.934387501281,
+        "0": 6792.7007469339405,
+        "220": 6792.7007469339405
+      },
+      "8": {
+        "22": 5063.566998933623,
+        "0": 5063.566998933606,
+        "220": 5063.566998933627
+      },
+      "9": {
+        "22": 5468.514754906983,
+        "0": 5468.514754906993
+      }
+    },
+    "repair": {
+      "added_commitments": 1,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "booking_share": 0.6,
+      "total_passengers": 140
+    },
+    "seed": 21
+  },
+  "C11_scarce_all": {
+    "row": {
+      "case": "C11_scarce_all",
+      "scenarios": 4,
+      "min_prob": 0.125,
+      "max_prob": 0.625,
+      "ef_status": "Optimal",
+      "ef_proven_optimal": true,
+      "ef_seconds": 3.2,
+      "z_star": -2504.8402511360655,
+      "ef_bound": -2504.8402511360655,
+      "lb_a2": -2523.7727323558543,
+      "ub_independent": -2098.2962041075443,
+      "ub_cvar_dual": -2406.2962041075507,
+      "ub_best": -2406.2962041075507,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": null,
+      "true_gap_lb": 0.007558358746112443,
+      "ub_ws_excess": 0.16230338315752227,
+      "ub_cvar_dual_excess": 0.039341449812546066,
+      "a2_seconds": 8.5,
+      "feasible_in_original": true,
+      "objective_in_original": -2523.7727323558547,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": -2523.7727323558543,
+      "ub": -2406.2962041075507,
+      "abs_gap": 117.47652824830357,
+      "rel_gap": null,
+      "lb_source": "consensus policy",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 3.7408968999952776,
+          "lb": -Infinity,
+          "ub": -2098.2962041075443,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 3.9515984999889042,
+          "lb": -2523.7727323558543,
+          "ub": -2098.2962041075443,
+          "rel_gap": null,
+          "event": "consensus policy"
+        },
+        {
+          "time": 4.218597699989914,
+          "lb": -2523.7727323558543,
+          "ub": -2098.2962041075443,
+          "rel_gap": null,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 8.455497899994953,
+          "lb": -2523.7727323558543,
+          "ub": -2406.2962041075507,
+          "rel_gap": null,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": -2523.7727323558543,
+        "var": 47.99999999999995,
+        "cvar": 47.99999999999995,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": -2523.7727323558543,
+      "var": 47.99999999999995,
+      "cvar": 47.99999999999995,
+      "expected_profit_minus_c1": -1467.7727323558554,
+      "expected_loss": 33.99999999999999
+    },
+    "upper_by_lambda": {
+      "0": {
+        "22": -2645.1379382939185,
+        "0": -1721.13793829392,
+        "220": -10961.137938293912
+      },
+      "2": {
+        "22": -2167.629975398308,
+        "0": -1441.6299753983315,
+        "220": -8701.62997539582
+      },
+      "5": {
+        "22": -3915.0593089923454,
+        "0": -2859.0593089923277,
+        "220": -13419.05930899227
+      },
+      "6": {
+        "22": 611.9774914174495,
+        "0": 985.9774914174478
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "max_initial_fleet": 2,
+      "charging_facilities": 2,
+      "max_departures": 2
+    },
+    "seed": 22
+  },
+  "C12_8equal_unreduced": {
+    "row": {
+      "case": "C12_8equal_unreduced",
+      "scenarios": 8,
+      "min_prob": 0.125,
+      "max_prob": 0.125,
+      "ef_status": "TimeLimit",
+      "ef_proven_optimal": false,
+      "ef_seconds": 1800.4,
+      "z_star": 4177.296667661296,
+      "ef_bound": 4186.9462344709455,
+      "lb_a2": 4028.4003631928063,
+      "ub_independent": 4837.225229981773,
+      "ub_cvar_dual": 4567.725229982109,
+      "ub_best": 4567.725229982109,
+      "lb_le_zstar": true,
+      "zstar_le_ub_independent": true,
+      "zstar_le_ub_cvar_dual": true,
+      "zstar_le_ub_best": true,
+      "a2_rel_gap": 0.13388065191262372,
+      "true_gap_lb": 0.03564417763793896,
+      "ub_ws_excess": 0.15797981681055584,
+      "ub_cvar_dual_excess": 0.09346440853562814,
+      "a2_seconds": 78.2,
+      "feasible_in_original": true,
+      "objective_in_original": 4028.4003631928363,
+      "objective_matches_lb": true,
+      "audit_scenario_models_feasible": true,
+      "rows_union_equals_extensive_form": true,
+      "supergradient_trials": 0,
+      "supergradient_max_violation": null
+    },
+    "certificate": {
+      "lb": 4028.4003631928063,
+      "ub": 4567.725229982109,
+      "abs_gap": 539.3248667893031,
+      "rel_gap": 0.13388065191262372,
+      "lb_source": "zeta refinement",
+      "ub_source": "CVaR-dual scenario bound",
+      "time_to_gap": {},
+      "history": [
+        {
+          "time": 33.76577479999105,
+          "lb": -Infinity,
+          "ub": 4837.225229981773,
+          "rel_gap": null,
+          "event": "independent scenario bound"
+        },
+        {
+          "time": 36.28347500000382,
+          "lb": 4026.949530972548,
+          "ub": 4837.225229981773,
+          "rel_gap": 0.20121327391295496,
+          "event": "consensus policy"
+        },
+        {
+          "time": 37.7976931000012,
+          "lb": 4028.4003631928063,
+          "ub": 4837.225229981773,
+          "rel_gap": 0.2007806558104649,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 39.3063805999991,
+          "lb": 4028.4003631928063,
+          "ub": 4837.225229981773,
+          "rel_gap": 0.2007806558104649,
+          "event": "zeta refinement"
+        },
+        {
+          "time": 78.19033399999898,
+          "lb": 4028.4003631928063,
+          "ub": 4567.725229982109,
+          "rel_gap": 0.13388065191262372,
+          "event": "CVaR-dual scenario bound"
+        }
+      ]
+    },
+    "zeta_refinement": [
+      {
+        "lb": 4028.4003631928063,
+        "var": 16.0,
+        "cvar": 16.0,
+        "switched": 2
+      },
+      {
+        "lb": 4028.4003631928063,
+        "var": 16.0,
+        "cvar": 16.0,
+        "switched": 0
+      }
+    ],
+    "initial_consensus": {
+      "lb": 4026.949530972548,
+      "var": 16.0,
+      "cvar": 16.0,
+      "expected_profit_minus_c1": 4378.949530972548,
+      "expected_loss": 3.7499999999999982
+    },
+    "upper_by_lambda": {
+      "0": {
+        "22": 4281.329714621951,
+        "0": 4479.3297146246105,
+        "220": 2499.3297146219506
+      },
+      "1": {
+        "22": 3696.4788938394627,
+        "0": 3806.478893839424,
+        "220": 2706.4788938394436
+      },
+      "2": {
+        "22": 6484.262181708128,
+        "0": 6484.262181708145
+      },
+      "3": {
+        "22": 5629.070205941411,
+        "0": 5629.070205941411
+      },
+      "4": {
+        "22": 5738.09682637999,
+        "0": 5738.096826379962
+      },
+      "5": {
+        "22": 5120.284783124605,
+        "0": 5120.2847831246045,
+        "220": 5120.2847831246045
+      },
+      "6": {
+        "22": 4964.969659186123,
+        "0": 4964.969659186113
+      },
+      "7": {
+        "22": 2783.309575052516,
+        "0": 3135.3095750526177,
+        "220": -384.6904249474062
+      }
+    },
+    "repair": {
+      "added_commitments": 0,
+      "removed_commitments": 0,
+      "status": "Optimal"
+    },
+    "overrides": {
+      "total_passengers": 150
+    },
+    "seed": 23
+  }
+}

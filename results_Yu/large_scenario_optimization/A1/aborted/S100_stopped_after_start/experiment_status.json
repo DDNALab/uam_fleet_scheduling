@@ -1,0 +1,10 @@
+{
+  "stage": "model built",
+  "size": {
+    "variables": 2212609,
+    "integer_variables": 449090,
+    "continuous_variables": 1763519,
+    "constraints": 322745,
+    "nonzeros": 4895733
+  }
+}

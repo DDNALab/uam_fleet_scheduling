@@ -1164,6 +1164,54 @@ def _gurobi_reason():
     return "no Gurobi licence found, or use --solver highs"
 
 
+class _HiGHSWithStart(pulp.HiGHS):
+    """
+    ``pulp.HiGHS`` that can hand HiGHS a MIP start.
+
+    PuLP's HiGHS interface ignores variable initial values, so the start is
+    passed natively with ``Highs.setSolution`` after the model is built and
+    before ``run``. ``start`` maps PuLP variable names to values; variables
+    missing from it are passed as 0. ``start_report`` records what was sent
+    and the HiGHS status of the call. Whether HiGHS accepted the point is
+    visible in its log (a row with source ``X`` = user solution).
+    """
+
+    def __init__(self, start=None, **kwargs):
+        super().__init__(**kwargs)
+        self.start = start
+        self.start_report = None
+
+    def callSolver(self, lp):
+        if self.start:
+            import numpy as np
+            import highspy
+
+            columns = lp.variables()
+            values = np.zeros(len(columns))
+            missing = 0
+
+            for variable in columns:
+                value = self.start.get(variable.name)
+                if value is None:
+                    missing += 1
+                    continue
+                values[variable.index] = float(value)
+
+            solution = highspy.HighsSolution()
+            solution.col_value = values.tolist()
+            solution.value_valid = True
+            status = lp.solverModel.setSolution(solution)
+
+            self.start_report = {
+                "columns": len(columns),
+                "provided": len(columns) - missing,
+                "missing_set_to_zero": missing,
+                "set_solution_status": str(status),
+            }
+
+        lp.solverModel.run()
+
+
 def _make_solver(
     solver_name,
     model,
@@ -1176,6 +1224,8 @@ def _make_solver(
     presolve,
     log_path,
     verbose,
+    highs_start=None,
+    highs_options=None,
 ):
     """
     Instantiate one PuLP solver, or return ``(None, reason)`` if unavailable.
@@ -1243,12 +1293,14 @@ def _make_solver(
             except Exception as error:  # pragma: no cover - version dependent
                 print("[warning] could not reset the HiGHS thread scheduler (%s)" % error)
 
-        solver = pulp.HiGHS(
+        solver = _HiGHSWithStart(
+            start=highs_start,
             msg=bool(verbose or log_path),
             timeLimit=time_limit,
             gapRel=gap_rel,
             threads=threads or None,
             **log_options,
+            **(highs_options or {}),
         )
 
         if not solver.available():
@@ -1333,9 +1385,15 @@ def solve_model(
     log_path=None,
     verbose=True,
     solver="auto",
+    highs_start=None,
+    highs_options=None,
 ):
     """
     Solve the two-stage stochastic MILP.
+
+    ``highs_start`` ({variable name: value}) is passed to HiGHS as a MIP start;
+    ``highs_options`` ({option: value}) are extra native HiGHS options. Both
+    are HiGHS-only and default to None (original behaviour).
 
     Parameters
     ----------
@@ -1390,6 +1448,8 @@ def solve_model(
             presolve,
             log_path,
             verbose,
+            highs_start=highs_start,
+            highs_options=highs_options,
         )
 
         if instance is not None:
@@ -1455,6 +1515,9 @@ def solve_model(
             info = highs.getInfo()
 
             solver_info.update(_highs_facts(highs, info, model_status))
+
+            if getattr(solver_instance, "start_report", None) is not None:
+                solver_info["mip_start"] = solver_instance.start_report
 
             # HiGHS minimizes, so PuLP negates our objective; ``mip_dual_bound``
             # is the bound and must be negated back into our sign convention.

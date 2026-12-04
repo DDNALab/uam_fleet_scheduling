@@ -139,6 +139,67 @@ python run_experiment.py --preset full --formulation aggregated --solver highs -
 The instrumented harness (logs, memory, diagnostics, feasibility checks,
 figures) is `python results_Yu/full_scale_tests/experiment_runner.py all`.
 
+### Computational improvements (full-scale T3, HiGHS only)
+
+[`results_Yu/computational_improvements/`](results_Yu/computational_improvements/README.md)
+contains the exact reformulations, the warm start, all results and
+[`final_report.md`](results_Yu/computational_improvements/final_report.md).
+Every run uses HiGHS (highspy), a 3,600 s **end-to-end** budget and a 5% gap
+target. Each run writes to its own folder and never overwrites an existing one
+(`--force` overrides this). Run from `results_Yu/computational_improvements/`:
+
+| Configuration | Command |
+|---|---|
+| Original formulation (F0, cold) | `python run_full.py --name E0_repro` |
+| F1: implied integers continuous | `python run_full.py --name E1 --relax-implied-integers` |
+| F2: + passenger-flow reformulation | `python run_full.py --name E2 --relax-implied-integers --passenger-flow` |
+| F3: + bounds and release inequalities | add `--tight-bounds --release-inequalities` |
+| HiGHS profile | add `--solver-profile heuristic_high` (or `heuristic`, `no_restart`) |
+| **Recommended** (F0 + consensus warm start) | `python run_full.py --name F0_consensus --warm-start consensus-mean --ws-subset-time 300 --ws-subset-gap 0.01 --ws-recourse-time 120 --ws-recourse-gap 0.002 --ws-parallel` |
+| F2 + consensus warm start (E3_consensus) | add `--relax-implied-integers --passenger-flow` to the line above |
+| Other seed / scenario count | add `--seed 61`, or `--retained 30`, or `--retained 50 --no-reduction` |
+
+The ablation, multi-seed and scalability batch is `run_batch_final.ps1`.
+`python consolidate.py` rebuilds the CSV tables, figures and
+`experiment_manifest.json`.
+
+### Large-scenario optimization with a certified gap (A2-LD, HiGHS only)
+
+[`results_Yu/large_scenario_optimization/`](results_Yu/large_scenario_optimization/final_report.md)
+solves the full-scale model with 50, 100 and 200 **unreduced** scenarios
+without building the extensive form.
+
+**Algorithm A2-LD:**
+- an L-shaped bound on the LP relaxation;
+- one Lagrangian pass with LP-derived multipliers;
+- a rounded LP plan, evaluated in parallel on every scenario.
+
+It certified a gap of at most 5% (2.7–3.8%) within one hour on every tested
+instance: seeds 60–64, at 100 and 200 scenarios.
+
+**Documents:**
+- proofs: [`mathematical_propositions.md`](results_Yu/large_scenario_optimization/mathematical_propositions.md);
+- results and manuscript assessment: [`final_report.md`](results_Yu/large_scenario_optimization/final_report.md).
+
+Run from `results_Yu/large_scenario_optimization/`:
+
+| Experiment | Command |
+|---|---|
+| One A2-LD run | `python run_ld.py --name LD_final/seed60_S200 --seed 60 --scenarios 200 --no-consensus-candidate` |
+| All final A2-LD runs (seeds 60–64; 50/100/200 scenarios) | `.\run_ld_seeds.ps1` |
+| Bound check against the directly solved EF LP | `python validate_ld.py --scenarios 50` |
+| Parallel scaling and 500-scenario out-of-sample evaluation | `.\run_stageB_oos.ps1` |
+| Consensus baseline A2 | `python run_a2.py --name A2_rerun/S50 --scenarios 50` |
+| Out-of-sample evaluation of one plan | `python evaluate_oos.py --run LD_final/seed60_S100 --scenarios 500` |
+| Figures and tables | `python make_figures.py` |
+
+The extensive-form baseline A1 is
+`python ../computational_improvements/run_full.py --name ../large_scenario_optimization/A1/S100 --raw 100 --retained 100 --no-reduction --min-solve 1800 --warm-start consensus-mean --ws-subset-time 300 --ws-subset-gap 0.01 --ws-recourse-time 120 --ws-recourse-gap 0.002 --ws-parallel`,
+run from `results_Yu/computational_improvements/`.
+
+All runs use 16 worker processes with 1 HiGHS thread each. Each run writes its
+own folder; finished runs are skipped unless `--force` is given.
+
 
 ## Outputs
 

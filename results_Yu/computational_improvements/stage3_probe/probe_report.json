@@ -1,0 +1,314 @@
+{
+  "options": {
+    "relax_implied_integers": true,
+    "passenger_flow": true
+  },
+  "recourse_time": 30,
+  "recourse_gap": 0.01,
+  "target_ids": [
+    "3",
+    "21",
+    "26",
+    "27",
+    "29",
+    "32",
+    "40",
+    "41",
+    "44",
+    "49"
+  ],
+  "P1": {
+    "scenarios": [
+      "29"
+    ],
+    "construction_seconds": 0.7333033999966574,
+    "solve": {
+      "status": "TimeLimit",
+      "objective": 94333.34160661079,
+      "bound": 95536.06278227596,
+      "gap": 0.012749693323493022,
+      "wall_seconds": 301.6885814999987
+    },
+    "milestones": {
+      "root_lp_objective": 95661.446842,
+      "root_lp_seconds": 1.5,
+      "root_lp_iterations": 4079.0,
+      "bound_after_root_cuts": 95536.062782,
+      "seconds_at_root_node": 24.4,
+      "left_root_node": true,
+      "first_incumbent_seconds": 3.9,
+      "first_incumbent_objective": -9407.792424,
+      "first_incumbent_source": "C",
+      "incumbent_sources": {
+        "C": 1,
+        "L": 4
+      },
+      "final_nodes": 12757
+    },
+    "policy": {
+      "x0": 40,
+      "planned_departures": 516,
+      "reserved_charger_periods": 704
+    },
+    "first_stage_seconds": 302.4427433000019,
+    "recourse": {
+      "3": {
+        "status": "TimeLimit",
+        "objective": 77420.30390806339,
+        "bound": 79718.19017207755,
+        "gap": 0.02968066706044457,
+        "seconds": 30.511645400001726,
+        "loss": 12.0
+      },
+      "21": {
+        "status": "GapReached(0.60%)",
+        "objective": 71933.09281441482,
+        "bound": 72365.11859590802,
+        "gap": 0.006005939194187577,
+        "seconds": 13.453333999997994,
+        "loss": 0.0
+      },
+      "26": {
+        "status": "TimeLimit",
+        "objective": 62813.33313665273,
+        "bound": 65399.56025805416,
+        "gap": 0.041173219000727464,
+        "seconds": 30.619921700003033,
+        "loss": 280.0
+      },
+      "27": {
+        "status": "TimeLimit",
+        "objective": 66498.30582491183,
+        "bound": 67954.41778986917,
+        "gap": 0.02189697838004044,
+        "seconds": 30.989041499997256,
+        "loss": 0.0
+      },
+      "29": {
+        "status": "TimeLimit",
+        "objective": 93932.3663397887,
+        "bound": 95116.7946068769,
+        "gap": 0.012609373246311206,
+        "seconds": 30.54631420000078,
+        "loss": 5.9999999999999805
+      },
+      "32": {
+        "status": "TimeLimit",
+        "objective": 77107.01404862972,
+        "bound": 78808.03401232493,
+        "gap": 0.022060508822478897,
+        "seconds": 30.47529360000044,
+        "loss": 48.0
+      },
+      "40": {
+        "status": "TimeLimit",
+        "objective": 75068.20270608574,
+        "bound": 90456.38431499543,
+        "gap": 0.20498934374595149,
+        "seconds": 30.47908070000267,
+        "loss": 99.0
+      },
+      "41": {
+        "status": "TimeLimit",
+        "objective": 76099.53060074618,
+        "bound": 77305.20971191885,
+        "gap": 0.015843450040413824,
+        "seconds": 30.724114000004192,
+        "loss": 0.0
+      },
+      "44": {
+        "status": "TimeLimit",
+        "objective": 85979.94141607177,
+        "bound": 87535.24288591131,
+        "gap": 0.018089119906619107,
+        "seconds": 30.991386699999566,
+        "loss": 38.00000000000002
+      },
+      "49": {
+        "status": "TimeLimit",
+        "objective": 71794.1098206232,
+        "bound": 73195.58340741275,
+        "gap": 0.019520732136528322,
+        "seconds": 30.731043799998588,
+        "loss": 13.0
+      }
+    },
+    "recourse_seconds": 296.8814951999957,
+    "assembled_cvar": {
+      "var": 99.0,
+      "cvar": 171.40000000000003,
+      "losses": {
+        "3": 12.0,
+        "21": 0.0,
+        "26": 280.0,
+        "27": 0.0,
+        "29": 5.9999999999999805,
+        "32": 48.0,
+        "40": 99.0,
+        "41": 0.0,
+        "44": 38.00000000000002,
+        "49": 13.0
+      }
+    },
+    "audit": {
+      "variables": 209453,
+      "missing_set_to_zero": 0,
+      "bound_violations": 0,
+      "integrality_violations": 0,
+      "row_violations_by_family": {},
+      "worst_row_violation": 1.7053025658242404e-13,
+      "feasible": true,
+      "objective": 76620.13332435866
+    },
+    "start_objective": 76620.13332435866,
+    "total_seconds": 600.0654448999994
+  },
+  "P4": {
+    "scenarios": [
+      "29",
+      "32",
+      "49",
+      "26"
+    ],
+    "construction_seconds": 2.705042300003697,
+    "solve": {
+      "status": "TimeLimit",
+      "objective": -160982.15486145744,
+      "bound": 82563.60960841997,
+      "gap": 1.5128742976479197,
+      "wall_seconds": 602.8810392999949
+    },
+    "milestones": {
+      "root_lp_objective": 83655.954009,
+      "root_lp_seconds": 5.8,
+      "root_lp_iterations": 20795.0,
+      "bound_after_root_cuts": 82577.239923,
+      "seconds_at_root_node": 276.7,
+      "left_root_node": true,
+      "first_incumbent_seconds": 84.8,
+      "first_incumbent_objective": -160982.154861,
+      "first_incumbent_source": "C",
+      "incumbent_sources": {
+        "C": 1
+      },
+      "final_nodes": 2085
+    },
+    "policy": {
+      "x0": 40,
+      "planned_departures": 948,
+      "reserved_charger_periods": 728
+    },
+    "first_stage_seconds": 605.5994273999968,
+    "recourse": {
+      "3": {
+        "status": "TimeLimit",
+        "objective": 49861.96290891936,
+        "bound": 51357.4524434209,
+        "gap": 0.029992592494458032,
+        "seconds": 30.394273099998827,
+        "loss": 5.99999999999933
+      },
+      "21": {
+        "status": "TimeLimit",
+        "objective": 45785.56384076108,
+        "bound": 46629.462859559375,
+        "gap": 0.018431552393527725,
+        "seconds": 31.978326199998264,
+        "loss": 2.0
+      },
+      "26": {
+        "status": "TimeLimit",
+        "objective": 39328.13190081052,
+        "bound": 42224.47557405903,
+        "gap": 0.0736455949790067,
+        "seconds": 30.510604499999317,
+        "loss": 279.0
+      },
+      "27": {
+        "status": "TimeLimit",
+        "objective": 41054.10530259952,
+        "bound": 42906.32302358483,
+        "gap": 0.045116504362550186,
+        "seconds": 31.027074199999333,
+        "loss": 8.0
+      },
+      "29": {
+        "status": "TimeLimit",
+        "objective": 59616.996150815234,
+        "bound": 62133.592787018875,
+        "gap": 0.04221273795541,
+        "seconds": 30.521104300001753,
+        "loss": 9.000000000000004
+      },
+      "32": {
+        "status": "TimeLimit",
+        "objective": 49820.721650919586,
+        "bound": 52368.46823045872,
+        "gap": 0.05113829135976709,
+        "seconds": 30.491118000005372,
+        "loss": 49.0
+      },
+      "40": {
+        "status": "TimeLimit",
+        "objective": 58737.43647802304,
+        "bound": 60858.303840471664,
+        "gap": 0.03610759150582904,
+        "seconds": 30.488489800001844,
+        "loss": 9.0
+      },
+      "41": {
+        "status": "TimeLimit",
+        "objective": -17451.0436228787,
+        "bound": 48604.333854027136,
+        "gap": 3.7851820730254992,
+        "seconds": 31.577284300001338,
+        "loss": 449.0
+      },
+      "44": {
+        "status": "TimeLimit",
+        "objective": 57970.956735784624,
+        "bound": 60488.943785992764,
+        "gap": 0.04343531989103617,
+        "seconds": 30.879471100000956,
+        "loss": 41.0
+      },
+      "49": {
+        "status": "TimeLimit",
+        "objective": 43939.42652882371,
+        "bound": 45652.93233728895,
+        "gap": 0.038996999820657206,
+        "seconds": 30.531643399997847,
+        "loss": 12.0
+      }
+    },
+    "recourse_seconds": 315.608890800002,
+    "assembled_cvar": {
+      "var": 49.0,
+      "cvar": 221.00000000000006,
+      "losses": {
+        "3": 5.99999999999933,
+        "21": 2.0,
+        "26": 279.0,
+        "27": 8.0,
+        "29": 9.000000000000004,
+        "32": 49.0,
+        "40": 9.0,
+        "41": 449.0,
+        "44": 41.0,
+        "49": 12.0
+      }
+    },
+    "audit": {
+      "variables": 209453,
+      "missing_set_to_zero": 0,
+      "bound_violations": 0,
+      "integrality_violations": 0,
+      "row_violations_by_family": {},
+      "worst_row_violation": 1.4814816040598089e-12,
+      "feasible": true,
+      "objective": 46527.15161221994
+    },
+    "start_objective": 46527.15161221994,
+    "total_seconds": 921.9241484000013
+  }
+}

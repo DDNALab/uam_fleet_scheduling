@@ -1,0 +1,63 @@
+﻿Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C01_base_3unequal", "z_star": 2666.9452677999825, "lb_a2": 2546.945267799545, "ub_independent": 2861.921990549687, "ub_cvar_dual": 2784.9219905496893, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C02_5unequal", "z_star": 2601.2296124755676, "lb_a2": 2450.1272947147686, "ub_independent": 2959.172813186918, "ub_cvar_dual": 2825.3394798536056, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C03_6equal_unreduced", "z_star": 2423.3861490644285, "lb_a2": 2122.723812857421, "ub_independent": 2914.9813687724763, "ub_cvar_dual": 2742.648035440415, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C04_scarce_chargers", "z_star": 116.59301883658998, "lb_a2": 81.01405340323538, "ub_independent": 985.2829779301364, "ub_cvar_dual": 327.48297793021055, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C05_scarce_fleet", "z_star": 2001.3303862784269, "lb_a2": 1873.6801531564424, "ub_independent": 2605.384577448216, "ub_cvar_dual": 2180.784577448243, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C06_high_demand", "z_star": 3886.9745123824696, "lb_a2": 3598.280265502823, "ub_independent": 5160.619564191402, "ub_cvar_dual": 4249.8195641917955, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C07_risk_neutral", "z_star": 2819.788036983339, "lb_a2": 2559.7478631564936, "ub_independent": 3056.4627725897785, "ub_cvar_dual": 3056.4627725897644, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C08_alpha080_w50", "z_star": 2997.6347721159145, "lb_a2": 2823.3747550126564, "ub_independent": 3279.904088839119, "ub_cvar_dual": 3279.9040888391405, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C09_alpha095_w100", "z_star": 1703.0934897862476, "lb_a2": 1523.1621012008868, "ub_independent": 3107.793342432622, "ub_cvar_dual": 1888.7407108536995, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C10_booking60", "z_star": 5071.874155441576, "lb_a2": 4970.196977168502, "ub_independent": 5309.624662696762, "ub_cvar_dual": 5239.224662696757, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C11_scarce_all", "z_star": -2504.8402511360655, "lb_a2": -2523.7727323558543, "ub_independent": -2098.2962041075443, "ub_cvar_dual": -2406.2962041075507, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"case": "C12_8equal_unreduced", "z_star": 4177.296667661296, "lb_a2": 4028.4003631928063, "ub_independent": 4837.225229981773, "ub_cvar_dual": 4567.725229982109, "lb_le_zstar": true, "zstar_le_ub_best": true, "feasible_in_original": true, "objective_matches_lb": true, "rows_union_equals_extensive_form": true, "supergradient_max_violation": null}
+cases 12 failures []

@@ -1,0 +1,87 @@
+{
+ "run": "A1/S50",
+ "seed": 60,
+ "oos_seed": 1000060,
+ "scenarios": 500,
+ "policy_file": "warm_start_policy.json",
+ "in_sample_objective": 80121.46690118143,
+ "out_of_sample_objective": 83066.69646306096,
+ "var": 84.0,
+ "cvar": 160.5799999999989,
+ "expected_profit_minus_c1": 86599.45646306094,
+ "expected_loss": 27.341999999999373,
+ "profit_mean": 86599.45646306094,
+ "profit_std": 7792.769338079657,
+ "objective_standard_error_of_mean_profit": 348.5032394584431,
+ "loss_mean": 27.341999999999384,
+ "loss_p90": 84.0,
+ "recourse_max_gap": 6.502741425947876,
+ "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+ "seconds": 1914.030740599992,
+ "worker_memory": [
+  {
+   "peak_working_set_mb": 887.1171875,
+   "peak_private_mb": 1732.75
+  },
+  {
+   "peak_working_set_mb": 870.3359375,
+   "peak_private_mb": 1689.44140625
+  },
+  {
+   "peak_working_set_mb": 808.71484375,
+   "peak_private_mb": 1616.5625
+  },
+  {
+   "peak_working_set_mb": 972.09765625,
+   "peak_private_mb": 1762.00390625
+  },
+  {
+   "peak_working_set_mb": 802.53515625,
+   "peak_private_mb": 1595.86328125
+  },
+  {
+   "peak_working_set_mb": 774.734375,
+   "peak_private_mb": 1576.703125
+  },
+  {
+   "peak_working_set_mb": 858.98046875,
+   "peak_private_mb": 1626.4609375
+  },
+  {
+   "peak_working_set_mb": 779.78515625,
+   "peak_private_mb": 1563.1484375
+  },
+  {
+   "peak_working_set_mb": 820.0390625,
+   "peak_private_mb": 1579.12109375
+  },
+  {
+   "peak_working_set_mb": 867.8046875,
+   "peak_private_mb": 1657.50390625
+  },
+  {
+   "peak_working_set_mb": 976.203125,
+   "peak_private_mb": 1806.92578125
+  },
+  {
+   "peak_working_set_mb": 840.55859375,
+   "peak_private_mb": 1605.99609375
+  },
+  {
+   "peak_working_set_mb": 719.8046875,
+   "peak_private_mb": 1513.0234375
+  },
+  {
+   "peak_working_set_mb": 886.29296875,
+   "peak_private_mb": 1668.90625
+  },
+  {
+   "peak_working_set_mb": 836.203125,
+   "peak_private_mb": 1619.6875
+  },
+  {
+   "peak_working_set_mb": 804.26171875,
+   "peak_private_mb": 1614.7421875
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+  "name": "E2",
+  "argv": [
+    "run_full.py",
+    "--name",
+    "E2",
+    "--relax-implied-integers",
+    "--passenger-flow"
+  ],
+  "options": {
+    "relax_implied_integers": true,
+    "passenger_flow": true,
+    "tight_bounds": false,
+    "release_inequalities": false
+  },
+  "warm_start": "none",
+  "solver_profile": "default",
+  "highs_options": {},
+  "budget_seconds": 3600.0,
+  "gap_target": 0.05,
+  "threads": 16,
+  "instance": {
+    "seed": 60,
+    "raw": 50,
+    "retained": 10,
+    "no_reduction": false
+  },
+  "timings": {
+    "instance_seconds": 5.320126500002516,
+    "model_construction_seconds": 6.379917800004478,
+    "construction_variables_seconds": 3.3367018999997526,
+    "construction_constraints_seconds": 3.043206899994402,
+    "construction_construction_seconds": 6.379908799994155,
+    "solve_call_seconds": 3561.1362159000055,
+    "solver_run_seconds": 3557.9940289000006,
+    "end_to_end_seconds": 3573.397712099999,
+    "end_to_end_including_verification_seconds": 3573.3977130999992
+  },
+  "scenarios": {
+    "raw_source": "C:\\Users\\yuj2\\OneDrive\\code\\coord_schedule_UAM\\results_Yu\\full_scale_tests\\T3\\raw_scenarios.pkl.gz",
+    "raw_sha256": "e6e8f5c20a5b24a87393b498af5de69ac986582a6614db7b7a0812004e95dfed",
+    "raw_regenerated_identical": true,
+    "retained_identity_vs_regeneration": {
+      "ids_equal": true,
+      "ids": [
+        3,
+        21,
+        26,
+        27,
+        29,
+        32,
+        40,
+        41,
+        44,
+        49
+      ],
+      "max_probability_difference": 0.0,
+      "realizations_sha256_equal": true,
+      "sha256": "8c306a6c3b67845ed9a8308787c4ec9177ed86823d9b85cb067ed94d6aba6c72"
+    },
+    "retained_identity_vs_T3": {
+      "ids_equal": true,
+      "ids": [
+        3,
+        21,
+        26,
+        27,
+        29,
+        32,
+        40,
+        41,
+        44,
+        49
+      ],
+      "max_probability_difference": 0.0,
+      "realizations_sha256_equal": true,
+      "sha256": "8c306a6c3b67845ed9a8308787c4ec9177ed86823d9b85cb067ed94d6aba6c72"
+    },
+    "retained": [
+      {
+        "id": 3,
+        "probability": 0.06,
+        "stratum": "tail",
+        "aircraft": 498,
+        "ondemand": 1024
+      },
+      {
+        "id": 21,
+        "probability": 0.08,
+        "stratum": "central",
+        "aircraft": 492,
+        "ondemand": 907
+      },
+      {
+        "id": 26,
+        "probability": 0.04,
+        "stratum": "central",
+        "aircraft": 786,
+        "ondemand": 1625
+      },
+      {
+        "id": 27,
+        "probability": 0.02,
+        "stratum": "tail",
+        "aircraft": 455,
+        "ondemand": 858
+      },
+      {
+        "id": 29,
+        "probability": 0.25999999999999995,
+        "stratum": "central",
+        "aircraft": 551,
+        "ondemand": 1221
+      },
+      {
+        "id": 32,
+        "probability": 0.19999999999999998,
+        "stratum": "central",
+        "aircraft": 578,
+        "ondemand": 1125
+      },
+      {
+        "id": 40,
+        "probability": 0.12000000000000001,
+        "stratum": "central",
+        "aircraft": 605,
+        "ondemand": 1191
+      },
+      {
+        "id": 41,
+        "probability": 0.02,
+        "stratum": "tail",
+        "aircraft": 493,
+        "ondemand": 1010
+      },
+      {
+        "id": 44,
+        "probability": 0.04,
+        "stratum": "central",
+        "aircraft": 633,
+        "ondemand": 1282
+      },
+      {
+        "id": 49,
+        "probability": 0.16,
+        "stratum": "central",
+        "aircraft": 493,
+        "ondemand": 986
+      }
+    ],
+    "max_probability": 0.25999999999999995,
+    "n_eff": 6.188118811881188
+  },
+  "size": {
+    "variables": 209453,
+    "integer_variables": 6710,
+    "continuous_variables": 202743,
+    "constraints": 32482,
+    "nonzeros": 465722
+  },
+  "blocks": {
+    "AddedDepartures": {
+      "block": "v+ added departures",
+      "integer": 0,
+      "continuous": 5040
+    },
+    "BookedFlow": {
+      "block": "yB booked allocation",
+      "integer": 0,
+      "continuous": 10740
+    },
+    "BookingProtection": {
+      "block": "q booking protection",
+      "integer": 0,
+      "continuous": 1074
+    },
+    "CVaRExcess": {
+      "block": "rho CVaR excess",
+      "integer": 0,
+      "continuous": 10
+    },
+    "CVaR": {
+      "block": "zeta VaR",
+      "integer": 0,
+      "continuous": 1
+    },
+    "CancelledDepartures": {
+      "block": "v- cancelled departures",
+      "integer": 0,
+      "continuous": 5040
+    },
+    "ChargeCompletions": {
+      "block": "C charge completions",
+      "integer": 0,
+      "continuous": 560
+    },
+    "ChargingReservation": {
+      "block": "b charger reservation",
+      "integer": 56,
+      "continuous": 0
+    },
+    "DepartureTotal": {
+      "block": "D departure totals",
+      "integer": 0,
+      "continuous": 560
+    },
+    "DeployedInitialFleet": {
+      "block": "A0 deployed initial fleet",
+      "integer": 0,
+      "continuous": 10
+    },
+    "DurationStart": {
+      "block": "w duration-start count",
+      "integer": 1089,
+      "continuous": 0
+    },
+    "EmergencyCharge": {
+      "block": "b+ emergency charging",
+      "integer": 0,
+      "continuous": 560
+    },
+    "Flights": {
+      "block": "f realized departures",
+      "integer": 5040,
+      "continuous": 0
+    },
+    "GroupCharge": {
+      "block": "chi group-start flow",
+      "integer": 0,
+      "continuous": 162184
+    },
+    "InitialFleet": {
+      "block": "x0 initial ready fleet",
+      "integer": 1,
+      "continuous": 0
+    },
+    "OndemandFlow": {
+      "block": "yO on-demand allocation",
+      "integer": 0,
+      "continuous": 10001
+    },
+    "PlannedDepartures": {
+      "block": "n planned departures",
+      "integer": 504,
+      "continuous": 0
+    },
+    "ServiceLoss": {
+      "block": "L service loss",
+      "integer": 0,
+      "continuous": 10
+    },
+    "UnservedBookedTotal": {
+      "block": "UB unserved booked total",
+      "integer": 10,
+      "continuous": 0
+    },
+    "UnservedBooked": {
+      "block": "etaB unserved booked",
+      "integer": 0,
+      "continuous": 3590
+    },
+    "UnservedOndemandTotal": {
+      "block": "UO unserved on-demand total",
+      "integer": 10,
+      "continuous": 0
+    },
+    "UnservedOndemand": {
+      "block": "etaO unserved on-demand",
+      "integer": 0,
+      "continuous": 3363
+    }
+  },
+  "solver_time_limit": 3557.777208600004,
+  "memory": {
+    "working_set_mb": 461.06640625,
+    "peak_working_set_mb": 1531.98046875,
+    "private_mb": 1203.98828125,
+    "peak_private_mb": 2708.18359375
+  },
+  "result": {
+    "status": "NoSolution",
+    "objective": null,
+    "bound": 83549.50219863842,
+    "gap": null,
+    "has_solution": false,
+    "proven_optimal": false
+  },
+  "solver_info": {
+    "solve_wall_seconds": 3560.9037294999944,
+    "highs_version": "1.16.0",
+    "model_status": "kTimeLimit",
+    "primal_solution_status": 0,
+    "objective_function_value_min_sense": Infinity,
+    "mip_dual_bound_min_sense": -83549.50219863842,
+    "mip_gap": Infinity,
+    "mip_node_count": 3,
+    "simplex_iteration_count": 1425416,
+    "highs_run_time_seconds": 3557.9940289000006,
+    "threads_option": 16,
+    "time_limit_option": 3557.777208600004,
+    "mip_rel_gap_option": 0.05,
+    "num_cols": 209453,
+    "num_rows": 32482,
+    "num_nonzeros": 465722
+  },
+  "log": {
+    "original": {
+      "rows": 32482,
+      "cols": 209453,
+      "nonzeros": 465722,
+      "integer": 6710,
+      "binary": 0
+    },
+    "presolved": {
+      "rows": 31647,
+      "rows_removed": 835,
+      "cols": 209228,
+      "cols_removed": 225,
+      "nonzeros": 461712,
+      "nonzeros_removed": 4010
+    },
+    "presolved_types": {
+      "cols": 209228,
+      "binary": 3,
+      "integer": 6706,
+      "implied_integer": 1529,
+      "continuous": 200990
+    },
+    "root_relaxation": null,
+    "time_to_first_incumbent_s": null,
+    "report": {
+      "status": "Time limit reached",
+      "primal_bound_min_sense": null,
+      "dual_bound_min_sense": -83549.5021986,
+      "gap": "inf",
+      "timing_total_s": 3557.9,
+      "presolve_s": 5.84,
+      "solve_s": 3552.03,
+      "postsolve_s": 0.0,
+      "nodes": 3,
+      "lp_iterations": 1425416
+    }
+  },
+  "milestones": {
+    "root_lp_objective": 84611.703247,
+    "root_lp_seconds": 34.2,
+    "root_lp_iterations": 71914.0,
+    "bound_after_root_cuts": 83549.502199,
+    "seconds_at_root_node": 3557.9,
+    "left_root_node": true,
+    "first_incumbent_seconds": null,
+    "first_incumbent_objective": null,
+    "first_incumbent_source": null,
+    "incumbent_sources": {},
+    "final_nodes": 3
+  },
+  "user_solution_rows_in_log": 0,
+  "absolute_gap": null,
+  "target_met": false
+}
