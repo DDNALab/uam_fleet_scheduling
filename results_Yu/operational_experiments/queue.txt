@@ -1,5 +1,6 @@
 ﻿# Operational experiment queue (run_opx.py queue queue.txt). Re-read after every step;
 # finished steps are skipped because their outputs exist.  Order = priority.
+eval  E2_risk_aversion/eval/seed60_screen100_omega41
 # ---- Phase I, seed 60: principal policies
 train E1_policy_benchmarks/train/seed60/TS-CVaR
 train E1_policy_benchmarks/train/seed60/TS-RN
@@ -147,3 +148,5 @@ train E3_booking_charging/train/seed60/phi80_m25
 eval E3_booking_charging/eval/seed60_screen100_phi80_m25
 train E3_booking_charging/train/seed60/phi80_m45
 eval E3_booking_charging/eval/seed60_screen100_phi80_m45
+
+eval  E2_risk_aversion/eval/seed60_screen100_omega41

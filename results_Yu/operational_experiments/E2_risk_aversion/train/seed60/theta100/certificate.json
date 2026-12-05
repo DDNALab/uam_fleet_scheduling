@@ -1,0 +1,24 @@
+{
+ "lb": 69804.77676594954,
+ "ub": 72371.93881790846,
+ "abs_gap": 2567.1620519589196,
+ "rel_gap": 0.03677630917102467,
+ "lb_source": "audited assembled solution (policy LP-rounded)",
+ "ub_source": "Lagrangian bound (LP multipliers, MILP subproblems)",
+ "status": "valid",
+ "early_stop": {
+  "stage": "Lagrangian bound",
+  "time": 1622.4291684000054,
+  "gap": 0.03677630917102467
+ },
+ "audit_feasible": true,
+ "end_to_end_seconds": 1622.6381944000022,
+ "target_met": true,
+ "ub_lshaped_lp": 74831.11202156794,
+ "ub_lagrangian": 72371.93881790846,
+ "best_policy_source": "LP-rounded",
+ "theta_alpha": {
+  "theta": 100.0,
+  "alpha": 0.9
+ }
+}

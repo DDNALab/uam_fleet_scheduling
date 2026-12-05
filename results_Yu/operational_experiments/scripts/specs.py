@@ -69,8 +69,11 @@ E2 = {"theta10": {"cvar": {"weight": 10.0}}, "theta50": {"cvar": {"weight": 50.0
 for k, ov in E2.items():
     T("E2_risk_aversion/train/seed60/" + k, 60, ov)
     # own objective (own alpha/theta/omega); the base reference is added by re-coordination
+    # omega (4,1): the first screening left a 15,000 risk-adjusted gap from poor time-limited
+    # recourse incumbents (primal recovery, diagnosed 2026-12-05); documented fallback: two
+    # re-optimization rounds of the 10 largest-residual scenarios with a 300 s budget.
     E("E2_risk_aversion/eval/seed60_screen100_" + k, 60, {k: "train:E2_risk_aversion/train/seed60/" + k}, 100,
-      SCREEN_STREAM(60), overrides=ov)
+      SCREEN_STREAM(60), overrides=ov, cfg=dict(SCREEN, reopt_rounds=2) if k == "omega41" else SCREEN)
 E("E2_risk_aversion/eval/seed60_screen100_theta0", 60,
   {"theta0": "train:E1_policy_benchmarks/train/seed60/TS-RN"}, 100, SCREEN_STREAM(60), overrides=RN)
 # theta = 22 at its own objective is the base screening evaluation (E1 seed60_screen100, TS-CVaR)
@@ -144,7 +147,9 @@ for truth in ("U2_full", "U0m_independent_marginal"):
     ov, dep = DEP[truth]
     pol = {k: "train:E6_dependence/train/seed60/" + k for k in DEP}
     E("E6_dependence/eval/seed60_confirm500_truth_" + truth, 60, pol, 500, CONFIRM_STREAM(60), overrides=ov,
-      generator="crn", dependence=dep, cfg=CONFIRM)
+      # risk-neutral criterion (lam = 0 pass only): misspecification is judged by expected value;
+      # CVaR and service metrics are reported for the chosen recourse, no risk-adjusted bound
+      generator="crn", dependence=dep, cfg=dict(CONFIRM, risk=False))
 
 # The CRN base point (booking share 0.4, 35 chargers, ratio 0.30, full dependence) is
 # one configuration shared by E3, E5 and E6: train and screen it once.
