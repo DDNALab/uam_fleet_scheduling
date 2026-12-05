@@ -122,7 +122,7 @@
   "tail": 30,
   "t_reopt": 300.0,
   "reopt_count": 10,
-  "reopt_rounds": 0,
+  "reopt_rounds": 2,
   "references": {
    "base": [
     0.9,
