@@ -1,0 +1,8 @@
+{
+ "zero_mean_residual": 3.858247055177342e-14,
+ "lshaped_bound": 76323.48411373081,
+ "lshaped_master_final_value": 76323.48411373081,
+ "lshaped_best_lp_value": 76280.57203768838,
+ "ub_lagrangian": 73858.86499893402,
+ "audited_objective": 71548.73311150854
+}

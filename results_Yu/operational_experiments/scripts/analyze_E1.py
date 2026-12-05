@@ -81,7 +81,7 @@ def measure(name, perA, perB, bA, bB, key, theta, denom, denom_label):
 def ws_values(ws_per, pers, ids):
     """per-scenario WS lower values = max(WS incumbent, best policy recourse); upper = WS bound"""
     inc = np.array(ws_per["rn"]["profit_minus_c1"], float)
-    upper = np.array([ws_per["upper"][str(s)] for s in ids], float)
+    upper = np.array([ws_per["upper"][str(s)]["0.0"] for s in ids], float)  # bound at lambda = 0
     best = inc.copy()
     for per in pers.values():
         assert per["ids"] == ids

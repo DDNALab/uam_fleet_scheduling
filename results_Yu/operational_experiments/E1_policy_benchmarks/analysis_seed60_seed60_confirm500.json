@@ -1,0 +1,834 @@
+{
+ "seed": 60,
+ "evaluation": "seed60_confirm500",
+ "scenarios": 500,
+ "coupling": "identical scenarios for all policies (paired)",
+ "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+ "bounds_rn": {
+  "EV": [
+   85739.27346722937,
+   86281.64318303764
+  ],
+  "BO": [
+   71380.47184495826,
+   74341.8808656682
+  ],
+  "TS-RN": [
+   87573.7589415245,
+   88329.8565553808
+  ],
+  "TS-CVaR": [
+   87612.4367127591,
+   88421.91047603302
+  ]
+ },
+ "bounds_ra": {
+  "EV": [
+   82454.76217173577,
+   83034.04642528582
+  ],
+  "BO": [
+   67199.32407380138,
+   70374.33137251408
+  ],
+  "TS-RN": [
+   84290.35355618688,
+   85080.96125899105
+  ],
+  "TS-CVaR": [
+   84337.13944062652,
+   85174.72456604769
+  ]
+ },
+ "metrics": {
+  "EV": {
+   "expected_net_profit": 85739.2734672294,
+   "expected_loss": 28.717999999967418,
+   "booked_service_rate": 0.9999275000000041,
+   "ondemand_service_rate": 0.9762978112642378,
+   "expected_unserved_booked": 0.05799999999674576,
+   "expected_unserved_ondemand": 28.601999999973923,
+   "p_any_failure_booked": 0.046,
+   "p_any_failure_ondemand": 0.7800000000000005,
+   "unserved_total_q90": 83.10000000000025,
+   "unserved_total_q95": 124.14999999999988,
+   "unserved_booked_q95": 2.6634250360756708e-14,
+   "unserved_ondemand_q95": 124.14999999999988,
+   "var_0.9": 83.0,
+   "cvar_0.9": 153.83999999989118,
+   "var_0.95": 124.0,
+   "cvar_0.95": 204.51999999998563,
+   "risk_adjusted_ref": 82354.7934672318,
+   "E_revenue_booked": 61023.19203093653,
+   "E_revenue_ondemand": 90063.59731354973,
+   "E_charging_cost": 2229.2384024945695,
+   "E_operating_cost": 29670.49747474282,
+   "E_emergency_cost": 1689.5999999706037,
+   "E_added_cost": 2200.080000018585,
+   "E_cancelled_cost": 1949.2000000333667,
+   "E_penalty_booked": 8.699999999511864,
+   "E_penalty_ondemand": 2860.199999997392,
+   "E_fleet_cost": 1600.000000000001,
+   "E_reservation_cost": 13000.0,
+   "E_commitment_cost": 10139.999999999995,
+   "E_net_profit": 85739.2734672294,
+   "E_x0": 40.00000000000001,
+   "E_deployed_initial": 40.00000000000001,
+   "E_planned_departures": 506.99999999999983,
+   "E_reserved_charger_periods": 649.9999999999997,
+   "E_departures": 513.2719999996306,
+   "E_added": 55.002000000464626,
+   "E_cancelled": 48.73000000083416,
+   "E_emergency_charger_periods": 42.239999999265095,
+   "E_charges": 473.27199999963057,
+   "E_charged_energy_kwh": 13492.877344859908,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 799.9420000000048,
+   "E_served_ondemand": 1178.1220000000262,
+   "E_unserved_booked": 0.05799999999674576,
+   "E_unserved_ondemand": 28.601999999973923,
+   "wait_booked_hist": [
+    289.52800000000036,
+    230.43799999999962,
+    279.9760000000004
+   ],
+   "wait_ondemand_hist": [
+    432.0440000000002,
+    316.88799999999986,
+    429.1900000000003
+   ],
+   "mean_wait_booked_periods": 0.9880591342872358,
+   "mean_wait_ondemand_periods": 0.9975775004626009,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  },
+  "BO": {
+   "expected_net_profit": 71380.47184495816,
+   "expected_loss": 54.90000000000369,
+   "booked_service_rate": 0.998605,
+   "ondemand_service_rate": 0.9563545599490823,
+   "expected_unserved_booked": 1.1160000000000359,
+   "expected_unserved_ondemand": 52.668000000003616,
+   "p_any_failure_booked": 0.5320000000000003,
+   "p_any_failure_ondemand": 1.0000000000000007,
+   "unserved_total_q90": 122.99999999999999,
+   "unserved_total_q95": 170.04999999999993,
+   "unserved_booked_q95": 4.0,
+   "unserved_ondemand_q95": 168.0999999999999,
+   "var_0.9": 123.0,
+   "cvar_0.9": 191.56,
+   "var_0.95": 171.0,
+   "cvar_0.95": 237.67999999999995,
+   "risk_adjusted_ref": 67166.15184495816,
+   "E_revenue_booked": 60939.55563579835,
+   "E_revenue_ondemand": 88640.27410095953,
+   "E_charging_cost": 2433.8893778472034,
+   "E_operating_cost": 29196.468513952394,
+   "E_emergency_cost": 21135.920000000006,
+   "E_added_cost": 10978.639999999888,
+   "E_cancelled_cost": 340.23999999988746,
+   "E_penalty_booked": 167.40000000000532,
+   "E_penalty_ondemand": 5266.800000000362,
+   "E_fleet_cost": 0.0,
+   "E_reservation_cost": 3920.000000000002,
+   "E_commitment_cost": 4760.000000000002,
+   "E_net_profit": 71380.47184495816,
+   "E_x0": 0.0,
+   "E_deployed_initial": 0.0,
+   "E_planned_departures": 238.0000000000002,
+   "E_reserved_charger_periods": 195.99999999999994,
+   "E_departures": 503.9600000000001,
+   "E_added": 274.4659999999972,
+   "E_cancelled": 8.505999999997188,
+   "E_emergency_charger_periods": 528.398,
+   "E_charges": 503.9600000000001,
+   "E_charged_energy_kwh": 14603.900522914002,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 798.8840000000006,
+   "E_served_ondemand": 1154.0559999999964,
+   "E_unserved_booked": 1.1160000000000359,
+   "E_unserved_ondemand": 52.668000000003616,
+   "wait_booked_hist": [
+    252.92200000000014,
+    222.7259999999997,
+    323.23599999999993
+   ],
+   "wait_ondemand_hist": [
+    375.6640000000001,
+    299.3439999999998,
+    479.04799999999955
+   ],
+   "mean_wait_booked_periods": 1.0880152813174375,
+   "mean_wait_ondemand_periods": 1.0895831744733353,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  },
+  "TS-RN": {
+   "expected_net_profit": 87573.75894152441,
+   "expected_loss": 29.682000000000002,
+   "booked_service_rate": 0.999925,
+   "ondemand_service_rate": 0.9755022689529669,
+   "expected_unserved_booked": 0.060000000000001226,
+   "expected_unserved_ondemand": 29.562000000000005,
+   "p_any_failure_booked": 0.048,
+   "p_any_failure_ondemand": 0.8280000000000005,
+   "unserved_total_q90": 87.10000000000002,
+   "unserved_total_q95": 122.19999999999982,
+   "unserved_booked_q95": 1.4162745050798808e-14,
+   "unserved_ondemand_q95": 122.19999999999982,
+   "var_0.9": 87.0,
+   "cvar_0.9": 153.5200000000018,
+   "var_0.95": 122.0,
+   "cvar_0.95": 203.15999999999872,
+   "risk_adjusted_ref": 84196.31894152437,
+   "E_revenue_booked": 61023.42100514914,
+   "E_revenue_ondemand": 90013.83148594979,
+   "E_charging_cost": 2300.1815399020475,
+   "E_operating_cost": 29462.512009673133,
+   "E_emergency_cost": 1762.5599999997073,
+   "E_added_cost": 3361.6799999997543,
+   "E_cancelled_cost": 651.3599999998919,
+   "E_penalty_booked": 9.000000000000185,
+   "E_penalty_ondemand": 2956.2000000000003,
+   "E_fleet_cost": 1120.0000000000002,
+   "E_reservation_cost": 13000.0,
+   "E_commitment_cost": 8840.000000000002,
+   "E_net_profit": 87573.75894152441,
+   "E_x0": 28.00000000000002,
+   "E_deployed_initial": 28.00000000000002,
+   "E_planned_departures": 442.00000000000017,
+   "E_reserved_charger_periods": 649.9999999999997,
+   "E_departures": 509.7579999999965,
+   "E_added": 84.04199999999385,
+   "E_cancelled": 16.283999999997302,
+   "E_emergency_charger_periods": 44.06399999999269,
+   "E_charges": 481.75799999999657,
+   "E_charged_energy_kwh": 13657.816970799862,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 799.9400000000005,
+   "E_served_ondemand": 1177.162,
+   "E_unserved_booked": 0.060000000000001226,
+   "E_unserved_ondemand": 29.562000000000005,
+   "wait_booked_hist": [
+    291.4700000000002,
+    215.80799999999968,
+    292.66200000000015
+   ],
+   "wait_ondemand_hist": [
+    430.5979999999998,
+    293.746,
+    452.8180000000003
+   ],
+   "mean_wait_booked_periods": 1.0014901117583817,
+   "mean_wait_ondemand_periods": 1.018875906629674,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  },
+  "TS-CVaR": {
+   "expected_net_profit": 87612.43671275911,
+   "expected_loss": 29.672000000003543,
+   "booked_service_rate": 0.9999174999999998,
+   "ondemand_service_rate": 0.9755205001309303,
+   "expected_unserved_booked": 0.06600000000013923,
+   "expected_unserved_ondemand": 29.540000000003264,
+   "p_any_failure_booked": 0.046,
+   "p_any_failure_ondemand": 0.8140000000000005,
+   "unserved_total_q90": 84.20000000000005,
+   "unserved_total_q95": 124.09999999999991,
+   "unserved_booked_q95": 3.337885523535436e-14,
+   "unserved_ondemand_q95": 124.09999999999991,
+   "var_0.9": 84.0,
+   "cvar_0.9": 152.74000000000026,
+   "var_0.95": 124.0,
+   "cvar_0.95": 203.3199999999996,
+   "risk_adjusted_ref": 84252.15671275911,
+   "E_revenue_booked": 61022.75693985937,
+   "E_revenue_ondemand": 90006.5325703256,
+   "E_charging_cost": 2281.215325831553,
+   "E_operating_cost": 29470.217471595297,
+   "E_emergency_cost": 1786.8000000002348,
+   "E_added_cost": 3525.119999999082,
+   "E_cancelled_cost": 569.5999999993967,
+   "E_penalty_booked": 9.900000000020885,
+   "E_penalty_ondemand": 2954.0000000003265,
+   "E_fleet_cost": 1239.9999999999998,
+   "E_reservation_cost": 12860.000000000005,
+   "E_commitment_cost": 8720.000000000004,
+   "E_net_profit": 87612.4367127591,
+   "E_x0": 31.000000000000025,
+   "E_deployed_initial": 31.000000000000025,
+   "E_planned_departures": 436.00000000000006,
+   "E_reserved_charger_periods": 643.0000000000001,
+   "E_departures": 509.88799999999213,
+   "E_added": 88.12799999997704,
+   "E_cancelled": 14.23999999998492,
+   "E_emergency_charger_periods": 44.67000000000586,
+   "E_charges": 478.8879999999922,
+   "E_charged_energy_kwh": 13543.963471313802,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 799.9340000000004,
+   "E_served_ondemand": 1177.1839999999968,
+   "E_unserved_booked": 0.06600000000013923,
+   "E_unserved_ondemand": 29.540000000003264,
+   "wait_booked_hist": [
+    286.7520000000001,
+    215.89799999999966,
+    297.2840000000003
+   ],
+   "wait_ondemand_hist": [
+    427.1320000000001,
+    296.0279999999997,
+    454.0239999999999
+   ],
+   "mean_wait_booked_periods": 1.013166086202112,
+   "mean_wait_ondemand_periods": 1.0228443471878652,
+   "reconciliation_max_abs": 8.731149137020111e-11
+  }
+ },
+ "metrics_ra_choice": {
+  "EV": {
+   "expected_net_profit": 85713.84217173576,
+   "expected_loss": 28.111999999978313,
+   "booked_service_rate": 0.9999374999999999,
+   "ondemand_service_rate": 0.9767867383096895,
+   "expected_unserved_booked": 0.05000000000002883,
+   "expected_unserved_ondemand": 28.011999999978254,
+   "p_any_failure_booked": 0.041999999999999996,
+   "p_any_failure_ondemand": 0.7800000000000005,
+   "unserved_total_q90": 82.0,
+   "unserved_total_q95": 117.29999999999973,
+   "unserved_booked_q95": 1.2889689315897451e-14,
+   "unserved_ondemand_q95": 117.29999999999973,
+   "var_0.9": 82.0,
+   "cvar_0.9": 148.1399999999996,
+   "var_0.95": 117.0,
+   "cvar_0.95": 197.6799999999999,
+   "risk_adjusted_ref": 82454.76217173577,
+   "E_revenue_booked": 61024.04156750563,
+   "E_revenue_ondemand": 90102.13187985154,
+   "E_charging_cost": 2233.011902138707,
+   "E_operating_cost": 29705.0193734648,
+   "E_emergency_cost": 1737.3599999683397,
+   "E_added_cost": 2231.3600000179367,
+   "E_cancelled_cost": 1956.8800000338288,
+   "E_penalty_booked": 7.5000000000043245,
+   "E_penalty_ondemand": 2801.1999999978248,
+   "E_fleet_cost": 1600.000000000001,
+   "E_reservation_cost": 13000.0,
+   "E_commitment_cost": 10139.999999999995,
+   "E_net_profit": 85713.84217173576,
+   "E_x0": 40.00000000000001,
+   "E_deployed_initial": 40.00000000000001,
+   "E_planned_departures": 506.99999999999983,
+   "E_reserved_charger_periods": 649.9999999999997,
+   "E_departures": 513.8619999996029,
+   "E_added": 55.784000000448415,
+   "E_cancelled": 48.92200000084571,
+   "E_emergency_charger_periods": 43.43399999920849,
+   "E_charges": 473.86199999960286,
+   "E_charged_energy_kwh": 13514.590905549,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 799.9500000000014,
+   "E_served_ondemand": 1178.7120000000218,
+   "E_unserved_booked": 0.05000000000002883,
+   "E_unserved_ondemand": 28.011999999978254,
+   "wait_booked_hist": [
+    289.7580000000003,
+    230.14199999999965,
+    280.0500000000005
+   ],
+   "wait_ondemand_hist": [
+    432.64200000000017,
+    316.0759999999999,
+    429.99400000000026
+   ],
+   "mean_wait_booked_periods": 0.9878642415150949,
+   "mean_wait_ondemand_periods": 0.9977534800697709,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  },
+  "BO": {
+   "expected_net_profit": 71364.3640738014,
+   "expected_loss": 54.668000000003694,
+   "booked_service_rate": 0.99862,
+   "ondemand_service_rate": 0.956526927449853,
+   "expected_unserved_booked": 1.104000000000036,
+   "expected_unserved_ondemand": 52.46000000000361,
+   "p_any_failure_booked": 0.5300000000000002,
+   "p_any_failure_ondemand": 1.0000000000000007,
+   "unserved_total_q90": 122.0,
+   "unserved_total_q95": 169.0999999999999,
+   "unserved_booked_q95": 4.0,
+   "unserved_ondemand_q95": 167.05,
+   "var_0.9": 122.0,
+   "cvar_0.9": 189.32000000000008,
+   "var_0.95": 171.0,
+   "cvar_0.95": 236.07999999999993,
+   "risk_adjusted_ref": 67199.32407380138,
+   "E_revenue_booked": 60940.40410304118,
+   "E_revenue_ondemand": 88652.56513636181,
+   "E_charging_cost": 2435.745453403914,
+   "E_operating_cost": 29212.139712197557,
+   "E_emergency_cost": 21157.440000000006,
+   "E_added_cost": 10990.39999999989,
+   "E_cancelled_cost": 341.2799999998875,
+   "E_penalty_booked": 165.60000000000537,
+   "E_penalty_ondemand": 5246.000000000362,
+   "E_fleet_cost": 0.0,
+   "E_reservation_cost": 3920.000000000002,
+   "E_commitment_cost": 4760.000000000002,
+   "E_net_profit": 71364.36407380138,
+   "E_x0": 0.0,
+   "E_deployed_initial": 0.0,
+   "E_planned_departures": 238.0000000000002,
+   "E_reserved_charger_periods": 195.99999999999994,
+   "E_departures": 504.2280000000001,
+   "E_added": 274.7599999999972,
+   "E_cancelled": 8.531999999997186,
+   "E_emergency_charger_periods": 528.9360000000001,
+   "E_charges": 504.22800000000007,
+   "E_charged_energy_kwh": 14614.203124304002,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 798.8960000000005,
+   "E_served_ondemand": 1154.2639999999965,
+   "E_unserved_booked": 1.104000000000036,
+   "E_unserved_ondemand": 52.46000000000362,
+   "wait_booked_hist": [
+    252.96600000000015,
+    222.47799999999967,
+    323.45199999999994
+   ],
+   "wait_ondemand_hist": [
+    375.9300000000001,
+    298.98999999999984,
+    479.34399999999954
+   ],
+   "mean_wait_booked_periods": 1.0882292563737956,
+   "mean_wait_ondemand_periods": 1.089593022046949,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  },
+  "TS-RN": {
+   "expected_net_profit": 87554.27355618699,
+   "expected_loss": 29.086000000000332,
+   "booked_service_rate": 0.99993,
+   "ondemand_service_rate": 0.9759895386186068,
+   "expected_unserved_booked": 0.05600000000000115,
+   "expected_unserved_ondemand": 28.974000000000327,
+   "p_any_failure_booked": 0.048,
+   "p_any_failure_ondemand": 0.8280000000000005,
+   "unserved_total_q90": 82.0,
+   "unserved_total_q95": 117.24999999999976,
+   "unserved_booked_q95": 1.4162745050798808e-14,
+   "unserved_ondemand_q95": 117.24999999999976,
+   "var_0.9": 82.0,
+   "cvar_0.9": 148.36000000000502,
+   "var_0.95": 116.99999999999999,
+   "cvar_0.95": 197.7999999999999,
+   "risk_adjusted_ref": 84290.35355618688,
+   "E_revenue_booked": 61023.542856963395,
+   "E_revenue_ondemand": 90050.06244448938,
+   "E_charging_cost": 2304.0625728854875,
+   "E_operating_cost": 29497.86917238088,
+   "E_emergency_cost": 1812.0799999997103,
+   "E_added_cost": 3387.359999999768,
+   "E_cancelled_cost": 652.159999999904,
+   "E_penalty_booked": 8.400000000000173,
+   "E_penalty_ondemand": 2897.4000000000324,
+   "E_fleet_cost": 1120.0000000000002,
+   "E_reservation_cost": 13000.0,
+   "E_commitment_cost": 8840.000000000002,
+   "E_net_profit": 87554.27355618699,
+   "E_x0": 28.00000000000002,
+   "E_deployed_initial": 28.00000000000002,
+   "E_planned_departures": 442.00000000000017,
+   "E_reserved_charger_periods": 649.9999999999997,
+   "E_departures": 510.3799999999966,
+   "E_added": 84.68399999999419,
+   "E_cancelled": 16.303999999997608,
+   "E_emergency_charger_periods": 45.30199999999276,
+   "E_charges": 482.3799999999965,
+   "E_charged_energy_kwh": 13681.409470597862,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 799.9440000000005,
+   "E_served_ondemand": 1177.7499999999995,
+   "E_unserved_booked": 0.05600000000000115,
+   "E_unserved_ondemand": 28.974000000000327,
+   "wait_booked_hist": [
+    291.38600000000025,
+    215.6999999999997,
+    292.8580000000003
+   ],
+   "wait_ondemand_hist": [
+    430.9739999999998,
+    293.492,
+    453.28400000000033
+   ],
+   "mean_wait_booked_periods": 1.0018401288090168,
+   "mean_wait_ondemand_periods": 1.018942899596689,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  },
+  "TS-CVaR": {
+   "expected_net_profit": 87598.85944062652,
+   "expected_loss": 29.202000000003522,
+   "booked_service_rate": 0.999915,
+   "ondemand_service_rate": 0.9759132991471094,
+   "expected_unserved_booked": 0.06800000000000081,
+   "expected_unserved_ondemand": 29.06600000000352,
+   "p_any_failure_booked": 0.048,
+   "p_any_failure_ondemand": 0.8140000000000005,
+   "unserved_total_q90": 83.0,
+   "unserved_total_q95": 117.24999999999977,
+   "unserved_booked_q95": 9.227132946594826e-14,
+   "unserved_ondemand_q95": 117.24999999999977,
+   "var_0.9": 83.0,
+   "cvar_0.9": 148.26000000000005,
+   "var_0.95": 117.0,
+   "cvar_0.95": 197.91999999999993,
+   "risk_adjusted_ref": 84337.13944062652,
+   "E_revenue_booked": 61022.32748355026,
+   "E_revenue_ondemand": 90040.7666348628,
+   "E_charging_cost": 2284.255643703433,
+   "E_operating_cost": 29499.179034084093,
+   "E_emergency_cost": 1826.1600000002347,
+   "E_added_cost": 3546.559999999077,
+   "E_cancelled_cost": 571.2799999993916,
+   "E_penalty_booked": 10.200000000000124,
+   "E_penalty_ondemand": 2906.6000000003523,
+   "E_fleet_cost": 1239.9999999999998,
+   "E_reservation_cost": 12860.000000000005,
+   "E_commitment_cost": 8720.000000000004,
+   "E_net_profit": 87598.8594406265,
+   "E_x0": 31.000000000000025,
+   "E_deployed_initial": 31.000000000000025,
+   "E_planned_departures": 436.00000000000006,
+   "E_reserved_charger_periods": 643.0000000000001,
+   "E_departures": 510.38199999999216,
+   "E_added": 88.66399999997692,
+   "E_cancelled": 14.2819999999848,
+   "E_emergency_charger_periods": 45.65400000000585,
+   "E_charges": 479.3819999999922,
+   "E_charged_energy_kwh": 13562.901458303802,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 799.9320000000005,
+   "E_served_ondemand": 1177.6579999999965,
+   "E_unserved_booked": 0.06800000000000081,
+   "E_unserved_ondemand": 29.06600000000352,
+   "wait_booked_hist": [
+    287.0540000000001,
+    215.12999999999965,
+    297.7480000000003
+   ],
+   "wait_ondemand_hist": [
+    427.63000000000017,
+    295.42399999999964,
+    454.6039999999999
+   ],
+   "mean_wait_booked_periods": 1.0133686363340886,
+   "mean_wait_ondemand_periods": 1.022904782203322,
+   "reconciliation_max_abs": 8.731149137020111e-11
+  }
+ },
+ "measures": [
+  {
+   "measure": "VSS",
+   "criterion": "risk-neutral",
+   "point_lb_based": 1834.4854742951284,
+   "opt_interval": [
+    1292.1157584868633,
+    2590.5830881514266
+   ],
+   "denominator": 87573.7589415245,
+   "denominator_label": "LB of Z_TS-RN",
+   "pct_point": 2.0947890058254397,
+   "pct_interval": [
+    1.4754599712336727,
+    2.9581727671199234
+   ],
+   "diff": 1834.4854742950017,
+   "boot_ci": [
+    1728.1574008949483,
+    1940.5849805530136
+   ],
+   "combined": [
+    1185.7876850866833,
+    2696.6825944093116
+   ],
+   "decision": {
+    "0.005": "A better (robust)",
+    "0.01": "A better (robust)"
+   },
+   "robust_sign": "A>B",
+   "profit_diff": 1834.4854742950017,
+   "profit_diff_boot": [
+    1727.782346594656,
+    1939.510526263966
+   ],
+   "cvar_diff": -0.3199999998893759,
+   "cvar_diff_boot": [
+    -1.9999999998216011,
+    1.3605000002529881
+   ]
+  },
+  {
+   "measure": "VSS (risk-adjusted, TS-CVaR vs EV)",
+   "criterion": "risk-adjusted (0.9, 22, (2,1))",
+   "point_lb_based": 1882.3772688907484,
+   "opt_interval": [
+    1303.0930153406953,
+    2719.9623943119223
+   ],
+   "denominator": 84337.13944062652,
+   "denominator_label": "LB of Z_TS-CVaR (risk-adjusted)",
+   "pct_point": 2.231967175286927,
+   "pct_interval": [
+    1.5450998504141522,
+    3.2251062964102313
+   ],
+   "diff": 1882.377268890756,
+   "boot_ci": [
+    1760.6600331702036,
+    2000.843749525405
+   ],
+   "combined": [
+    1181.3757796201505,
+    2838.4288749465786
+   ],
+   "decision": {
+    "0.005": "A better (robust)",
+    "0.01": "A better (robust)"
+   },
+   "robust_sign": "A>B",
+   "profit_diff": 1885.0172688907662,
+   "profit_diff_boot": [
+    1769.3958143283703,
+    2001.5240171954422
+   ],
+   "cvar_diff": 0.1200000000004593,
+   "cvar_diff_boot": [
+    -0.6199999999997245,
+    1.139999999999874
+   ]
+  },
+  {
+   "measure": "VOP",
+   "criterion": "risk-neutral",
+   "point_lb_based": 16193.287096566244,
+   "opt_interval": [
+    13231.878075856308,
+    16949.384710422542
+   ],
+   "denominator": 87573.7589415245,
+   "denominator_label": "LB of Z_TS-RN",
+   "pct_point": 18.491026641187073,
+   "pct_interval": [
+    15.10940975445808,
+    19.35441040248156
+   ],
+   "diff": 16193.287096566253,
+   "boot_ci": [
+    15872.186283792753,
+    16538.270707096955
+   ],
+   "combined": [
+    12910.777263082817,
+    17294.368320953254
+   ],
+   "decision": {
+    "0.005": "A better (robust)",
+    "0.01": "A better (robust)"
+   },
+   "robust_sign": "A>B",
+   "profit_diff": 16193.287096566253,
+   "profit_diff_boot": [
+    15870.648330197055,
+    16534.260480168105
+   ],
+   "cvar_diff": -38.0399999999982,
+   "cvar_diff_boot": [
+    -47.12049999998046,
+    -29.240000000001313
+   ]
+  },
+  {
+   "measure": "VOP (risk-adjusted, TS-CVaR vs BO)",
+   "criterion": "risk-adjusted (0.9, 22, (2,1))",
+   "point_lb_based": 17137.815366825133,
+   "opt_interval": [
+    13962.808068112441,
+    17975.400492246306
+   ],
+   "denominator": 84337.13944062652,
+   "denominator_label": "LB of Z_TS-CVaR (risk-adjusted)",
+   "pct_point": 20.320603094310762,
+   "pct_interval": [
+    16.555942210895452,
+    21.313742215434065
+   ],
+   "diff": 17137.81536682511,
+   "boot_ci": [
+    16701.905295948087,
+    17561.1247936067
+   ],
+   "combined": [
+    13526.897997235395,
+    18398.709919027875
+   ],
+   "decision": {
+    "0.005": "A better (robust)",
+    "0.01": "A better (robust)"
+   },
+   "robust_sign": "A>B",
+   "profit_diff": 16234.495366825111,
+   "profit_diff_boot": [
+    15918.60180257916,
+    16556.088942511513
+   ],
+   "cvar_diff": -41.06000000000003,
+   "cvar_diff_boot": [
+    -49.92150000000016,
+    -32.7595000000001
+   ]
+  },
+  {
+   "measure": "TS-CVaR - TS-RN (risk-neutral criterion)",
+   "criterion": "risk-neutral",
+   "point_lb_based": 38.67777123459382,
+   "opt_interval": [
+    -717.4198426217044,
+    848.1515345085209
+   ],
+   "denominator": 87573.7589415245,
+   "denominator_label": "LB of Z_TS-RN",
+   "pct_point": 0.04416593703648152,
+   "pct_interval": [
+    -0.8192178242580019,
+    0.9684996336343811
+   ],
+   "diff": 38.67777123467709,
+   "boot_ci": [
+    0.8582045844003009,
+    76.52012662058115
+   ],
+   "combined": [
+    -755.239409271898,
+    885.9938898945081
+   ],
+   "decision": {
+    "0.005": "inconclusive",
+    "0.01": "inconclusive"
+   },
+   "robust_sign": "undetermined by optimization bounds",
+   "profit_diff": 38.67777123467709,
+   "profit_diff_boot": [
+    -0.7674798690619523,
+    75.71474757034781
+   ],
+   "cvar_diff": -0.7800000000015359,
+   "cvar_diff_boot": [
+    -2.560000000004957,
+    1.2199999999989835
+   ]
+  },
+  {
+   "measure": "TS-CVaR - TS-RN (risk-adjusted criterion)",
+   "criterion": "risk-adjusted (0.9, 22, (2,1))",
+   "point_lb_based": 46.78588443963963,
+   "opt_interval": [
+    -743.8218183645367,
+    884.3710098608135
+   ],
+   "denominator": 84337.13944062652,
+   "denominator_label": "LB of Z_TS-CVaR (risk-adjusted)",
+   "pct_point": 0.055474829653876234,
+   "pct_interval": [
+    -0.8819623516970106,
+    1.0486139507771806
+   ],
+   "diff": 46.78588443961489,
+   "boot_ci": [
+    -2.0038272517998847,
+    89.84644519239373
+   ],
+   "combined": [
+    -792.6115300559762,
+    927.4315706135676
+   ],
+   "decision": {
+    "0.005": "inconclusive",
+    "0.01": "inconclusive"
+   },
+   "robust_sign": "undetermined by optimization bounds",
+   "profit_diff": 44.58588443950568,
+   "profit_diff_boot": [
+    5.491172462396249,
+    83.08893364401943
+   ],
+   "cvar_diff": -0.10000000000496811,
+   "cvar_diff_boot": [
+    -0.7600000000198015,
+    0.8999999999950319
+   ]
+  },
+  {
+   "measure": "EVPI",
+   "criterion": "risk-neutral",
+   "point_lb_based": 3062.2461954435857,
+   "opt_interval": [
+    2306.1485815872875,
+    5554.9569927573175
+   ],
+   "denominator": 87573.7589415245,
+   "denominator_label": "LB of Z_TS-RN",
+   "pct_point": 3.4967623092304794,
+   "pct_interval": [
+    2.633378547935996,
+    6.34317523867683
+   ],
+   "note": "WS interval uses [combined lower value, bound sum]; the WS incumbent sum (90230.5) is a feasible value, not an upper bound"
+  }
+ ],
+ "training_certificates": {
+  "EV": {
+   "status": "Time limit reached",
+   "objective": 96380.17870206512,
+   "bound": 97126.27125417926,
+   "gap": 0.007741140991453112
+  },
+  "BO": {
+   "lb": 36220.67692162787,
+   "ub": 39737.97991436156,
+   "rel_gap": 0.09710759962725765,
+   "status": "valid"
+  },
+  "TS-RN": {
+   "lb": 85505.77166246522,
+   "ub": 89637.71379296533,
+   "rel_gap": 0.04832354647135376,
+   "status": "valid"
+  },
+  "TS-CVaR": {
+   "lb": 83457.30964986364,
+   "ub": 85791.60488366654,
+   "rel_gap": 0.027969931496668043
+  }
+ },
+ "WS": {
+  "incumbent_sum": 90230.49443969646,
+  "combined_lower": 90636.00513696809,
+  "bound_sum": 93128.71593428182,
+  "scenarios_improved_by_policy_recourse": 14,
+  "upper_below_lower_violations": 0
+ }
+}

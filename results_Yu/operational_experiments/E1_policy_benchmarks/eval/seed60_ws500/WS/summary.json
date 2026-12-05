@@ -1,0 +1,88 @@
+{
+ "passes": [
+  {
+   "pass": "lam0",
+   "solves": 500,
+   "time_limited": 500,
+   "seconds": 3778.055857500003,
+   "rn_lb": 90230.49443969653,
+   "rn_ub": 93128.71593428185
+  }
+ ],
+ "bound_issues": [],
+ "rn": {
+  "lb": 90230.49443969653,
+  "ub": 93128.71593428185,
+  "abs_gap": 2898.2214945853193
+ },
+ "metrics": {
+  "rn": {
+   "expected_net_profit": 90230.49443969646,
+   "expected_loss": 34.690000000001085,
+   "booked_service_rate": 0.9985625,
+   "ondemand_service_rate": 0.9731587338944107,
+   "expected_unserved_booked": 1.149999999999967,
+   "expected_unserved_ondemand": 32.39000000000116,
+   "p_any_failure_booked": 0.3340000000000001,
+   "p_any_failure_ondemand": 0.9080000000000006,
+   "unserved_total_q90": 91.10000000000002,
+   "unserved_total_q95": 138.0,
+   "unserved_booked_q95": 3.0,
+   "unserved_ondemand_q95": 134.0,
+   "var_0.9": 91.0,
+   "cvar_0.9": 166.46000000001118,
+   "var_0.95": 138.0,
+   "cvar_0.95": 220.3599999999999,
+   "risk_adjusted_ref": 90230.49443969646,
+   "E_revenue_booked": 60934.308586270854,
+   "E_revenue_ondemand": 89940.89495954216,
+   "E_charging_cost": 2226.514800680092,
+   "E_operating_cost": 29702.094305436367,
+   "E_emergency_cost": 0.0,
+   "E_added_cost": 61.75999999999999,
+   "E_cancelled_cost": 91.11999999999998,
+   "E_penalty_booked": 172.49999999999503,
+   "E_penalty_ondemand": 3239.000000000116,
+   "E_fleet_cost": 1599.840000000001,
+   "E_reservation_cost": 13269.32,
+   "E_commitment_cost": 10282.56,
+   "E_net_profit": 90230.49443969643,
+   "E_x0": 39.99600000000001,
+   "E_deployed_initial": 39.99600000000001,
+   "E_planned_departures": 514.128,
+   "E_reserved_charger_periods": 663.466,
+   "E_departures": 513.394,
+   "E_added": 1.5439999999999996,
+   "E_cancelled": 2.2779999999999996,
+   "E_emergency_charger_periods": 0.0,
+   "E_charges": 473.398,
+   "E_charged_energy_kwh": 13456.331467912,
+   "E_arrivals": 603.8420000000002,
+   "E_booked_requests": 800.0000000000005,
+   "E_ondemand_requests": 1206.724,
+   "E_served_booked": 798.8500000000004,
+   "E_served_ondemand": 1174.333999999999,
+   "E_unserved_booked": 1.149999999999967,
+   "E_unserved_ondemand": 32.39000000000116,
+   "wait_booked_hist": [
+    281.9460000000003,
+    231.0679999999999,
+    285.83600000000007
+   ],
+   "wait_ondemand_hist": [
+    424.0939999999999,
+    317.63599999999997,
+    432.60399999999987
+   ],
+   "mean_wait_booked_periods": 1.0048694999061145,
+   "mean_wait_ondemand_periods": 1.0072466606604253,
+   "reconciliation_max_abs": 7.275957614183426e-11
+  }
+ },
+ "cfg": {
+  "risk": false,
+  "t_solve": 150.0,
+  "gap": 0.001,
+  "effort": 0.3
+ }
+}
