@@ -1,0 +1,1376 @@
+{
+ "experiment": "E4 preparation ablation",
+ "coupling": "identical scenarios within each evaluation",
+ "blocks": [
+  {
+   "evaluation": "seed60_screen100",
+   "rows": [
+    {
+     "name": "full",
+     "folder": "E4_preparation_ablation/eval/seed60_screen100",
+     "label": "full",
+     "scenarios": 100,
+     "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+     "rn": [
+      86079.9425833194,
+      87195.9136305581
+     ],
+     "ra": [
+      81696.12080250331,
+      82846.3615381639
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 81696.12080250331,
+     "time_limited_share": 0.9625,
+     "training": {
+      "lb": 83457.30964986364,
+      "ub": 85791.60488366654,
+      "rel_gap": 0.027969931496668043,
+      "status": null
+     },
+     "metrics": {
+      "E_x0": 30.999999999999996,
+      "E_planned_departures": 436.00000000000006,
+      "E_reserved_charger_periods": 642.9999999999998,
+      "E_departures": 507.3499999999996,
+      "E_added": 86.83000000000013,
+      "E_cancelled": 15.480000000000345,
+      "E_emergency_charger_periods": 44.77999999999945,
+      "booked_service_rate": 0.9997625000000112,
+      "ondemand_service_rate": 0.9695268711533821,
+      "expected_unserved_booked": 0.18999999999100534,
+      "expected_unserved_ondemand": 36.58999999999951,
+      "cvar_0.9": 203.60000000000008,
+      "expected_net_profit": 86079.94258331941,
+      "E_arrivals": 596.25,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1200.73
+     }
+    },
+    {
+     "name": "no_fleet",
+     "folder": "E4_preparation_ablation/eval/seed60_screen100",
+     "label": "no_fleet",
+     "scenarios": 100,
+     "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+     "rn": [
+      82910.38669010047,
+      84256.89006709865
+     ],
+     "ra": [
+      78145.99563074399,
+      79576.24819897288
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 78145.99563074399,
+     "time_limited_share": 0.99375,
+     "training": {
+      "lb": 79200.50458581877,
+      "ub": 82601.05828986462,
+      "rel_gap": 0.04293601059524997,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 0.0,
+      "E_planned_departures": 437.00000000000006,
+      "E_reserved_charger_periods": 695.0000000000002,
+      "E_departures": 501.68999999999994,
+      "E_added": 85.33000000000098,
+      "E_cancelled": 20.640000000001045,
+      "E_emergency_charger_periods": 50.25999999999988,
+      "booked_service_rate": 0.999,
+      "ondemand_service_rate": 0.9546109450084532,
+      "expected_unserved_booked": 0.7999999999999999,
+      "expected_unserved_ondemand": 54.50000000000002,
+      "cvar_0.9": 219.39999999999924,
+      "expected_net_profit": 82910.38669010047,
+      "E_arrivals": 596.25,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1200.73
+     }
+    },
+    {
+     "name": "min_departures",
+     "folder": "E4_preparation_ablation/eval/seed60_screen100",
+     "label": "min_departures",
+     "scenarios": 100,
+     "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+     "rn": [
+      80083.97004620689,
+      84648.72714709598
+     ],
+     "ra": [
+      74936.07467810149,
+      80303.5580985684
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 74936.07467810149,
+     "time_limited_share": 1.0,
+     "training": {
+      "lb": 77421.3609402663,
+      "ub": 82279.38515711535,
+      "rel_gap": 0.06274785353614763,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 216.99999999999994,
+      "E_reserved_charger_periods": 632.0000000000002,
+      "E_departures": 508.35,
+      "E_added": 299.71,
+      "E_cancelled": 8.36,
+      "E_emergency_charger_periods": 43.55,
+      "booked_service_rate": 0.9971,
+      "ondemand_service_rate": 0.9614817652594672,
+      "expected_unserved_booked": 2.3199999999999994,
+      "expected_unserved_ondemand": 46.25,
+      "cvar_0.9": 249.90000000000003,
+      "expected_net_profit": 80083.97004620693,
+      "E_arrivals": 596.25,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1200.73
+     }
+    },
+    {
+     "name": "no_reservation",
+     "folder": "E4_preparation_ablation/eval/seed60_screen100",
+     "label": "no_reservation",
+     "scenarios": 100,
+     "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+     "rn": [
+      74516.7913293945,
+      75466.12268333383
+     ],
+     "ra": [
+      70143.49936511008,
+      71121.25575973402
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 70143.49936511008,
+     "time_limited_share": 0.975,
+     "training": {
+      "lb": 71548.73311150854,
+      "ub": 73858.86499893402,
+      "rel_gap": 0.032287530288274205,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 442.0000000000001,
+      "E_reserved_charger_periods": 0.0,
+      "E_departures": 504.9499999999991,
+      "E_added": 80.26000000000163,
+      "E_cancelled": 17.31000000000247,
+      "E_emergency_charger_periods": 649.0999999999982,
+      "booked_service_rate": 0.999825,
+      "ondemand_service_rate": 0.9686607313884066,
+      "expected_unserved_booked": 0.14000000000000026,
+      "expected_unserved_ondemand": 37.62999999999853,
+      "cvar_0.9": 203.90000000000003,
+      "expected_net_profit": 74516.79132939449,
+      "E_arrivals": 596.25,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1200.73
+     }
+    },
+    {
+     "name": "no_fleet+no_reservation",
+     "folder": "E4_preparation_ablation/eval/seed60_screen100_no_fleet+no_reservation",
+     "label": "no_fleet+no_reservation",
+     "scenarios": 100,
+     "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+     "rn": [
+      70060.02788889912,
+      71397.9538271169
+     ],
+     "ra": [
+      65301.04921975303,
+      66725.11071817591
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 65301.04921975303,
+     "time_limited_share": 0.99375,
+     "training": {
+      "lb": 66871.8762775031,
+      "ub": 69516.43682324317,
+      "rel_gap": 0.03954667781065004,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 0.0,
+      "E_planned_departures": 433.9999999999999,
+      "E_reserved_charger_periods": 0.0,
+      "E_departures": 499.2099999999995,
+      "E_added": 85.17999999999937,
+      "E_cancelled": 19.96999999999993,
+      "E_emergency_charger_periods": 717.6299999999962,
+      "booked_service_rate": 0.999075,
+      "ondemand_service_rate": 0.9529619481481953,
+      "expected_unserved_booked": 0.7400000000000047,
+      "expected_unserved_ondemand": 56.480000000017405,
+      "cvar_0.9": 220.39999999999998,
+      "expected_net_profit": 70060.02788889909,
+      "E_arrivals": 596.25,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1200.73
+     }
+    },
+    {
+     "name": "min_departures+no_reservation",
+     "folder": "E4_preparation_ablation/eval/seed60_screen100_min_departures+no_reservation",
+     "label": "min_departures+no_reservation",
+     "scenarios": 100,
+     "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+     "rn": [
+      69609.65701143649,
+      72873.02297948854
+     ],
+     "ra": [
+      65079.784847144045,
+      68531.18827090244
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 65079.784847144045,
+     "time_limited_share": 1.0,
+     "training": {
+      "lb": 66194.74141701666,
+      "ub": 70339.78677559929,
+      "rel_gap": 0.0626189523495452,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 216.99999999999994,
+      "E_reserved_charger_periods": 0.0,
+      "E_departures": 504.8999999999999,
+      "E_added": 292.7099999999999,
+      "E_cancelled": 4.8099999999999925,
+      "E_emergency_charger_periods": 649.06,
+      "booked_service_rate": 0.9990249999999999,
+      "ondemand_service_rate": 0.9620231026125775,
+      "expected_unserved_booked": 0.7800000000000218,
+      "expected_unserved_ondemand": 45.59999999999985,
+      "cvar_0.9": 206.89999999999998,
+      "expected_net_profit": 69609.6570114365,
+      "E_arrivals": 596.25,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1200.73
+     }
+    }
+   ],
+   "comparisons": [
+    {
+     "comparison": "value of the lever(s) removed in no_fleet = full - no_fleet",
+     "A": "full",
+     "B": "no_fleet",
+     "rn_interval": [
+      1823.0525162207487,
+      4285.526940457639
+     ],
+     "rn_lb_point": 3169.5558932189306,
+     "pct_of_B_lb": 3.822869509782876,
+     "pct_interval": [
+      2.1988228363171074,
+      5.168866183770112
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      2564.0651524843133,
+      3839.610514222995
+     ],
+     "combined": [
+      1217.5617754861314,
+      4955.581561461704
+     ],
+     "cvar_diff": -15.799999999999159,
+     "cvar_diff_boot": [
+      -30.199999999999932,
+      -7.999999999998464
+     ],
+     "ondemand_rate_diff_boot": [
+      0.011470579758041248,
+      0.018682674246626046
+     ],
+     "booked_rate_diff_boot": [
+      0.00041250000001124106,
+      0.0011500000000113125
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in min_departures = full - min_departures",
+     "A": "full",
+     "B": "min_departures",
+     "rn_interval": [
+      1431.2154362234141,
+      7111.943584351218
+     ],
+     "rn_lb_point": 5995.97253711251,
+     "pct_of_B_lb": 7.487107012368331,
+     "pct_interval": [
+      1.787143463788859,
+      8.880608166962459
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      4762.4290754505255,
+      7911.902265066195
+     ],
+     "combined": [
+      197.67197456143003,
+      9027.873312304902
+     ],
+     "cvar_diff": -46.299999999999955,
+     "cvar_diff_boot": [
+      -138.11250000000015,
+      0.09999999999999502
+     ],
+     "ondemand_rate_diff_boot": [
+      0.004939700888713912,
+      0.012797215837324204
+     ],
+     "booked_rate_diff_boot": [
+      0.000674999999999932,
+      0.0062875000000118106
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in no_reservation = full - no_reservation",
+     "A": "full",
+     "B": "no_reservation",
+     "rn_interval": [
+      10613.819899985567,
+      12679.122301163603
+     ],
+     "rn_lb_point": 11563.151253924894,
+     "pct_of_B_lb": 15.517510949728184,
+     "pct_interval": [
+      14.24352781518486,
+      17.015121122320913
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      11370.9260773717,
+      11751.92429602615
+     ],
+     "combined": [
+      10421.594723432372,
+      12867.89534326486
+     ],
+     "cvar_diff": -0.2999999999999545,
+     "cvar_diff_boot": [
+      -3.199999999999932,
+      1.9025000000000971
+     ],
+     "ondemand_rate_diff_boot": [
+      -9.804431244771824e-05,
+      0.0018446419437278818
+     ],
+     "booked_rate_diff_boot": [
+      -0.00026249999997737545,
+      0.0001250000000226255
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in no_fleet+no_reservation = full - no_fleet+no_reservation",
+     "A": "full",
+     "B": "no_fleet+no_reservation",
+     "rn_interval": [
+      14681.988756202496,
+      17135.88574165899
+     ],
+     "rn_lb_point": 16019.91469442028,
+     "pct_of_B_lb": 22.865983895730945,
+     "pct_interval": [
+      20.956298760664396,
+      24.458862289967968
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      15458.65961932465,
+      16632.85135513041
+     ],
+     "combined": [
+      14120.733681106865,
+      17748.82240236912
+     ],
+     "cvar_diff": -16.799999999999898,
+     "cvar_diff_boot": [
+      -31.70000000000002,
+      -6.999999999999943
+     ],
+     "ondemand_rate_diff_boot": [
+      0.012865373852221517,
+      0.020414880029894073
+     ],
+     "booked_rate_diff_boot": [
+      0.000387500000022216,
+      0.0010125000000000012
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in min_departures+no_reservation = full - min_departures+no_reservation",
+     "A": "full",
+     "B": "min_departures+no_reservation",
+     "rn_interval": [
+      13206.919603830858,
+      17586.256619121617
+     ],
+     "rn_lb_point": 16470.28557188291,
+     "pct_of_B_lb": 23.660920451277228,
+     "pct_interval": [
+      18.972826718081706,
+      25.264104686268304
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      16048.645075783896,
+      16996.015604114382
+     ],
+     "combined": [
+      12785.279107731845,
+      18111.98665135309
+     ],
+     "cvar_diff": -3.2999999999998977,
+     "cvar_diff_boot": [
+      -7.999999999999972,
+      1.0000000000000853
+     ],
+     "ondemand_rate_diff_boot": [
+      0.006139891811022562,
+      0.00895434500994898
+     ],
+     "booked_rate_diff_boot": [
+      0.00043750000003357493,
+      0.001037499999999904
+     ]
+    }
+   ]
+  },
+  {
+   "evaluation": "seed61_screen100",
+   "rows": [
+    {
+     "name": "full",
+     "folder": "E4_preparation_ablation/eval/seed61_screen100",
+     "label": "full",
+     "scenarios": 100,
+     "fingerprint": "4422307ccd620ee495a4f49ddb9d65af0d6f935cc0019ff34a825aef9df6188b",
+     "rn": [
+      87574.19989405909,
+      89038.93226369568
+     ],
+     "ra": [
+      85012.50617574275,
+      86942.17626618054
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 85012.50617574275,
+     "time_limited_share": 0.9875,
+     "training": {
+      "lb": 86614.50647305547,
+      "ub": 89151.64544335655,
+      "rel_gap": 0.029292309956073542,
+      "status": null
+     },
+     "metrics": {
+      "E_x0": 32.0,
+      "E_planned_departures": 451.0,
+      "E_reserved_charger_periods": 646.0000000000001,
+      "E_departures": 508.50999999999976,
+      "E_added": 78.39999999999569,
+      "E_cancelled": 20.889999999995883,
+      "E_emergency_charger_periods": 37.10999999999982,
+      "booked_service_rate": 0.9990249999999999,
+      "ondemand_service_rate": 0.9815627078404809,
+      "expected_unserved_booked": 0.7800000000000916,
+      "expected_unserved_ondemand": 21.89999999999829,
+      "cvar_0.9": 117.10000000000001,
+      "expected_net_profit": 87574.1998940591,
+      "E_arrivals": 603.02,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1187.8100000000002
+     }
+    },
+    {
+     "name": "no_fleet",
+     "folder": "E4_preparation_ablation/eval/seed61_screen100",
+     "label": "no_fleet",
+     "scenarios": 100,
+     "fingerprint": "4422307ccd620ee495a4f49ddb9d65af0d6f935cc0019ff34a825aef9df6188b",
+     "rn": [
+      85782.64236589693,
+      87018.2479888139
+     ],
+     "ra": [
+      83204.99858951711,
+      84507.82072245573
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 83204.99858951711,
+     "time_limited_share": 0.99375,
+     "training": {
+      "lb": 82897.69588954322,
+      "ub": 85632.71581782053,
+      "rel_gap": 0.03299271347567463,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 0.0,
+      "E_planned_departures": 443.0,
+      "E_reserved_charger_periods": 704.9999999999998,
+      "E_departures": 505.6900000000517,
+      "E_added": 83.71000000021297,
+      "E_cancelled": 21.020000000161076,
+      "E_emergency_charger_periods": 43.73000000010577,
+      "booked_service_rate": 0.9994875,
+      "ondemand_service_rate": 0.9733290677802459,
+      "expected_unserved_booked": 0.41000000000001424,
+      "expected_unserved_ondemand": 31.67999999994614,
+      "cvar_0.9": 120.6,
+      "expected_net_profit": 85782.6423658969,
+      "E_arrivals": 603.02,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1187.8100000000002
+     }
+    },
+    {
+     "name": "min_departures",
+     "folder": "E4_preparation_ablation/eval/seed61_screen100",
+     "label": "min_departures",
+     "scenarios": 100,
+     "fingerprint": "4422307ccd620ee495a4f49ddb9d65af0d6f935cc0019ff34a825aef9df6188b",
+     "rn": [
+      82885.05864508772,
+      86490.28787916695
+     ],
+     "ra": [
+      80494.09440113419,
+      84394.16663321287
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 80494.09440113419,
+     "time_limited_share": 1.0,
+     "training": {
+      "lb": 79528.56487533373,
+      "ub": 85440.9601431007,
+      "rel_gap": 0.07434303985033608,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 216.99999999999994,
+      "E_reserved_charger_periods": 635.0000000000001,
+      "E_departures": 508.46999999999997,
+      "E_added": 295.66000000000014,
+      "E_cancelled": 4.19000000000004,
+      "E_emergency_charger_periods": 34.41,
+      "booked_service_rate": 0.9983625,
+      "ondemand_service_rate": 0.9749118124952645,
+      "expected_unserved_booked": 1.31,
+      "expected_unserved_ondemand": 29.799999999999898,
+      "cvar_0.9": 109.89999999999891,
+      "expected_net_profit": 82885.05864508772,
+      "E_arrivals": 603.02,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1187.8100000000002
+     }
+    },
+    {
+     "name": "no_reservation",
+     "folder": "E4_preparation_ablation/eval/seed61_screen100",
+     "label": "no_reservation",
+     "scenarios": 100,
+     "fingerprint": "4422307ccd620ee495a4f49ddb9d65af0d6f935cc0019ff34a825aef9df6188b",
+     "rn": [
+      76251.57390484147,
+      77145.61941651195
+     ],
+     "ra": [
+      74122.2551505929,
+      75050.3702758611
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 74122.2551505929,
+     "time_limited_share": 0.9875,
+     "training": {
+      "lb": 73663.39008431045,
+      "ub": 77076.05921330421,
+      "rel_gap": 0.04632788587503011,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 458.9999999999999,
+      "E_reserved_charger_periods": 0.0,
+      "E_departures": 506.0199999999995,
+      "E_added": 70.24999999999972,
+      "E_cancelled": 23.230000000000224,
+      "E_emergency_charger_periods": 644.859999999999,
+      "booked_service_rate": 0.9998875,
+      "ondemand_service_rate": 0.9812848856298573,
+      "expected_unserved_booked": 0.08999999999997049,
+      "expected_unserved_ondemand": 22.229999999999276,
+      "cvar_0.9": 101.89999999999338,
+      "expected_net_profit": 76251.57390484147,
+      "E_arrivals": 603.02,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1187.8100000000002
+     }
+    }
+   ],
+   "comparisons": [
+    {
+     "comparison": "value of the lever(s) removed in no_fleet = full - no_fleet",
+     "A": "full",
+     "B": "no_fleet",
+     "rn_interval": [
+      555.9519052451797,
+      3256.2898977987497
+     ],
+     "rn_lb_point": 1791.5575281621568,
+     "pct_of_B_lb": 2.0884848947884525,
+     "pct_interval": [
+      0.6480937051039122,
+      3.795977610376449
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      958.6289619804975,
+      2459.3351148440574
+     ],
+     "combined": [
+      -276.9766609364797,
+      3924.0674844806504
+     ],
+     "cvar_diff": -3.499999999999986,
+     "cvar_diff_boot": [
+      -24.79999999999997,
+      29.10250000000006
+     ],
+     "ondemand_rate_diff_boot": [
+      0.004772685566228196,
+      0.011656786767245284
+     ],
+     "booked_rate_diff_boot": [
+      -0.0019003125000001649,
+      0.00036249999999994473
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in min_departures = full - min_departures",
+     "A": "full",
+     "B": "min_departures",
+     "rn_interval": [
+      1083.9120148921356,
+      6153.873618607962
+     ],
+     "rn_lb_point": 4689.141248971369,
+     "pct_of_B_lb": 5.657402342019429,
+     "pct_interval": [
+      1.3077290800184227,
+      7.424587397541377
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      3868.365542354427,
+      5455.829419230172
+     ],
+     "combined": [
+      263.1363082751932,
+      6920.561788866765
+     ],
+     "cvar_diff": 7.200000000001097,
+     "cvar_diff_boot": [
+      -12.09999999999998,
+      40.10250000000007
+     ],
+     "ondemand_rate_diff_boot": [
+      0.004297616349658858,
+      0.008559378752707833
+     ],
+     "booked_rate_diff_boot": [
+      -0.0009003125000002253,
+      0.0016749999999999985
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in no_reservation = full - no_reservation",
+     "A": "full",
+     "B": "no_reservation",
+     "rn_interval": [
+      10428.580477547133,
+      12787.35835885421
+     ],
+     "rn_lb_point": 11322.625989217617,
+     "pct_of_B_lb": 14.84903905504658,
+     "pct_interval": [
+      13.676544553115104,
+      16.769959889368653
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      10645.676242865076,
+      11764.319973952066
+     ],
+     "combined": [
+      9751.630731194593,
+      13229.052343588659
+     ],
+     "cvar_diff": 15.200000000006625,
+     "cvar_diff_boot": [
+      -2.699999999999819,
+      46.900000000006685
+     ],
+     "ondemand_rate_diff_boot": [
+      -0.001967271672468508,
+      0.0019873982250779745
+     ],
+     "booked_rate_diff_boot": [
+      -0.002275000000000154,
+      -6.25000000001181e-05
+     ]
+    }
+   ]
+  },
+  {
+   "evaluation": "seed62_screen100",
+   "rows": [
+    {
+     "name": "full",
+     "folder": "E4_preparation_ablation/eval/seed62_screen100",
+     "label": "full",
+     "scenarios": 100,
+     "fingerprint": "a93880f3343ebf27a409e972175307b7ff52c95e806d00d5ccbd36914eca7096",
+     "rn": [
+      86225.6789984238,
+      87441.14529966703
+     ],
+     "ra": [
+      81977.5207589624,
+      83231.62760357452
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 81977.5207589624,
+     "time_limited_share": 0.9875,
+     "training": {
+      "lb": 83547.10436606743,
+      "ub": 86715.77043239473,
+      "rel_gap": 0.03792670123483349,
+      "status": null
+     },
+     "metrics": {
+      "E_x0": 33.0,
+      "E_planned_departures": 448.0000000000001,
+      "E_reserved_charger_periods": 637.0,
+      "E_departures": 507.27,
+      "E_added": 77.68999999999994,
+      "E_cancelled": 18.419999999999998,
+      "E_emergency_charger_periods": 40.50999999999984,
+      "booked_service_rate": 0.9995875,
+      "ondemand_service_rate": 0.9707184998245114,
+      "expected_unserved_booked": 0.3299999999999954,
+      "expected_unserved_ondemand": 35.040000000000184,
+      "cvar_0.9": 195.20000000000005,
+      "expected_net_profit": 86225.6789984238,
+      "E_arrivals": 599.2699999999999,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1196.66
+     }
+    },
+    {
+     "name": "no_fleet",
+     "folder": "E4_preparation_ablation/eval/seed62_screen100",
+     "label": "no_fleet",
+     "scenarios": 100,
+     "fingerprint": "a93880f3343ebf27a409e972175307b7ff52c95e806d00d5ccbd36914eca7096",
+     "rn": [
+      83714.19925736223,
+      85015.90441894672
+     ],
+     "ra": [
+      79100.66132458515,
+      80425.12189555989
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 79100.66132458515,
+     "time_limited_share": 0.98125,
+     "training": {
+      "lb": 79913.41830078751,
+      "ub": 82830.70458700987,
+      "rel_gap": 0.03650558752526304,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 0.0,
+      "E_planned_departures": 439.9999999999999,
+      "E_reserved_charger_periods": 711.0000000000001,
+      "E_departures": 502.99000000000063,
+      "E_added": 83.7700000000014,
+      "E_cancelled": 20.780000000000857,
+      "E_emergency_charger_periods": 36.95000000000098,
+      "booked_service_rate": 0.9992375,
+      "ondemand_service_rate": 0.9590276268945206,
+      "expected_unserved_booked": 0.6100000000000023,
+      "expected_unserved_ondemand": 49.030000000402964,
+      "cvar_0.9": 210.7,
+      "expected_net_profit": 83714.19925736223,
+      "E_arrivals": 599.2699999999999,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1196.66
+     }
+    },
+    {
+     "name": "min_departures",
+     "folder": "E4_preparation_ablation/eval/seed62_screen100",
+     "label": "min_departures",
+     "scenarios": 100,
+     "fingerprint": "a93880f3343ebf27a409e972175307b7ff52c95e806d00d5ccbd36914eca7096",
+     "rn": [
+      80208.49494489086,
+      84877.88781010738
+     ],
+     "ra": [
+      74751.83412448535,
+      80664.188416938
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 74751.83412448535,
+     "time_limited_share": 1.0,
+     "training": {
+      "lb": 75113.3204484883,
+      "ub": 83111.31169119483,
+      "rel_gap": 0.10647899992906641,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 216.99999999999994,
+      "E_reserved_charger_periods": 623.0000000000001,
+      "E_departures": 505.23999999999995,
+      "E_added": 291.15999999999997,
+      "E_cancelled": 2.919999999999996,
+      "E_emergency_charger_periods": 46.67,
+      "booked_service_rate": 0.996075,
+      "ondemand_service_rate": 0.9604064646599703,
+      "expected_unserved_booked": 3.1400000000000006,
+      "expected_unserved_ondemand": 47.37999999999998,
+      "cvar_0.9": 248.50000000000006,
+      "expected_net_profit": 80208.49494489083,
+      "E_arrivals": 599.2699999999999,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1196.66
+     }
+    },
+    {
+     "name": "no_reservation",
+     "folder": "E4_preparation_ablation/eval/seed62_screen100",
+     "label": "no_reservation",
+     "scenarios": 100,
+     "fingerprint": "a93880f3343ebf27a409e972175307b7ff52c95e806d00d5ccbd36914eca7096",
+     "rn": [
+      74562.90091602886,
+      75563.23585485954
+     ],
+     "ra": [
+      70343.65356354641,
+      71350.97650079032
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 70343.65356354641,
+     "time_limited_share": 0.9875,
+     "training": {
+      "lb": 71775.73141831762,
+      "ub": 74659.80886615644,
+      "rel_gap": 0.04018179112700459,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 39.99999999999999,
+      "E_planned_departures": 433.9999999999999,
+      "E_reserved_charger_periods": 0.0,
+      "E_departures": 504.809999998807,
+      "E_added": 87.77000000119163,
+      "E_cancelled": 16.960000002384696,
+      "E_emergency_charger_periods": 646.3999999976152,
+      "booked_service_rate": 0.9999,
+      "ondemand_service_rate": 0.9700917553858215,
+      "expected_unserved_booked": 0.08000000000000078,
+      "expected_unserved_ondemand": 35.7900000000028,
+      "cvar_0.9": 195.50000000000003,
+      "expected_net_profit": 74562.90091602884,
+      "E_arrivals": 599.2699999999999,
+      "E_booked_requests": 800.0,
+      "E_ondemand_requests": 1196.66
+     }
+    }
+   ],
+   "comparisons": [
+    {
+     "comparison": "value of the lever(s) removed in no_fleet = full - no_fleet",
+     "A": "full",
+     "B": "no_fleet",
+     "rn_interval": [
+      1209.7745794770744,
+      3726.9460423048004
+     ],
+     "rn_lb_point": 2511.479741061572,
+     "pct_of_B_lb": 3.000064222486964,
+     "pct_interval": [
+      1.4451247102750984,
+      4.451987924828696
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      1892.3534483373364,
+      3204.929214807887
+     ],
+     "combined": [
+      590.6482867528389,
+      4420.395516051116
+     ],
+     "cvar_diff": -15.499999999999943,
+     "cvar_diff_boot": [
+      -37.299999999999955,
+      1.2000000000000455
+     ],
+     "ondemand_rate_diff_boot": [
+      0.007988181585042678,
+      0.015846424332473925
+     ],
+     "booked_rate_diff_boot": [
+      -6.249999999999196e-05,
+      0.0008250000000000087
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in min_departures = full - min_departures",
+     "A": "full",
+     "B": "min_departures",
+     "rn_interval": [
+      1347.7911883164197,
+      7232.650354776168
+     ],
+     "rn_lb_point": 6017.184053532939,
+     "pct_of_B_lb": 7.50192863943799,
+     "pct_interval": [
+      1.6803596542267143,
+      9.017312143489953
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      4844.156514232137,
+      8047.418509908694
+     ],
+     "combined": [
+      174.76364901561737,
+      9262.884811151922
+     ],
+     "cvar_diff": -53.30000000000001,
+     "cvar_diff_boot": [
+      -131.2025,
+      -5.099999999999994
+     ],
+     "ondemand_rate_diff_boot": [
+      0.007871000144748085,
+      0.013441302941412341
+     ],
+     "booked_rate_diff_boot": [
+      0.0014371875,
+      0.00668781250000001
+     ]
+    },
+    {
+     "comparison": "value of the lever(s) removed in no_reservation = full - no_reservation",
+     "A": "full",
+     "B": "no_reservation",
+     "rn_interval": [
+      10662.443143564262,
+      12878.244383638172
+     ],
+     "rn_lb_point": 11662.778082394943,
+     "pct_of_B_lb": 15.641529418938939,
+     "pct_interval": [
+      14.29993067943008,
+      17.271651485423526
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      11444.309333680918,
+      11877.764627823703
+     ],
+     "combined": [
+      10443.974394850236,
+      13093.230929066931
+     ],
+     "cvar_diff": -0.29999999999998295,
+     "cvar_diff_boot": [
+      -4.5,
+      4.800000000000011
+     ],
+     "ondemand_rate_diff_boot": [
+      -0.00043508042522239984,
+      0.0016279764789002978
+     ],
+     "booked_rate_diff_boot": [
+      -0.0005625,
+      -8.74999999999929e-05
+     ]
+    }
+   ]
+  },
+  {
+   "evaluation": "seed60_confirm500 (full = E1 TS-CVaR on the same 500 scenarios)",
+   "rows": [
+    {
+     "name": "full",
+     "folder": "E1_policy_benchmarks/eval/seed60_confirm500",
+     "label": "TS-CVaR",
+     "scenarios": 500,
+     "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+     "rn": [
+      87612.4367127591,
+      88421.91047603302
+     ],
+     "ra": [
+      84337.13944062652,
+      85174.72456604769
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 84337.13944062652,
+     "time_limited_share": 0.9485714285714286,
+     "training": {
+      "lb": 83457.30964986364,
+      "ub": 85791.60488366654,
+      "rel_gap": 0.027969931496668043,
+      "status": null
+     },
+     "metrics": {
+      "E_x0": 31.000000000000025,
+      "E_planned_departures": 436.00000000000006,
+      "E_reserved_charger_periods": 643.0000000000001,
+      "E_departures": 509.88799999999213,
+      "E_added": 88.12799999997704,
+      "E_cancelled": 14.23999999998492,
+      "E_emergency_charger_periods": 44.67000000000586,
+      "booked_service_rate": 0.9999174999999998,
+      "ondemand_service_rate": 0.9755205001309303,
+      "expected_unserved_booked": 0.06600000000013923,
+      "expected_unserved_ondemand": 29.540000000003264,
+      "cvar_0.9": 152.74000000000026,
+      "expected_net_profit": 87612.43671275911,
+      "E_arrivals": 603.8420000000002,
+      "E_booked_requests": 800.0000000000005,
+      "E_ondemand_requests": 1206.724
+     }
+    },
+    {
+     "name": "no_fleet",
+     "folder": "E4_preparation_ablation/eval/seed60_confirm500",
+     "label": "no_fleet",
+     "scenarios": 500,
+     "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+     "rn": [
+      84854.26413868301,
+      85874.29627842766
+     ],
+     "ra": [
+      80841.42938408228,
+      81897.49545851792
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 80841.42938408228,
+     "time_limited_share": 0.9728571428571429,
+     "training": {
+      "lb": 79200.50458581877,
+      "ub": 82601.05828986462,
+      "rel_gap": 0.04293601059524997,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 0.0,
+      "E_planned_departures": 436.9999999999999,
+      "E_reserved_charger_periods": 695.0000000000001,
+      "E_departures": 505.6559999999911,
+      "E_added": 88.34999999995999,
+      "E_cancelled": 19.693999999969023,
+      "E_emergency_charger_periods": 51.285999999982316,
+      "booked_service_rate": 0.9994275000000021,
+      "ondemand_service_rate": 0.9634928948127316,
+      "expected_unserved_booked": 0.45799999999830543,
+      "expected_unserved_ondemand": 44.05400000000128,
+      "cvar_0.9": 185.81999999999948,
+      "expected_net_profit": 84854.2641386829,
+      "E_arrivals": 603.8420000000002,
+      "E_booked_requests": 800.0000000000005,
+      "E_ondemand_requests": 1206.724
+     }
+    },
+    {
+     "name": "min_departures",
+     "folder": "E4_preparation_ablation/eval/seed60_confirm500",
+     "label": "min_departures",
+     "scenarios": 500,
+     "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+     "rn": [
+      82440.32714797897,
+      85804.14887061274
+     ],
+     "ra": [
+      78976.09680844644,
+      82565.10002928125
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 78976.09680844644,
+     "time_limited_share": 1.0,
+     "training": {
+      "lb": 77421.3609402663,
+      "ub": 82279.38515711535,
+      "rel_gap": 0.06274785353614763,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 40.00000000000001,
+      "E_planned_departures": 216.9999999999999,
+      "E_reserved_charger_periods": 632.0000000000001,
+      "E_departures": 511.17399999991267,
+      "E_added": 301.4779999999126,
+      "E_cancelled": 7.303999999999996,
+      "E_emergency_charger_periods": 42.541999999825315,
+      "booked_service_rate": 0.9991525,
+      "ondemand_service_rate": 0.9696815510423292,
+      "expected_unserved_booked": 0.6779999999999995,
+      "expected_unserved_ondemand": 36.58599999999633,
+      "cvar_0.9": 159.5199999999994,
+      "expected_net_profit": 82440.327147979,
+      "E_arrivals": 603.8420000000002,
+      "E_booked_requests": 800.0000000000005,
+      "E_ondemand_requests": 1206.724
+     }
+    },
+    {
+     "name": "no_reservation",
+     "folder": "E4_preparation_ablation/eval/seed60_confirm500",
+     "label": "no_reservation",
+     "scenarios": 500,
+     "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+     "rn": [
+      75840.77034744991,
+      76589.53200438734
+     ],
+     "ra": [
+      72571.9929212634,
+      73348.9134944495
+     ],
+     "ra_setting": {
+      "alpha": 0.9,
+      "theta": 22.0
+     },
+     "base_ref_lb": 72571.9929212634,
+     "time_limited_share": 0.9514285714285714,
+     "training": {
+      "lb": 71548.73311150854,
+      "ub": 73858.86499893402,
+      "rel_gap": 0.032287530288274205,
+      "status": "valid"
+     },
+     "metrics": {
+      "E_x0": 40.00000000000001,
+      "E_planned_departures": 442.00000000000017,
+      "E_reserved_charger_periods": 0.0,
+      "E_departures": 507.6220000000387,
+      "E_added": 81.45600000000879,
+      "E_cancelled": 15.833999999970027,
+      "E_emergency_charger_periods": 651.6820000000773,
+      "booked_service_rate": 0.9999675000000001,
+      "ondemand_service_rate": 0.9741581339230407,
+      "expected_unserved_booked": 0.025999999999871924,
+      "expected_unserved_ondemand": 31.183999999852524,
+      "cvar_0.9": 154.09999999999985,
+      "expected_net_profit": 75840.7703474499,
+      "E_arrivals": 603.8420000000002,
+      "E_booked_requests": 800.0000000000005,
+      "E_ondemand_requests": 1206.724
+     }
+    }
+   ],
+   "comparisons": [
+    {
+     "comparison": "full - no_fleet",
+     "A": "full",
+     "B": "no_fleet",
+     "rn_interval": [
+      1738.1404343314352,
+      3567.6463373500155
+     ],
+     "rn_lb_point": 2758.1725740760885,
+     "pct_of_B_lb": 3.250481990590623,
+     "pct_interval": [
+      2.0483831330982682,
+      4.204439663184365
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      2445.9332717096668,
+      3101.881071511371
+     ],
+     "combined": [
+      1425.9011319650135,
+      3911.354834785298
+     ],
+     "cvar_diff": -33.07999999999922,
+     "cvar_diff_boot": [
+      -42.48049999999956,
+      -24.0194999999992
+     ],
+     "ondemand_rate_diff_boot": [
+      0.010440157330863412,
+      0.013792067882278472
+     ],
+     "booked_rate_diff_boot": [
+      0.0003574999999964185,
+      0.0006549999999942325
+     ]
+    },
+    {
+     "comparison": "full - min_departures",
+     "A": "full",
+     "B": "min_departures",
+     "rn_interval": [
+      1808.2878421463538,
+      5981.583328054054
+     ],
+     "rn_lb_point": 5172.109564780127,
+     "pct_of_B_lb": 6.273761572411375,
+     "pct_interval": [
+      2.193450589904269,
+      7.25565210011505
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      4864.073820616584,
+      5497.067906593248
+     ],
+     "combined": [
+      1500.2520979828114,
+      6306.541669867175
+     ],
+     "cvar_diff": -6.7799999999991485,
+     "cvar_diff_boot": [
+      -9.25999999999929,
+      -4.2399999999997116
+     ],
+     "ondemand_rate_diff_boot": [
+      0.005297203067552707,
+      0.006399223900753045
+     ],
+     "booked_rate_diff_boot": [
+      0.0006149999999998264,
+      0.0009324999999994736
+     ]
+    },
+    {
+     "comparison": "full - no_reservation",
+     "A": "full",
+     "B": "no_reservation",
+     "rn_interval": [
+      11022.90470837176,
+      12581.140128583109
+     ],
+     "rn_lb_point": 11771.666365309182,
+     "pct_of_B_lb": 15.52155431884401,
+     "pct_interval": [
+      14.534273132870933,
+      16.588887574513066
+     ],
+     "sign": "A>B",
+     "coupling": "paired (identical scenarios)",
+     "boot_ci": [
+      11687.032503203254,
+      11856.275734381437
+     ],
+     "combined": [
+      10938.270846265832,
+      12665.749497655364
+     ],
+     "cvar_diff": -1.3599999999995873,
+     "cvar_diff_boot": [
+      -2.8604999999996163,
+      0.42000000000087495
+     ],
+     "ondemand_rate_diff_boot": [
+      0.0010436386178141216,
+      0.0016709618918640443
+     ],
+     "booked_rate_diff_boot": [
+      -9.500000000031891e-05,
+      -7.5000000001566555e-06
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -182,3 +182,23 @@ for k, c in PREMIUM.items():
     T("E7_economic_robustness/train/seed60/premium_" + k, 60, ov)
     E("E7_economic_robustness/eval/seed60_screen100_premium_" + k, 60,
       {k: "train:E7_economic_robustness/train/seed60/premium_" + k}, 100, SCREEN_STREAM(60), overrides=ov)
+
+# ---------------------------------------------------------------- E8 temporal resolution
+# 15 min is the base (E1 seed60 TS-CVaR, screen100).  At 10 and 5 min the demand, arrivals and
+# charging durations are re-binned by the generator from the same seeds; hourly quantities are held
+# fixed: hub takeoff capacity 17 per 15 min = 68 per hour, spread as (12,11,11) per 30 min at 10 min
+# and (6,6,5) per 15 min at 5 min (952 per day at every resolution); the per-charger-period
+# reservation and emergency costs are scaled by bin/15 (same cost per charger-hour).  Per-departure
+# costs, fares, LoS (30 min) and CVaR settings are unchanged.  Coupling: independent (re-binning
+# changes the realized scenarios); comparisons are of model fidelity, not paired policy differences.
+E8_BASE_COSTS = {"charging_reservation": 20.0, "commitment": 20.0, "added_departure": 40.0,
+                 "cancelled_departure": 40.0, "emergency_capacity": 40.0}
+E8_PATTERN = {10: [12, 11, 11], 5: [6, 6, 5]}
+for b, pat in E8_PATTERN.items():
+    L = 840 // b
+    c = dict(E8_BASE_COSTS, charging_reservation=20.0 * b / 15, emergency_capacity=40.0 * b / 15)
+    ov = {"horizon": {"bin_size": b}, "max_departures_by_period": (pat * L)[:L], "costs": c}
+    k = "res%02d" % b
+    T("E8_temporal_resolution/train/seed60/" + k, 60, ov, coupling="independent")
+    E("E8_temporal_resolution/eval/seed60_screen100_" + k, 60, {k: "train:E8_temporal_resolution/train/seed60/" + k},
+      100, SCREEN_STREAM(60), overrides=ov)

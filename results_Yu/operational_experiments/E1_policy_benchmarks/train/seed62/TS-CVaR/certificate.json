@@ -1,0 +1,25 @@
+{
+ "lb": 83547.10436606743,
+ "ub": 86715.77043239473,
+ "abs_gap": 3168.6660663272924,
+ "rel_gap": 0.03792670123483349,
+ "lb_source": "zeta refinement",
+ "ub_source": "Lagrangian bound (LP multipliers, MILP subproblems)",
+ "audit_feasible": true,
+ "end_to_end_seconds": 1552.4949273000093,
+ "target_met": true,
+ "ub_lshaped_lp": 88829.86034102559,
+ "ub_lagrangian": 86715.77043239473,
+ "best_policy_source": "LP-rounded",
+ "best_solution": {
+  "var": 86.00000000000041,
+  "cvar": 137.20000000000002,
+  "expected_profit_minus_c1": 86565.50436606743,
+  "expected_loss": 26.030000000014496
+ },
+ "theta_alpha": {
+  "theta": 22.0,
+  "alpha": 0.9
+ },
+ "loss_max": 3254.0
+}

@@ -1,0 +1,20 @@
+{
+ "lb": 79913.41830078751,
+ "ub": 82830.70458700987,
+ "abs_gap": 2917.2862862223556,
+ "rel_gap": 0.03650558752526304,
+ "lb_source": "audited assembled solution (zeta refinement)",
+ "ub_source": "Lagrangian bound (LP multipliers, MILP subproblems)",
+ "status": "valid",
+ "early_stop": null,
+ "audit_feasible": true,
+ "end_to_end_seconds": 2397.8702884000377,
+ "target_met": true,
+ "ub_lshaped_lp": 85077.18575828835,
+ "ub_lagrangian": 82830.70458700987,
+ "best_policy_source": "LP-rounded",
+ "theta_alpha": {
+  "theta": 22.0,
+  "alpha": 0.9
+ }
+}

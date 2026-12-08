@@ -1,0 +1,24 @@
+{
+ "lb": 100605.13111069034,
+ "ub": 104348.47066844598,
+ "abs_gap": 3743.3395577556366,
+ "rel_gap": 0.03720823695997219,
+ "lb_source": "audited assembled solution (policy LP-rounded)",
+ "ub_source": "L-shaped LP relaxation bound",
+ "status": "valid",
+ "early_stop": {
+  "stage": "LP-rounded candidate",
+  "time": 924.7765763999778,
+  "gap": 0.03720823695997219
+ },
+ "audit_feasible": true,
+ "end_to_end_seconds": 924.9971313999849,
+ "target_met": true,
+ "ub_lshaped_lp": 104348.47066844598,
+ "ub_lagrangian": null,
+ "best_policy_source": "LP-rounded",
+ "theta_alpha": {
+  "theta": 0.0,
+  "alpha": 0.9
+ }
+}

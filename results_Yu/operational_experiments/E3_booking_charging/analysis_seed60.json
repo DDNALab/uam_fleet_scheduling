@@ -1,0 +1,1714 @@
+{
+ "experiment": "E3 booking share x charging capacity (CRN family, seed 60, screen 100)",
+ "coupling": "CRN: identical underlying random numbers; scenarios identical across m at fixed phi",
+ "rows": [
+  {
+   "name": "phi00_m20",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi00_m20",
+   "label": "phi00_m20",
+   "scenarios": 100,
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "rn": [
+    80699.75657512229,
+    81761.6362825279
+   ],
+   "ra": [
+    75418.86419367057,
+    76492.86211332145
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 75418.86419367057,
+   "time_limited_share": 0.93125,
+   "training": {
+    "lb": 72495.51410105657,
+    "ub": 75052.18114287444,
+    "rel_gap": 0.03526655508993221,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.99999999999999,
+    "E_planned_departures": 372.0000000000001,
+    "E_reserved_charger_periods": 588.0,
+    "E_departures": 499.0299999999735,
+    "E_added": 146.36999999997323,
+    "E_cancelled": 19.339999999999765,
+    "E_emergency_charger_periods": 64.32999999994678,
+    "booked_service_rate": null,
+    "ondemand_service_rate": 0.9725967768059645,
+    "expected_unserved_booked": 0.0,
+    "expected_unserved_ondemand": 54.13999999999212,
+    "cvar_0.9": 244.90000000000003,
+    "expected_net_profit": 80699.7565751223,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 0.0,
+    "E_ondemand_requests": 1975.6800000000003
+   },
+   "phi": 0.0,
+   "m": 20
+  },
+  {
+   "name": "phi00_m25",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi00_m25",
+   "label": "phi00_m25",
+   "scenarios": 100,
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "rn": [
+    81442.12451328334,
+    81930.66674924303
+   ],
+   "ra": [
+    76414.19611033396,
+    76901.17457354028
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 76414.19611033396,
+   "time_limited_share": 0.83125,
+   "training": {
+    "lb": 73441.56211549512,
+    "ub": 75666.76923243157,
+    "rel_gap": 0.03029901669897845,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.99999999999999,
+    "E_planned_departures": 369.99999999999994,
+    "E_reserved_charger_periods": 596.0000000000001,
+    "E_departures": 498.56000000000387,
+    "E_added": 147.49999999992707,
+    "E_cancelled": 18.939999999927437,
+    "E_emergency_charger_periods": 57.219999999993675,
+    "booked_service_rate": null,
+    "ondemand_service_rate": 0.9741607952704885,
+    "expected_unserved_booked": 0.0,
+    "expected_unserved_ondemand": 51.050000000001255,
+    "cvar_0.9": 236.69999999999993,
+    "expected_net_profit": 81442.12451328334,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 0.0,
+    "E_ondemand_requests": 1975.6800000000003
+   },
+   "phi": 0.0,
+   "m": 25
+  },
+  {
+   "name": "phi00_m35",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi00_m35",
+   "label": "phi00_m35",
+   "scenarios": 100,
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "rn": [
+    80616.9244736745,
+    81828.88788651809
+   ],
+   "ra": [
+    75562.15297006424,
+    76787.19581707727
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 75562.15297006424,
+   "time_limited_share": 0.925,
+   "training": {
+    "lb": 73105.6407388136,
+    "ub": 75693.85106140713,
+    "rel_gap": 0.03540370204592685,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 30.999999999999996,
+    "E_planned_departures": 369.99999999999994,
+    "E_reserved_charger_periods": 604.9999999999998,
+    "E_departures": 499.59000000000094,
+    "E_added": 151.53000000000057,
+    "E_cancelled": 21.939999999999674,
+    "E_emergency_charger_periods": 67.01000000000097,
+    "booked_service_rate": null,
+    "ondemand_service_rate": 0.9735027939747327,
+    "expected_unserved_booked": 0.0,
+    "expected_unserved_ondemand": 52.35000000000005,
+    "cvar_0.9": 233.29999999999987,
+    "expected_net_profit": 80616.92447367452,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 0.0,
+    "E_ondemand_requests": 1975.6800000000003
+   },
+   "phi": 0.0,
+   "m": 35
+  },
+  {
+   "name": "phi00_m45",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi00_m45",
+   "label": "phi00_m45",
+   "scenarios": 100,
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "rn": [
+    81279.69613075315,
+    81773.45522563107
+   ],
+   "ra": [
+    76232.65355637504,
+    76742.45170934996
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 76232.65355637504,
+   "time_limited_share": 0.775,
+   "training": {
+    "lb": 73252.42838528682,
+    "ub": 75651.57305839231,
+    "rel_gap": 0.032751742515438186,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 27.0,
+    "E_planned_departures": 380.00000000000006,
+    "E_reserved_charger_periods": 615.9999999999999,
+    "E_departures": 498.05000000000456,
+    "E_added": 138.73000000001193,
+    "E_cancelled": 20.680000000008352,
+    "E_emergency_charger_periods": 62.58000000000999,
+    "booked_service_rate": null,
+    "ondemand_service_rate": 0.9738672254616189,
+    "expected_unserved_booked": 0.0,
+    "expected_unserved_ondemand": 51.629999999988925,
+    "cvar_0.9": 237.5999999999994,
+    "expected_net_profit": 81279.69613075315,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 0.0,
+    "E_ondemand_requests": 1975.6800000000003
+   },
+   "phi": 0.0,
+   "m": 45
+  },
+  {
+   "name": "phi20_m20",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi20_m20",
+   "label": "phi20_m20",
+   "scenarios": 100,
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "rn": [
+    84811.93061227728,
+    85480.92877417908
+   ],
+   "ra": [
+    81050.60487649812,
+    81739.6471931523
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 81050.60487649812,
+   "time_limited_share": 0.9,
+   "training": {
+    "lb": 78429.63820282689,
+    "ub": 80573.11489996222,
+    "rel_gap": 0.027329932232915487,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.99999999999999,
+    "E_planned_departures": 401.99999999999994,
+    "E_reserved_charger_periods": 609.0000000000001,
+    "E_departures": 503.09999999999656,
+    "E_added": 117.27999999999635,
+    "E_cancelled": 16.17999999999986,
+    "E_emergency_charger_periods": 49.25999999999486,
+    "booked_service_rate": 1.0,
+    "ondemand_service_rate": 0.9775991500072756,
+    "expected_unserved_booked": 1.5321077739827117e-16,
+    "expected_unserved_ondemand": 35.41999999999585,
+    "cvar_0.9": 176.79999999996636,
+    "expected_net_profit": 84811.93061227731,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 400.0,
+    "E_ondemand_requests": 1581.19
+   },
+   "phi": 0.2,
+   "m": 20
+  },
+  {
+   "name": "phi20_m25",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi20_m25",
+   "label": "phi20_m25",
+   "scenarios": 100,
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "rn": [
+    84981.72388534168,
+    85547.33716356709
+   ],
+   "ra": [
+    81474.03204946022,
+    82042.74273325357
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 81474.03204946022,
+   "time_limited_share": 0.88125,
+   "training": {
+    "lb": 78917.42926642268,
+    "ub": 81161.3036646963,
+    "rel_gap": 0.028433191743972963,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 35.00000000000001,
+    "E_planned_departures": 408.0,
+    "E_reserved_charger_periods": 630.9999999999998,
+    "E_departures": 504.13,
+    "E_added": 114.47999999999679,
+    "E_cancelled": 18.349999999996772,
+    "E_emergency_charger_periods": 43.05000000000042,
+    "booked_service_rate": 1.0,
+    "ondemand_service_rate": 0.9789019662406162,
+    "expected_unserved_booked": 0.0,
+    "expected_unserved_ondemand": 33.36000000000015,
+    "cvar_0.9": 165.49999999999955,
+    "expected_net_profit": 84981.7238853417,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 400.0,
+    "E_ondemand_requests": 1581.19
+   },
+   "phi": 0.2,
+   "m": 25
+  },
+  {
+   "name": "phi20_m35",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi20_m35",
+   "label": "phi20_m35",
+   "scenarios": 100,
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "rn": [
+    84270.87055908733,
+    85627.47316953551
+   ],
+   "ra": [
+    80708.4711896518,
+    82124.20932436896
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 80708.4711896518,
+   "time_limited_share": 0.9875,
+   "training": {
+    "lb": 78561.96632958607,
+    "ub": 81147.02410720722,
+    "rel_gap": 0.03290469801603778,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 36.0,
+    "E_planned_departures": 405.00000000000006,
+    "E_reserved_charger_periods": 624.0,
+    "E_departures": 504.9999999999998,
+    "E_added": 117.53999999999971,
+    "E_cancelled": 17.539999999999917,
+    "E_emergency_charger_periods": 48.80999999999959,
+    "booked_service_rate": 0.999725,
+    "ondemand_service_rate": 0.9771627698126094,
+    "expected_unserved_booked": 0.10999999999999906,
+    "expected_unserved_ondemand": 36.11000000000019,
+    "cvar_0.9": 164.59999999999994,
+    "expected_net_profit": 84270.87055908736,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 400.0,
+    "E_ondemand_requests": 1581.19
+   },
+   "phi": 0.2,
+   "m": 35
+  },
+  {
+   "name": "phi20_m45",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi20_m45",
+   "label": "phi20_m45",
+   "scenarios": 100,
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "rn": [
+    84937.534129592,
+    85530.88736878245
+   ],
+   "ra": [
+    81423.44205239655,
+    82029.65676336228
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 81423.44205239655,
+   "time_limited_share": 0.9,
+   "training": {
+    "lb": 78912.80156115761,
+    "ub": 81147.35970184261,
+    "rel_gap": 0.02831680153888857,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 33.0,
+    "E_planned_departures": 405.00000000000006,
+    "E_reserved_charger_periods": 625.0,
+    "E_departures": 503.4300000000018,
+    "E_added": 115.68999999910613,
+    "E_cancelled": 17.259999999104426,
+    "E_emergency_charger_periods": 48.620000000005106,
+    "booked_service_rate": 1.0,
+    "ondemand_service_rate": 0.9785035321498384,
+    "expected_unserved_booked": 0.0,
+    "expected_unserved_ondemand": 33.98999999999698,
+    "cvar_0.9": 166.99999999994935,
+    "expected_net_profit": 84937.53412959201,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 400.0,
+    "E_ondemand_requests": 1581.19
+   },
+   "phi": 0.2,
+   "m": 45
+  },
+  {
+   "name": "phi40_m20",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi40_m20",
+   "label": "phi40_m20",
+   "scenarios": 100,
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "rn": [
+    87797.28734005506,
+    88977.52442865029
+   ],
+   "ra": [
+    85451.29438784225,
+    86704.65449826511
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 85451.29438784225,
+   "time_limited_share": 1.0,
+   "training": {
+    "lb": 83792.9961265849,
+    "ub": 86308.91758572716,
+    "rel_gap": 0.030025438586078212,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.99999999999999,
+    "E_planned_departures": 448.0000000000001,
+    "E_reserved_charger_periods": 621.0000000000001,
+    "E_departures": 507.0699999999992,
+    "E_added": 79.08999999999942,
+    "E_cancelled": 20.020000000000127,
+    "E_emergency_charger_periods": 42.33999999999853,
+    "booked_service_rate": 0.9997625,
+    "ondemand_service_rate": 0.9818699317069872,
+    "expected_unserved_booked": 0.19000000000003178,
+    "expected_unserved_ondemand": 21.530000000001497,
+    "cvar_0.9": 107.0,
+    "expected_net_profit": 87797.28734005506,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 800.0,
+    "E_ondemand_requests": 1187.53
+   },
+   "phi": 0.4,
+   "m": 20
+  },
+  {
+   "name": "phi40_m25",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi40_m25",
+   "label": "phi40_m25",
+   "scenarios": 100,
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "rn": [
+    88027.08121947333,
+    89261.99512767234
+   ],
+   "ra": [
+    85990.79562444451,
+    87273.01466689362
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 85990.79562444451,
+   "time_limited_share": 0.9875,
+   "training": {
+    "lb": 84253.89468522924,
+    "ub": 86755.92738070645,
+    "rel_gap": 0.029696344659493112,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.0,
+    "E_planned_departures": 444.00000000000006,
+    "E_reserved_charger_periods": 629.9999999999998,
+    "E_departures": 508.8799999999788,
+    "E_added": 82.57999999998732,
+    "E_cancelled": 17.699999999993402,
+    "E_emergency_charger_periods": 40.06999999996298,
+    "booked_service_rate": 0.9997499999999998,
+    "ondemand_service_rate": 0.983739358163582,
+    "expected_unserved_booked": 0.2000000000001383,
+    "expected_unserved_ondemand": 19.310000000001388,
+    "cvar_0.9": 93.29999999999998,
+    "expected_net_profit": 88027.08121947337,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 800.0,
+    "E_ondemand_requests": 1187.53
+   },
+   "phi": 0.4,
+   "m": 25
+  },
+  {
+   "name": "phi40_m35",
+   "folder": "E6_dependence/eval/seed60_screen100_own_U2_full",
+   "label": "U2_full",
+   "scenarios": 100,
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "rn": [
+    88232.14347379301,
+    89213.37484979055
+   ],
+   "ra": [
+    86222.27251913595,
+    87218.53212044171
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 86222.27251913595,
+   "time_limited_share": 0.9625,
+   "training": {
+    "lb": 84478.57997504357,
+    "ub": 86866.16572048132,
+    "rel_gap": 0.02826261693962054,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 36.99999999999999,
+    "E_planned_departures": 451.99999999999994,
+    "E_reserved_charger_periods": 632.0000000000002,
+    "E_departures": 509.35999999999996,
+    "E_added": 77.00000000000031,
+    "E_cancelled": 19.640000000000406,
+    "E_emergency_charger_periods": 42.06999999999984,
+    "booked_service_rate": 0.999975,
+    "ondemand_service_rate": 0.9849772216280793,
+    "expected_unserved_booked": 0.01999999999999969,
+    "expected_unserved_ondemand": 17.840000000006963,
+    "cvar_0.9": 93.60000000007278,
+    "expected_net_profit": 88232.14347379301,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 800.0,
+    "E_ondemand_requests": 1187.53
+   },
+   "phi": 0.4,
+   "m": 35
+  },
+  {
+   "name": "phi40_m45",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi40_m45",
+   "label": "phi40_m45",
+   "scenarios": 100,
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "rn": [
+    88144.77117853763,
+    89184.39132738228
+   ],
+   "ra": [
+    86093.33713053566,
+    87162.9065691563
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 86093.33713053566,
+   "time_limited_share": 0.9875,
+   "training": {
+    "lb": 84364.58874490895,
+    "ub": 86853.46091971887,
+    "rel_gap": 0.029501384548148026,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 33.0,
+    "E_planned_departures": 445.99999999999994,
+    "E_reserved_charger_periods": 640.9999999999998,
+    "E_departures": 508.8299999999811,
+    "E_added": 81.45999999999434,
+    "E_cancelled": 18.630000000013354,
+    "E_emergency_charger_periods": 41.019999999962074,
+    "booked_service_rate": 0.99985,
+    "ondemand_service_rate": 0.9845814421530403,
+    "expected_unserved_booked": 0.11999999999999994,
+    "expected_unserved_ondemand": 18.30999999999998,
+    "cvar_0.9": 96.89999999999999,
+    "expected_net_profit": 88144.77117853763,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 800.0,
+    "E_ondemand_requests": 1187.53
+   },
+   "phi": 0.4,
+   "m": 45
+  },
+  {
+   "name": "phi60_m20",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi60_m20",
+   "label": "phi60_m20",
+   "scenarios": 100,
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "rn": [
+    91168.1579507906,
+    91623.93258520853
+   ],
+   "ra": [
+    90152.98803533494,
+    90673.07031616096
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 90152.98803533494,
+   "time_limited_share": 0.85625,
+   "training": {
+    "lb": 88809.71009159769,
+    "ub": 92750.47830728312,
+    "rel_gap": 0.044373168335094755,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.99999999999999,
+    "E_planned_departures": 485.00000000000017,
+    "E_reserved_charger_periods": 636.0000000000001,
+    "E_departures": 509.99999999915167,
+    "E_added": 46.03999999950326,
+    "E_cancelled": 21.040000000351625,
+    "E_emergency_charger_periods": 28.45999999830355,
+    "booked_service_rate": 0.9998916666666666,
+    "ondemand_service_rate": 0.9913552317268298,
+    "expected_unserved_booked": 0.12999999999999978,
+    "expected_unserved_ondemand": 6.840000000780457,
+    "cvar_0.9": 49.299999999996025,
+    "expected_net_profit": 91168.1579507906,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1200.0,
+    "E_ondemand_requests": 791.23
+   },
+   "phi": 0.6,
+   "m": 20
+  },
+  {
+   "name": "phi60_m25",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi60_m25",
+   "label": "phi60_m25",
+   "scenarios": 100,
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "rn": [
+    91403.16950922048,
+    91942.00075206041
+   ],
+   "ra": [
+    90747.73181533857,
+    91332.03734131371
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 90747.73181533857,
+   "time_limited_share": 0.9375,
+   "training": {
+    "lb": 89341.97899302919,
+    "ub": 93148.16061321576,
+    "rel_gap": 0.042602387624338905,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 35.00000000000001,
+    "E_planned_departures": 473.0000000000001,
+    "E_reserved_charger_periods": 645.0000000000002,
+    "E_departures": 510.85999999945057,
+    "E_added": 54.67999999913399,
+    "E_cancelled": 16.81999999968343,
+    "E_emergency_charger_periods": 30.949999999101017,
+    "booked_service_rate": 0.9999833333333333,
+    "ondemand_service_rate": 0.9935922550963558,
+    "expected_unserved_booked": 0.02000000000000029,
+    "expected_unserved_ondemand": 5.070000000110364,
+    "cvar_0.9": 34.09999999999963,
+    "expected_net_profit": 91403.16950922052,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1200.0,
+    "E_ondemand_requests": 791.23
+   },
+   "phi": 0.6,
+   "m": 25
+  },
+  {
+   "name": "phi60_m35",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi60_m35",
+   "label": "phi60_m35",
+   "scenarios": 100,
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "rn": [
+    90964.48236591637,
+    91891.27590344202
+   ],
+   "ra": [
+    90194.20963234628,
+    91222.4504527351
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 90194.20963234628,
+   "time_limited_share": 1.0,
+   "training": {
+    "lb": 89185.5955916152,
+    "ub": 93305.22905232718,
+    "rel_gap": 0.04619169085976578,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 30.999999999999996,
+    "E_planned_departures": 475.0,
+    "E_reserved_charger_periods": 652.0,
+    "E_departures": 510.9900000000007,
+    "E_added": 53.79999999999708,
+    "E_cancelled": 17.809999999996403,
+    "E_emergency_charger_periods": 33.140000000001486,
+    "booked_service_rate": 0.9998833333333335,
+    "ondemand_service_rate": 0.9917470267810872,
+    "expected_unserved_booked": 0.13999999999978913,
+    "expected_unserved_ondemand": 6.530000000000365,
+    "cvar_0.9": 37.59999999999994,
+    "expected_net_profit": 90964.4823659164,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1200.0,
+    "E_ondemand_requests": 791.23
+   },
+   "phi": 0.6,
+   "m": 35
+  },
+  {
+   "name": "phi60_m45",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi60_m45",
+   "label": "phi60_m45",
+   "scenarios": 100,
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "rn": [
+    91287.56550060495,
+    91831.36723628345
+   ],
+   "ra": [
+    90602.60460131065,
+    91185.75403937908
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 90602.60460131065,
+   "time_limited_share": 0.94375,
+   "training": {
+    "lb": 89394.98906343256,
+    "ub": 93297.1534269653,
+    "rel_gap": 0.04365081761757212,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 32.0,
+    "E_planned_departures": 473.0000000000001,
+    "E_reserved_charger_periods": 652.9999999999999,
+    "E_departures": 511.28999999999735,
+    "E_added": 55.279999999994764,
+    "E_cancelled": 16.989999999998197,
+    "E_emergency_charger_periods": 30.139999999994867,
+    "booked_service_rate": 0.9999499999999992,
+    "ondemand_service_rate": 0.993377399744705,
+    "expected_unserved_booked": 0.060000000000926756,
+    "expected_unserved_ondemand": 5.239999999997129,
+    "cvar_0.9": 33.59999999999835,
+    "expected_net_profit": 91287.56550060496,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1200.0,
+    "E_ondemand_requests": 791.23
+   },
+   "phi": 0.6,
+   "m": 45
+  },
+  {
+   "name": "phi80_m20",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi80_m20",
+   "label": "phi80_m20",
+   "scenarios": 100,
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "rn": [
+    92354.44478277909,
+    92759.4287434054
+   ],
+   "ra": [
+    91593.59983993505,
+    92064.75036593636
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 91593.59983993505,
+   "time_limited_share": 0.83125,
+   "training": {
+    "lb": 91272.79107837738,
+    "ub": 94984.74958918794,
+    "rel_gap": 0.04066883971613222,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 39.99999999999999,
+    "E_planned_departures": 494.00000000000006,
+    "E_reserved_charger_periods": 638.0,
+    "E_departures": 511.58999999999907,
+    "E_added": 34.139999999998,
+    "E_cancelled": 16.549999999998988,
+    "E_emergency_charger_periods": 25.98999999999806,
+    "booked_service_rate": 0.9998125,
+    "ondemand_service_rate": 0.9897386645099336,
+    "expected_unserved_booked": 0.30000000000002003,
+    "expected_unserved_ondemand": 4.059999999999659,
+    "cvar_0.9": 35.19999999999828,
+    "expected_net_profit": 92354.44478277909,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1600.0,
+    "E_ondemand_requests": 395.66
+   },
+   "phi": 0.8,
+   "m": 20
+  },
+  {
+   "name": "phi80_m25",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi80_m25",
+   "label": "phi80_m25",
+   "scenarios": 100,
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "rn": [
+    92663.31142382487,
+    93056.40013316978
+   ],
+   "ra": [
+    92239.92648975582,
+    92688.49218144138
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 92239.92648975582,
+   "time_limited_share": 0.85,
+   "training": {
+    "lb": 92100.02887964428,
+    "ub": 95639.33414946725,
+    "rel_gap": 0.03842892681877564,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 36.0,
+    "E_planned_departures": 493.0,
+    "E_reserved_charger_periods": 645.0000000000002,
+    "E_departures": 511.379999999889,
+    "E_added": 33.15999999975648,
+    "E_cancelled": 14.779999999867613,
+    "E_emergency_charger_periods": 25.61999999977833,
+    "booked_service_rate": 0.9998875,
+    "ondemand_service_rate": 0.991735328312075,
+    "expected_unserved_booked": 0.18,
+    "expected_unserved_ondemand": 3.2700000000443983,
+    "cvar_0.9": 22.800000000009977,
+    "expected_net_profit": 92663.31142382488,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1600.0,
+    "E_ondemand_requests": 395.66
+   },
+   "phi": 0.8,
+   "m": 25
+  },
+  {
+   "name": "phi80_m35",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi80_m35",
+   "label": "phi80_m35",
+   "scenarios": 100,
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "rn": [
+    92389.99263130754,
+    93175.18850986614
+   ],
+   "ra": [
+    91816.09536121855,
+    92762.36103071569
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 91816.09536121855,
+   "time_limited_share": 0.95625,
+   "training": {
+    "lb": 92186.62120064163,
+    "ub": 95865.14854439785,
+    "rel_gap": 0.039903049876944735,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 33.0,
+    "E_planned_departures": 492.0000000000001,
+    "E_reserved_charger_periods": 652.9999999999999,
+    "E_departures": 512.1099999999996,
+    "E_added": 33.42999999999959,
+    "E_cancelled": 13.319999999999657,
+    "E_emergency_charger_periods": 26.38999999999746,
+    "booked_service_rate": 0.9997187500000001,
+    "ondemand_service_rate": 0.9899408583126934,
+    "expected_unserved_booked": 0.44999999999981816,
+    "expected_unserved_ondemand": 3.979999999999712,
+    "cvar_0.9": 26.69999999999972,
+    "expected_net_profit": 92389.99263130757,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1600.0,
+    "E_ondemand_requests": 395.66
+   },
+   "phi": 0.8,
+   "m": 35
+  }
+ ],
+ "comparisons": [
+  {
+   "comparison": "phi00_m20 - phi00_m35 (chargers, same booking share)",
+   "A": "phi00_m20",
+   "B": "phi00_m35",
+   "rn_interval": [
+    -1129.1313113958022,
+    1144.7118088534044
+   ],
+   "rn_lb_point": 82.83210144778423,
+   "pct_of_B_lb": 0.10274778154658218,
+   "pct_interval": [
+    -1.4006132319827216,
+    1.4199398157730647
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    -431.05346881269213,
+    858.8882348936128
+   ],
+   "combined": [
+    -1643.0168816562787,
+    1920.7679422992328
+   ],
+   "cvar_diff": 11.600000000000165,
+   "cvar_diff_boot": [
+    -2.102499999999989,
+    30.70000000000005
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.0021185393768263588,
+    0.0001449740939322672
+   ],
+   "booked_rate_diff_boot": null
+  },
+  {
+   "comparison": "phi00_m25 - phi00_m35 (chargers, same booking share)",
+   "A": "phi00_m25",
+   "B": "phi00_m35",
+   "rn_interval": [
+    -386.7633732347458,
+    1313.7422755685257
+   ],
+   "rn_lb_point": 825.2000396088406,
+   "pct_of_B_lb": 1.0236064511221958,
+   "pct_interval": [
+    -0.47975456240710795,
+    1.6296110080427701
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    425.99293664441865,
+    1508.4561547033052
+   ],
+   "combined": [
+    -785.9704761991677,
+    1996.9983906629902
+   ],
+   "cvar_diff": 3.4000000000000625,
+   "cvar_diff_boot": [
+    0.8974999999992649,
+    6.699999999999734
+   ],
+   "ondemand_rate_diff_boot": [
+    9.678596667757871e-05,
+    0.0012527485803266807
+   ],
+   "booked_rate_diff_boot": null
+  },
+  {
+   "comparison": "phi00_m45 - phi00_m35 (chargers, same booking share)",
+   "A": "phi00_m45",
+   "B": "phi00_m35",
+   "rn_interval": [
+    -549.1917557649431,
+    1156.5307519565686
+   ],
+   "rn_lb_point": 662.7716570786433,
+   "pct_of_B_lb": 0.8221247106680084,
+   "pct_interval": [
+    -0.6812363028612956,
+    1.4346004384404845
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    257.7311691097548,
+    1337.6360265787682
+   ],
+   "combined": [
+    -954.2322437338316,
+    1831.3951214566935
+   ],
+   "cvar_diff": 4.299999999999528,
+   "cvar_diff_boot": [
+    0.8999999998659469,
+    8.899999999999581
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.00018384150559585098,
+    0.0009513489993012527
+   ],
+   "booked_rate_diff_boot": null
+  },
+  {
+   "comparison": "phi20_m20 - phi20_m35 (chargers, same booking share)",
+   "A": "phi20_m20",
+   "B": "phi20_m35",
+   "rn_interval": [
+    -815.5425572582317,
+    1210.0582150917471
+   ],
+   "rn_lb_point": 541.0600531899545,
+   "pct_of_B_lb": 0.6420487288197468,
+   "pct_interval": [
+    -0.9677632992843075,
+    1.435915171000047
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    263.68732946855346,
+    785.7516704473107
+   ],
+   "combined": [
+    -1092.9152809796328,
+    1454.7498323491034
+   ],
+   "cvar_diff": 12.199999999966423,
+   "cvar_diff_boot": [
+    -0.3000000000391683,
+    29.00250000000015
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.0010394712946388649,
+    0.0016942736759885545
+   ],
+   "booked_rate_diff_boot": [
+    7.499999999999609e-05,
+    0.000549999999999995
+   ]
+  },
+  {
+   "comparison": "phi20_m25 - phi20_m35 (chargers, same booking share)",
+   "A": "phi20_m25",
+   "B": "phi20_m35",
+   "rn_interval": [
+    -645.7492841938365,
+    1276.4666044797632
+   ],
+   "rn_lb_point": 710.8533262543497,
+   "pct_of_B_lb": 0.8435338587797405,
+   "pct_interval": [
+    -0.7662781693243138,
+    1.5147186637697736
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    530.4774053052327,
+    906.5717423321778
+   ],
+   "combined": [
+    -826.1252051429535,
+    1472.1850205575913
+   ],
+   "cvar_diff": 0.8999999999996078,
+   "cvar_diff_boot": [
+    -4.099999999998744,
+    4.8999999999978465
+   ],
+   "ondemand_rate_diff_boot": [
+    0.001020934257184641,
+    0.002474976159263614
+   ],
+   "booked_rate_diff_boot": [
+    7.499999999999727e-05,
+    0.000524999999999996
+   ]
+  },
+  {
+   "comparison": "phi20_m45 - phi20_m35 (chargers, same booking share)",
+   "A": "phi20_m45",
+   "B": "phi20_m35",
+   "rn_interval": [
+    -689.9390399435215,
+    1260.0168096951238
+   ],
+   "rn_lb_point": 666.6635705046647,
+   "pct_of_B_lb": 0.7910961000898017,
+   "pct_interval": [
+    -0.8187159280142527,
+    1.4951985203613756
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    506.1298786721865,
+    848.58326143595
+   ],
+   "combined": [
+    -850.4727317759996,
+    1441.9365006264093
+   ],
+   "cvar_diff": 2.399999999949415,
+   "cvar_diff_boot": [
+    -3.9000000000531387,
+    7.099999999901092
+   ],
+   "ondemand_rate_diff_boot": [
+    0.0005733854909621061,
+    0.002097827647413263
+   ],
+   "booked_rate_diff_boot": [
+    7.499999999999619e-05,
+    0.0005249999999999999
+   ]
+  },
+  {
+   "comparison": "phi40_m20 - phi40_m35 (chargers, same booking share)",
+   "A": "phi40_m20",
+   "B": "phi40_m35",
+   "rn_interval": [
+    -1416.0875097354874,
+    745.3809548572754
+   ],
+   "rn_lb_point": -434.8561337379506,
+   "pct_of_B_lb": -0.4928545500734808,
+   "pct_interval": [
+    -1.6049564863581696,
+    0.8447952475263969
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    -682.2533363944534,
+    -213.59034135066102
+   ],
+   "combined": [
+    -1663.4847123919903,
+    966.646747244565
+   ],
+   "cvar_diff": 13.399999999927218,
+   "cvar_diff_boot": [
+    3.599999999927576,
+    28.49999999992864
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.004894817348902075,
+    -0.0015589858653899742
+   ],
+   "booked_rate_diff_boot": [
+    -0.00036250000000004226,
+    -8.750000000003297e-05
+   ]
+  },
+  {
+   "comparison": "phi40_m25 - phi40_m35 (chargers, same booking share)",
+   "A": "phi40_m25",
+   "B": "phi40_m35",
+   "rn_interval": [
+    -1186.2936303172173,
+    1029.8516538793338
+   ],
+   "rn_lb_point": -205.0622543196805,
+   "pct_of_B_lb": -0.23241218703996322,
+   "pct_interval": [
+    -1.344514123324652,
+    1.1672068855328483
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    -323.9500895954916,
+    -83.69033466193284
+   ],
+   "combined": [
+    -1305.1814655930284,
+    1151.2235735370814
+   ],
+   "cvar_diff": -0.30000000007279937,
+   "cvar_diff_boot": [
+    -4.300000000144799,
+    3.3999999999992245
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.0020398833905826055,
+    -0.00041764258434184626
+   ],
+   "booked_rate_diff_boot": [
+    -0.0003750000000002549,
+    -0.00010000000000000047
+   ]
+  },
+  {
+   "comparison": "phi40_m45 - phi40_m35 (chargers, same booking share)",
+   "A": "phi40_m45",
+   "B": "phi40_m35",
+   "rn_interval": [
+    -1068.6036712529167,
+    952.2478535892733
+   ],
+   "rn_lb_point": -87.37229525537987,
+   "pct_of_B_lb": -0.09902547055465276,
+   "pct_interval": [
+    -1.2111274068393416,
+    1.0792527712670983
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    -213.0480996315695,
+    33.84632884629757
+   ],
+   "combined": [
+    -1194.2794756291064,
+    1073.4664776909508
+   ],
+   "cvar_diff": 3.299999999927209,
+   "cvar_diff_boot": [
+    -1.4000000000003403,
+    9.299999999999969
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.0012372304347686648,
+    0.0004125773415393872
+   ],
+   "booked_rate_diff_boot": [
+    -0.00030000000000000084,
+    -4.216071936014022e-19
+   ]
+  },
+  {
+   "comparison": "phi60_m20 - phi60_m35 (chargers, same booking share)",
+   "A": "phi60_m20",
+   "B": "phi60_m35",
+   "rn_interval": [
+    -723.117952651417,
+    659.4502192921645
+   ],
+   "rn_lb_point": 203.6755848742323,
+   "pct_of_B_lb": 0.22390671565075365,
+   "pct_interval": [
+    -0.794945382905145,
+    0.7249535226721139
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    -57.54430719301198,
+    430.56502143806466
+   ],
+   "combined": [
+    -984.3378447186612,
+    886.3396558559969
+   ],
+   "cvar_diff": 11.699999999996088,
+   "cvar_diff_boot": [
+    -3.6000000000039645,
+    26.899999999999604
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.002720672250536123,
+    0.0015080359426518605
+   ],
+   "booked_rate_diff_boot": [
+    -0.00014166666666666673,
+    0.0001249999999998227
+   ]
+  },
+  {
+   "comparison": "phi60_m25 - phi60_m35 (chargers, same booking share)",
+   "A": "phi60_m25",
+   "B": "phi60_m35",
+   "rn_interval": [
+    -488.10639422154054,
+    977.5183861440455
+   ],
+   "rn_lb_point": 438.68714330410876,
+   "pct_of_B_lb": 0.4822620124846455,
+   "pct_interval": [
+    -0.5365900860712531,
+    1.0746154550870215
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    325.28844563473467,
+    552.3943198923971
+   ],
+   "combined": [
+    -601.5050918909146,
+    1091.2255627323339
+   ],
+   "cvar_diff": -3.5000000000003055,
+   "cvar_diff_boot": [
+    -7.599999999999874,
+    0.3000000000000124
+   ],
+   "ondemand_rate_diff_boot": [
+    0.0010240354773695835,
+    0.0027309409289846564
+   ],
+   "booked_rate_diff_boot": [
+    4.166666666613559e-05,
+    0.00016666666666666544
+   ]
+  },
+  {
+   "comparison": "phi60_m45 - phi60_m35 (chargers, same booking share)",
+   "A": "phi60_m45",
+   "B": "phi60_m35",
+   "rn_interval": [
+    -603.7104028370668,
+    866.884870367081
+   ],
+   "rn_lb_point": 323.0831346885825,
+   "pct_of_B_lb": 0.3551750378669104,
+   "pct_interval": [
+    -0.6636770606889882,
+    0.9529926932139566
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    227.70648622645967,
+    427.3133035866151
+   ],
+   "combined": [
+    -699.0870512991896,
+    971.1150392651136
+   ],
+   "cvar_diff": -4.0000000000015845,
+   "cvar_diff_boot": [
+    -9.099999999999818,
+    0.4000000000000813
+   ],
+   "ondemand_rate_diff_boot": [
+    0.0007427682751116633,
+    0.002579530340581731
+   ],
+   "booked_rate_diff_boot": [
+    -1.9043633336934785e-15,
+    0.00014166666666648927
+   ]
+  },
+  {
+   "comparison": "phi80_m20 - phi80_m35 (chargers, same booking share)",
+   "A": "phi80_m20",
+   "B": "phi80_m35",
+   "rn_interval": [
+    -820.7437270870578,
+    369.4361120978574
+   ],
+   "rn_lb_point": -35.54784852845478,
+   "pct_of_B_lb": -0.038475864664598895,
+   "pct_interval": [
+    -0.8883469991845612,
+    0.39986593956353367
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    -312.07149549856587,
+    188.56977979981644
+   ],
+   "combined": [
+    -1097.2673740571688,
+    593.5537404261286
+   ],
+   "cvar_diff": 8.499999999998565,
+   "cvar_diff_boot": [
+    -5.9000000000005075,
+    25.102499999997207
+   ],
+   "ondemand_rate_diff_boot": [
+    -0.004374252747795094,
+    0.0029697889837914633
+   ],
+   "booked_rate_diff_boot": [
+    -6.875000000027905e-05,
+    0.00026249999999990544
+   ]
+  },
+  {
+   "comparison": "phi80_m25 - phi80_m35 (chargers, same booking share)",
+   "A": "phi80_m25",
+   "B": "phi80_m35",
+   "rn_interval": [
+    -511.8770860412769,
+    666.4075018622389
+   ],
+   "rn_lb_point": 273.3187925173261,
+   "pct_of_B_lb": 0.2958315990001589,
+   "pct_interval": [
+    -0.5540395355198034,
+    0.7212983602256703
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    156.20444372240672,
+    394.0577546658574
+   ],
+   "combined": [
+    -628.9914348361963,
+    787.1464640107702
+   ],
+   "cvar_diff": -3.899999999989742,
+   "cvar_diff_boot": [
+    -6.49999999999054,
+    -0.8000000000003815
+   ],
+   "ondemand_rate_diff_boot": [
+    0.00035109113281442937,
+    0.003223311576366425
+   ],
+   "booked_rate_diff_boot": [
+    9.374999999999453e-05,
+    0.0002437499999999388
+   ]
+  }
+ ],
+ "feasibility": [
+  {
+   "phi": 0.0,
+   "m": 20,
+   "booked_total": 0,
+   "expected_ondemand": 1999.9999999999982,
+   "cut_ok": null,
+   "exact_ok": null,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {},
+   "note": "no booked demand (phi = 0): booked rate N/A"
+  },
+  {
+   "phi": 0.0,
+   "m": 25,
+   "booked_total": 0,
+   "expected_ondemand": 1999.9999999999982,
+   "cut_ok": null,
+   "exact_ok": null,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {},
+   "note": "no booked demand (phi = 0): booked rate N/A"
+  },
+  {
+   "phi": 0.0,
+   "m": 35,
+   "booked_total": 0,
+   "expected_ondemand": 1999.9999999999982,
+   "cut_ok": null,
+   "exact_ok": null,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {},
+   "note": "no booked demand (phi = 0): booked rate N/A"
+  },
+  {
+   "phi": 0.0,
+   "m": 45,
+   "booked_total": 0,
+   "expected_ondemand": 1999.9999999999982,
+   "cut_ok": null,
+   "exact_ok": null,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {},
+   "note": "no booked demand (phi = 0): booked rate N/A"
+  },
+  {
+   "phi": 0.2,
+   "m": 20,
+   "booked_total": 400,
+   "expected_ondemand": 1599.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 418
+   },
+   "note": null
+  },
+  {
+   "phi": 0.2,
+   "m": 25,
+   "booked_total": 400,
+   "expected_ondemand": 1599.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 418
+   },
+   "note": null
+  },
+  {
+   "phi": 0.2,
+   "m": 35,
+   "booked_total": 400,
+   "expected_ondemand": 1599.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 418
+   },
+   "note": null
+  },
+  {
+   "phi": 0.2,
+   "m": 45,
+   "booked_total": 400,
+   "expected_ondemand": 1599.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 418
+   },
+   "note": null
+  },
+  {
+   "phi": 0.4,
+   "m": 20,
+   "booked_total": 800,
+   "expected_ondemand": 1199.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 466
+   },
+   "note": null
+  },
+  {
+   "phi": 0.4,
+   "m": 25,
+   "booked_total": 800,
+   "expected_ondemand": 1199.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 466
+   },
+   "note": null
+  },
+  {
+   "phi": 0.4,
+   "m": 35,
+   "booked_total": 800,
+   "expected_ondemand": 1199.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 466
+   },
+   "note": null
+  },
+  {
+   "phi": 0.4,
+   "m": 45,
+   "booked_total": 800,
+   "expected_ondemand": 1199.9999999999984,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 466
+   },
+   "note": null
+  },
+  {
+   "phi": 0.6,
+   "m": 20,
+   "booked_total": 1200,
+   "expected_ondemand": 799.9999999999992,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 584
+   },
+   "note": null
+  },
+  {
+   "phi": 0.6,
+   "m": 25,
+   "booked_total": 1200,
+   "expected_ondemand": 799.9999999999992,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 584
+   },
+   "note": null
+  },
+  {
+   "phi": 0.6,
+   "m": 35,
+   "booked_total": 1200,
+   "expected_ondemand": 799.9999999999992,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 584
+   },
+   "note": null
+  },
+  {
+   "phi": 0.6,
+   "m": 45,
+   "booked_total": 1200,
+   "expected_ondemand": 799.9999999999992,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 584
+   },
+   "note": null
+  },
+  {
+   "phi": 0.8,
+   "m": 20,
+   "booked_total": 1600,
+   "expected_ondemand": 399.99999999999955,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 661
+   },
+   "note": null
+  },
+  {
+   "phi": 0.8,
+   "m": 25,
+   "booked_total": 1600,
+   "expected_ondemand": 399.99999999999955,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 661
+   },
+   "note": null
+  },
+  {
+   "phi": 0.8,
+   "m": 35,
+   "booked_total": 1600,
+   "expected_ondemand": 399.99999999999955,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 661
+   },
+   "note": null
+  },
+  {
+   "phi": 0.8,
+   "m": 45,
+   "booked_total": 1600,
+   "expected_ondemand": 399.99999999999955,
+   "cut_ok": true,
+   "exact_ok": true,
+   "structurally_feasible": true,
+   "cut_violations": 0,
+   "exact_detail": {
+    "reason": "Optimal",
+    "departures": 661
+   },
+   "note": null
+  }
+ ]
+}
