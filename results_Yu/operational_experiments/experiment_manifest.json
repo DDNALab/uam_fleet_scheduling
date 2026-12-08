@@ -1,0 +1,6278 @@
+{
+ "generated": "2026-12-07 23:48",
+ "solver": "HiGHS via highspy (no Gurobi); A2-LD frozen; no scenario reduction",
+ "streams": {
+  "training": "seed s (original generator) / CRN stream of seed s",
+  "screening": "2,000,000 + s (100 scenarios)",
+  "confirmation": "1,000,000 + s (500 scenarios)"
+ },
+ "coupling_classes": {
+  "identical": "same realized scenarios (paired comparisons)",
+  "crn": "same underlying random numbers, different parameter values",
+  "independent": "different scenario distributions (no paired comparison)"
+ },
+ "configs": {
+  "SCREEN": {
+   "risk": true,
+   "t_solve": 90.0,
+   "gap": 0.001,
+   "effort": 0.3,
+   "tail": 30,
+   "t_reopt": 300.0,
+   "reopt_count": 10,
+   "reopt_rounds": 0,
+   "references": {
+    "base": [
+     0.9,
+     22.0,
+     [
+      2.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "CONFIRM": {
+   "risk": true,
+   "t_solve": 150.0,
+   "gap": 0.001,
+   "effort": 0.3,
+   "tail": 100,
+   "t_reopt": 600.0,
+   "reopt_count": 40,
+   "reopt_rounds": 0,
+   "references": {
+    "base": [
+     0.9,
+     22.0,
+     [
+      2.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "WS": {
+   "risk": false,
+   "t_solve": 150.0,
+   "gap": 0.001,
+   "effort": 0.3
+  },
+  "training_recourse": {
+   "t_rec": 120.0,
+   "heuristic_effort": 0.3
+  }
+ },
+ "aliases": {
+  "E3_booking_charging/train/seed60/phi40_m35": "E6_dependence/train/seed60/U2_full",
+  "E3_booking_charging/eval/seed60_screen100_phi40_m35": "E6_dependence/eval/seed60_screen100_own_U2_full"
+ },
+ "reused_trainings": {
+  "E1_policy_benchmarks/train/seed60/TS-CVaR": "LD_final/seed60_S100",
+  "E1_policy_benchmarks/train/seed61/TS-CVaR": "LD_final/seed61_S100",
+  "E1_policy_benchmarks/train/seed62/TS-CVaR": "LD_final/seed62_S100"
+ },
+ "train": {
+  "E1_policy_benchmarks/train/seed60/TS-RN": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 85505.77166246522,
+   "ub": 89637.71379296533,
+   "rel_gap": 0.04832354647135376,
+   "certificate": "valid",
+   "location": "operational_experiments\\E1_policy_benchmarks\\train\\seed60\\TS-RN"
+  },
+  "E1_policy_benchmarks/train/seed60/BO": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": "bo",
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 36220.67692162787,
+   "ub": 39737.97991436156,
+   "rel_gap": 0.09710759962725765,
+   "certificate": "valid",
+   "location": "operational_experiments\\E1_policy_benchmarks\\train\\seed60\\BO"
+  },
+  "E1_policy_benchmarks/train/seed60/TS-CVaR": {
+   "seed": 60,
+   "overrides": {},
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83457.30964986364,
+   "ub": 85791.60488366654,
+   "rel_gap": 0.027969931496668043,
+   "certificate": null,
+   "location": "large_scenario_optimization\\LD_final\\seed60_S100"
+  },
+  "E1_policy_benchmarks/train/seed61/TS-RN": {
+   "seed": 61,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 85600.62213452185,
+   "ub": 91082.665993893,
+   "rel_gap": 0.06404210299728992,
+   "certificate": "valid",
+   "location": "operational_experiments\\E1_policy_benchmarks\\train\\seed61\\TS-RN"
+  },
+  "E1_policy_benchmarks/train/seed61/BO": {
+   "seed": 61,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": "bo",
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 36764.441845598776,
+   "ub": 39721.22944824689,
+   "rel_gap": 0.08042520038970989,
+   "certificate": "valid",
+   "location": "operational_experiments\\E1_policy_benchmarks\\train\\seed61\\BO"
+  },
+  "E1_policy_benchmarks/train/seed61/TS-CVaR": {
+   "seed": 61,
+   "overrides": {},
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 86614.50647305547,
+   "ub": 89151.64544335655,
+   "rel_gap": 0.029292309956073542,
+   "certificate": null,
+   "location": "large_scenario_optimization\\LD_final\\seed61_S100"
+  },
+  "E1_policy_benchmarks/train/seed62/TS-RN": {
+   "seed": 62,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 86656.29971665816,
+   "ub": 89604.66293707419,
+   "rel_gap": 0.03402364548285983,
+   "certificate": "valid",
+   "location": "operational_experiments\\E1_policy_benchmarks\\train\\seed62\\TS-RN"
+  },
+  "E1_policy_benchmarks/train/seed62/BO": {
+   "seed": 62,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": "bo",
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 36104.459506047984,
+   "ub": 39692.606757564055,
+   "rel_gap": 0.09938238379984633,
+   "certificate": "valid",
+   "location": "operational_experiments\\E1_policy_benchmarks\\train\\seed62\\BO"
+  },
+  "E1_policy_benchmarks/train/seed62/TS-CVaR": {
+   "seed": 62,
+   "overrides": {},
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83547.10436606743,
+   "ub": 86715.77043239473,
+   "rel_gap": 0.03792670123483349,
+   "certificate": null,
+   "location": "large_scenario_optimization\\LD_final\\seed62_S100"
+  },
+  "E2_risk_aversion/train/seed60/theta10": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight": 10.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 85337.52559036277,
+   "ub": 87926.97437386648,
+   "rel_gap": 0.030343612210337427,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\theta10"
+  },
+  "E2_risk_aversion/train/seed60/theta50": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight": 50.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 78282.67788020127,
+   "ub": 81079.40623538013,
+   "rel_gap": 0.03572601795072453,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\theta50"
+  },
+  "E2_risk_aversion/train/seed60/theta100": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight": 100.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 69804.77676594954,
+   "ub": 72371.93881790846,
+   "rel_gap": 0.03677630917102467,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\theta100"
+  },
+  "E2_risk_aversion/train/seed60/alpha080": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "alpha": 0.8
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 84536.14112515465,
+   "ub": 87178.1026045617,
+   "rel_gap": 0.03125244947596628,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\alpha080"
+  },
+  "E2_risk_aversion/train/seed60/alpha095": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "alpha": 0.95
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 81430.09555323806,
+   "ub": 84245.53169363525,
+   "rel_gap": 0.03457488439954593,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\alpha095"
+  },
+  "E2_risk_aversion/train/seed60/omega11": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight_booked": 1.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 82930.72689954506,
+   "ub": 85808.12421912508,
+   "rel_gap": 0.03469639574081444,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\omega11"
+  },
+  "E2_risk_aversion/train/seed60/omega41": {
+   "seed": 60,
+   "overrides": {
+    "cvar": {
+     "weight_booked": 4.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83162.39681355553,
+   "ub": 85812.54113987682,
+   "rel_gap": 0.0318670989276888,
+   "certificate": "valid",
+   "location": "operational_experiments\\E2_risk_aversion\\train\\seed60\\omega41"
+  },
+  "E4_preparation_ablation/train/seed60/no_fleet": {
+   "seed": 60,
+   "overrides": {
+    "max_initial_fleet": 0
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 79200.50458581877,
+   "ub": 82601.05828986462,
+   "rel_gap": 0.04293601059524997,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed60\\no_fleet"
+  },
+  "E4_preparation_ablation/train/seed60/min_departures": {
+   "seed": 60,
+   "overrides": {},
+   "transform": "min_departures",
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 77421.3609402663,
+   "ub": 82279.38515711535,
+   "rel_gap": 0.06274785353614763,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed60\\min_departures"
+  },
+  "E4_preparation_ablation/train/seed60/no_reservation": {
+   "seed": 60,
+   "overrides": {
+    "first_stage_restrictions": {
+     "reservation_zero": true
+    }
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 71548.73311150854,
+   "ub": 73858.86499893402,
+   "rel_gap": 0.032287530288274205,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed60\\no_reservation"
+  },
+  "E4_preparation_ablation/train/seed61/no_fleet": {
+   "seed": 61,
+   "overrides": {
+    "max_initial_fleet": 0
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 82897.69588954322,
+   "ub": 85632.71581782053,
+   "rel_gap": 0.03299271347567463,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed61\\no_fleet"
+  },
+  "E4_preparation_ablation/train/seed61/min_departures": {
+   "seed": 61,
+   "overrides": {},
+   "transform": "min_departures",
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 79528.56487533373,
+   "ub": 85440.9601431007,
+   "rel_gap": 0.07434303985033608,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed61\\min_departures"
+  },
+  "E4_preparation_ablation/train/seed61/no_reservation": {
+   "seed": 61,
+   "overrides": {
+    "first_stage_restrictions": {
+     "reservation_zero": true
+    }
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 73663.39008431045,
+   "ub": 77076.05921330421,
+   "rel_gap": 0.04632788587503011,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed61\\no_reservation"
+  },
+  "E4_preparation_ablation/train/seed62/no_fleet": {
+   "seed": 62,
+   "overrides": {
+    "max_initial_fleet": 0
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 79913.41830078751,
+   "ub": 82830.70458700987,
+   "rel_gap": 0.03650558752526304,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed62\\no_fleet"
+  },
+  "E4_preparation_ablation/train/seed62/min_departures": {
+   "seed": 62,
+   "overrides": {},
+   "transform": "min_departures",
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 75113.3204484883,
+   "ub": 83111.31169119483,
+   "rel_gap": 0.10647899992906641,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed62\\min_departures"
+  },
+  "E4_preparation_ablation/train/seed62/no_reservation": {
+   "seed": 62,
+   "overrides": {
+    "first_stage_restrictions": {
+     "reservation_zero": true
+    }
+   },
+   "transform": null,
+   "early_stop": false,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 71775.73141831762,
+   "ub": 74659.80886615644,
+   "rel_gap": 0.04018179112700459,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed62\\no_reservation"
+  },
+  "E4_preparation_ablation/train/seed60/no_fleet+no_reservation": {
+   "seed": 60,
+   "overrides": {
+    "max_initial_fleet": 0,
+    "first_stage_restrictions": {
+     "reservation_zero": true
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 66871.8762775031,
+   "ub": 69516.43682324317,
+   "rel_gap": 0.03954667781065004,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed60\\no_fleet+no_reservation"
+  },
+  "E4_preparation_ablation/train/seed60/min_departures+no_reservation": {
+   "seed": 60,
+   "overrides": {
+    "first_stage_restrictions": {
+     "reservation_zero": true
+    }
+   },
+   "transform": "min_departures",
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 66194.74141701666,
+   "ub": 70339.78677559929,
+   "rel_gap": 0.0626189523495452,
+   "certificate": "valid",
+   "location": "operational_experiments\\E4_preparation_ablation\\train\\seed60\\min_departures+no_reservation"
+  },
+  "E3_booking_charging/train/seed60/phi00_m20": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 20
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 72495.51410105657,
+   "ub": 75052.18114287444,
+   "rel_gap": 0.03526655508993221,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi00_m20"
+  },
+  "E3_booking_charging/train/seed60/phi00_m25": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 25
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 73441.56211549512,
+   "ub": 75666.76923243157,
+   "rel_gap": 0.03029901669897845,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi00_m25"
+  },
+  "E3_booking_charging/train/seed60/phi00_m35": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 35
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 73105.6407388136,
+   "ub": 75693.85106140713,
+   "rel_gap": 0.03540370204592685,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi00_m35"
+  },
+  "E3_booking_charging/train/seed60/phi00_m45": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 45
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 73252.42838528682,
+   "ub": 75651.57305839231,
+   "rel_gap": 0.032751742515438186,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi00_m45"
+  },
+  "E3_booking_charging/train/seed60/phi20_m20": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 20
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 78429.63820282689,
+   "ub": 80573.11489996222,
+   "rel_gap": 0.027329932232915487,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi20_m20"
+  },
+  "E3_booking_charging/train/seed60/phi20_m25": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 25
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 78917.42926642268,
+   "ub": 81161.3036646963,
+   "rel_gap": 0.028433191743972963,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi20_m25"
+  },
+  "E3_booking_charging/train/seed60/phi20_m35": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 35
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 78561.96632958607,
+   "ub": 81147.02410720722,
+   "rel_gap": 0.03290469801603778,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi20_m35"
+  },
+  "E3_booking_charging/train/seed60/phi20_m45": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 45
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 78912.80156115761,
+   "ub": 81147.35970184261,
+   "rel_gap": 0.02831680153888857,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi20_m45"
+  },
+  "E3_booking_charging/train/seed60/phi40_m20": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.4,
+    "charging_facilities": 20
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83792.9961265849,
+   "ub": 86308.91758572716,
+   "rel_gap": 0.030025438586078212,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi40_m20"
+  },
+  "E3_booking_charging/train/seed60/phi40_m25": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.4,
+    "charging_facilities": 25
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 84253.89468522924,
+   "ub": 86755.92738070645,
+   "rel_gap": 0.029696344659493112,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi40_m25"
+  },
+  "E3_booking_charging/train/seed60/phi40_m45": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.4,
+    "charging_facilities": 45
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 84364.58874490895,
+   "ub": 86853.46091971887,
+   "rel_gap": 0.029501384548148026,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi40_m45"
+  },
+  "E3_booking_charging/train/seed60/phi60_m20": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 20
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 88809.71009159769,
+   "ub": 92750.47830728312,
+   "rel_gap": 0.044373168335094755,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi60_m20"
+  },
+  "E3_booking_charging/train/seed60/phi60_m25": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 25
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 89341.97899302919,
+   "ub": 93148.16061321576,
+   "rel_gap": 0.042602387624338905,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi60_m25"
+  },
+  "E3_booking_charging/train/seed60/phi60_m35": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 35
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 89185.5955916152,
+   "ub": 93305.22905232718,
+   "rel_gap": 0.04619169085976578,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi60_m35"
+  },
+  "E3_booking_charging/train/seed60/phi60_m45": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 45
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 89394.98906343256,
+   "ub": 93297.1534269653,
+   "rel_gap": 0.04365081761757212,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi60_m45"
+  },
+  "E3_booking_charging/train/seed60/phi80_m20": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 20
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 91272.79107837738,
+   "ub": 94984.74958918794,
+   "rel_gap": 0.04066883971613222,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi80_m20"
+  },
+  "E3_booking_charging/train/seed60/phi80_m25": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 25
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 92100.02887964428,
+   "ub": 95639.33414946725,
+   "rel_gap": 0.03842892681877564,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi80_m25"
+  },
+  "E3_booking_charging/train/seed60/phi80_m35": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 35
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 92186.62120064163,
+   "ub": 95865.14854439785,
+   "rel_gap": 0.039903049876944735,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi80_m35"
+  },
+  "E3_booking_charging/train/seed60/phi80_m45": {
+   "seed": 60,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 45
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 92271.12768099291,
+   "ub": 95864.10215756466,
+   "rel_gap": 0.038939314679166656,
+   "certificate": "valid",
+   "location": "operational_experiments\\E3_booking_charging\\train\\seed60\\phi80_m45"
+  },
+  "E5_aircraft_readiness/train/seed60/ratio025": {
+   "seed": 60,
+   "overrides": {
+    "aircraft_passenger_ratio": 0.25
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 79898.87801413068,
+   "ub": 82968.32475020645,
+   "rel_gap": 0.03841664379233106,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\ratio025"
+  },
+  "E5_aircraft_readiness/train/seed60/ratio035": {
+   "seed": 60,
+   "overrides": {
+    "aircraft_passenger_ratio": 0.35
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 85982.84988251768,
+   "ub": 88800.95810437099,
+   "rel_gap": 0.03277523629076988,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\ratio035"
+  },
+  "E5_aircraft_readiness/train/seed60/fleetcap20": {
+   "seed": 60,
+   "overrides": {
+    "max_initial_fleet": 20
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 82906.00844081942,
+   "ub": 85491.90604683156,
+   "rel_gap": 0.031190714094721125,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\fleetcap20"
+  },
+  "E5_aircraft_readiness/train/seed60/fleetcap60": {
+   "seed": 60,
+   "overrides": {
+    "max_initial_fleet": 60
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 63250.67985965376,
+   "ub": 85982.10508646081,
+   "rel_gap": 0.3593862592029929,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\fleetcap60"
+  },
+  "E5_aircraft_readiness/train/seed60/fleetcost20": {
+   "seed": 60,
+   "overrides": {
+    "initial_aircraft_cost": 20.0
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83873.13824992719,
+   "ub": 86644.18834704277,
+   "rel_gap": 0.03303858845555944,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\fleetcost20"
+  },
+  "E5_aircraft_readiness/train/seed60/fleetcost80": {
+   "seed": 60,
+   "overrides": {
+    "initial_aircraft_cost": 80.0
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 77654.1328392762,
+   "ub": 84793.8400924915,
+   "rel_gap": 0.0919423988417029,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\fleetcost80"
+  },
+  "E5_aircraft_readiness/train/seed60/fleetcost160": {
+   "seed": 60,
+   "overrides": {
+    "initial_aircraft_cost": 160.0
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 80577.92290898203,
+   "ub": 83517.98493198487,
+   "rel_gap": 0.036487190496630614,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\fleetcost160"
+  },
+  "E5_aircraft_readiness/train/seed60/power90": {
+   "seed": 60,
+   "overrides": {},
+   "transform": [
+    "power",
+    90.0
+   ],
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 78391.7688773519,
+   "ub": 81745.87509360859,
+   "rel_gap": 0.0427864591434894,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\power90"
+  },
+  "E5_aircraft_readiness/train/seed60/power180": {
+   "seed": 60,
+   "overrides": {},
+   "transform": [
+    "power",
+    180.0
+   ],
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 87833.1066042782,
+   "ub": 92100.75799473222,
+   "rel_gap": 0.048588186794774585,
+   "certificate": "valid",
+   "location": "operational_experiments\\E5_aircraft_readiness\\train\\seed60\\power180"
+  },
+  "E6_dependence/train/seed60/U0r_independent_raw": {
+   "seed": 60,
+   "overrides": {
+    "correlation": {
+     "demand_beta": 0.0,
+     "arrival_beta": 0.0
+    },
+    "soc": {
+     "stress_coefficient": 0.0,
+     "factor_coefficient": 0.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 97056.63315144904,
+   "ub": 100706.60291715749,
+   "rel_gap": 0.0376065977892821,
+   "certificate": "valid",
+   "location": "operational_experiments\\E6_dependence\\train\\seed60\\U0r_independent_raw"
+  },
+  "E6_dependence/train/seed60/U0m_independent_marginal": {
+   "seed": 60,
+   "overrides": {},
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": {
+    "arrival_factor": "independent",
+    "soc_driver": "shadow"
+   },
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 82489.51731588786,
+   "ub": 84843.75350117456,
+   "rel_gap": 0.028539822536132922,
+   "certificate": "valid",
+   "location": "operational_experiments\\E6_dependence\\train\\seed60\\U0m_independent_marginal"
+  },
+  "E6_dependence/train/seed60/U1_arrival_demand_only": {
+   "seed": 60,
+   "overrides": {},
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": {
+    "arrival_factor": "common",
+    "soc_driver": "shadow"
+   },
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83440.327980419,
+   "ub": 87058.21683769095,
+   "rel_gap": 0.04335899612140752,
+   "certificate": "valid",
+   "location": "operational_experiments\\E6_dependence\\train\\seed60\\U1_arrival_demand_only"
+  },
+  "E6_dependence/train/seed60/U2_full": {
+   "seed": 60,
+   "overrides": {},
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 84478.57997504357,
+   "ub": 86866.16572048132,
+   "rel_gap": 0.02826261693962054,
+   "certificate": "valid",
+   "location": "operational_experiments\\E6_dependence\\train\\seed60\\U2_full"
+  },
+  "E6_dependence/train/seed60/U3_stronger": {
+   "seed": 60,
+   "overrides": {
+    "correlation": {
+     "demand_beta": 0.5,
+     "arrival_beta": 0.5
+    },
+    "soc": {
+     "stress_coefficient": 12.0,
+     "factor_coefficient": 4.5
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "crn",
+   "dependence": null,
+   "n": 100,
+   "coupling": "crn",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 72991.27291688544,
+   "ub": 75888.07265377234,
+   "rel_gap": 0.03968693271297595,
+   "certificate": "valid",
+   "location": "operational_experiments\\E6_dependence\\train\\seed60\\U3_stronger"
+  },
+  "E7_economic_robustness/train/seed60/low_TS-RN": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 10.0,
+     "commitment": 10.0,
+     "added_departure": 20.0,
+     "cancelled_departure": 20.0,
+     "emergency_capacity": 20.0
+    },
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 100605.13111069034,
+   "ub": 104348.47066844598,
+   "rel_gap": 0.03720823695997219,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\low_TS-RN"
+  },
+  "E7_economic_robustness/train/seed60/low_TS-CVaR": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 10.0,
+     "commitment": 10.0,
+     "added_departure": 20.0,
+     "cancelled_departure": 20.0,
+     "emergency_capacity": 20.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 97037.13053096266,
+   "ub": 100743.9535334936,
+   "rel_gap": 0.03820004757197716,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\low_TS-CVaR"
+  },
+  "E7_economic_robustness/train/seed60/low_BO": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 10.0,
+     "commitment": 10.0,
+     "added_departure": 20.0,
+     "cancelled_departure": 20.0,
+     "emergency_capacity": 20.0
+    },
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": "bo",
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 42000.537713112746,
+   "ub": 43925.24729417911,
+   "rel_gap": 0.04582583190275358,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\low_BO"
+  },
+  "E7_economic_robustness/train/seed60/high_TS-RN": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 50.0,
+     "commitment": 50.0,
+     "added_departure": 100.0,
+     "cancelled_departure": 100.0,
+     "emergency_capacity": 100.0
+    },
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 48470.478194801595,
+   "ub": 51688.859509902046,
+   "rel_gap": 0.0663987943788353,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\high_TS-RN"
+  },
+  "E7_economic_robustness/train/seed60/high_TS-CVaR": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 50.0,
+     "commitment": 50.0,
+     "added_departure": 100.0,
+     "cancelled_departure": 100.0,
+     "emergency_capacity": 100.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 43733.243191905756,
+   "ub": 47749.84562333422,
+   "rel_gap": 0.09184323270522657,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\high_TS-CVaR"
+  },
+  "E7_economic_robustness/train/seed60/high_BO": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 50.0,
+     "commitment": 50.0,
+     "added_departure": 100.0,
+     "cancelled_departure": 100.0,
+     "emergency_capacity": 100.0
+    },
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "transform": "bo",
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 20025.534485646476,
+   "ub": 27731.230960592835,
+   "rel_gap": 0.3847935484802916,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\high_BO"
+  },
+  "E7_economic_robustness/train/seed60/premium_emergency_x1.5": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "emergency_capacity": 30.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 83760.75002382963,
+   "ub": 86062.38535544285,
+   "rel_gap": 0.027478685792073358,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\premium_emergency_x1.5"
+  },
+  "E7_economic_robustness/train/seed60/premium_emergency_x4": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "emergency_capacity": 80.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 82762.18217359086,
+   "ub": 85389.99501156426,
+   "rel_gap": 0.03175137205132713,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\premium_emergency_x4"
+  },
+  "E7_economic_robustness/train/seed60/premium_adjust_x1.5": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "added_departure": 30.0,
+     "cancelled_departure": 30.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 67287.93193515769,
+   "ub": 86695.11434085519,
+   "rel_gap": 0.2884199565592136,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\premium_adjust_x1.5"
+  },
+  "E7_economic_robustness/train/seed60/premium_adjust_x4": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "added_departure": 80.0,
+     "cancelled_departure": 80.0
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "identical",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "done",
+   "lb": 79795.03914011308,
+   "ub": 83124.22902169614,
+   "rel_gap": 0.04172176513050266,
+   "certificate": "valid",
+   "location": "operational_experiments\\E7_economic_robustness\\train\\seed60\\premium_adjust_x4"
+  },
+  "E8_temporal_resolution/train/seed60/res10": {
+   "seed": 60,
+   "overrides": {
+    "horizon": {
+     "bin_size": 10
+    },
+    "max_departures_by_period": [
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11
+    ],
+    "costs": {
+     "charging_reservation": 13.333333333333334,
+     "commitment": 20.0,
+     "added_departure": 40.0,
+     "cancelled_departure": 40.0,
+     "emergency_capacity": 26.666666666666668
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "independent",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "not run"
+  },
+  "E8_temporal_resolution/train/seed60/res05": {
+   "seed": 60,
+   "overrides": {
+    "horizon": {
+     "bin_size": 5
+    },
+    "max_departures_by_period": [
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5
+    ],
+    "costs": {
+     "charging_reservation": 6.666666666666667,
+     "commitment": 20.0,
+     "added_departure": 40.0,
+     "cancelled_departure": 40.0,
+     "emergency_capacity": 13.333333333333334
+    }
+   },
+   "transform": null,
+   "early_stop": true,
+   "generator": "original",
+   "dependence": null,
+   "n": 100,
+   "coupling": "independent",
+   "cfg": {
+    "t_rec": 120.0,
+    "heuristic_effort": 0.3
+   },
+   "status": "not run"
+  },
+  "E3_booking_charging/train/seed60/phi40_m35": {
+   "alias_of": "E6_dependence/train/seed60/U2_full"
+  }
+ },
+ "ev": {
+  "E1_policy_benchmarks/train/seed60/EV": {
+   "seed": 60,
+   "overrides": {},
+   "status": "done"
+  },
+  "E1_policy_benchmarks/train/seed61/EV": {
+   "seed": 61,
+   "overrides": {},
+   "status": "done"
+  },
+  "E1_policy_benchmarks/train/seed62/EV": {
+   "seed": 62,
+   "overrides": {},
+   "status": "done"
+  },
+  "E7_economic_robustness/train/seed60/low_EV": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 10.0,
+     "commitment": 10.0,
+     "added_departure": 20.0,
+     "cancelled_departure": 20.0,
+     "emergency_capacity": 20.0
+    }
+   },
+   "status": "done"
+  },
+  "E7_economic_robustness/train/seed60/high_EV": {
+   "seed": 60,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 50.0,
+     "commitment": 50.0,
+     "added_departure": 100.0,
+     "cancelled_departure": 100.0,
+     "emergency_capacity": 100.0
+    }
+   },
+   "status": "done"
+  }
+ },
+ "eval": {
+  "E1_policy_benchmarks/eval/seed60_confirm500": {
+   "seed": 60,
+   "policies": {
+    "EV": "ev:E1_policy_benchmarks/train/seed60/EV",
+    "TS-RN": "train:E1_policy_benchmarks/train/seed60/TS-RN",
+    "BO": "train:E1_policy_benchmarks/train/seed60/BO",
+    "TS-CVaR": "train:E1_policy_benchmarks/train/seed60/TS-CVaR"
+   },
+   "n": 500,
+   "stream": 1000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+   "results": {
+    "EV": {
+     "status": "done",
+     "rn": [
+      85739.27346722937,
+      86281.64318303764
+     ],
+     "ra": [
+      82454.76217173577,
+      83034.04642528582
+     ],
+     "time_limited_share": 0.9
+    },
+    "TS-RN": {
+     "status": "done",
+     "rn": [
+      87573.7589415245,
+      88329.8565553808
+     ],
+     "ra": [
+      84290.35355618688,
+      85080.96125899105
+     ],
+     "time_limited_share": 0.9457142857142857
+    },
+    "BO": {
+     "status": "done",
+     "rn": [
+      71380.47184495826,
+      74341.8808656682
+     ],
+     "ra": [
+      67199.32407380138,
+      70374.33137251408
+     ],
+     "time_limited_share": 1.0
+    },
+    "TS-CVaR": {
+     "status": "done",
+     "rn": [
+      87612.4367127591,
+      88421.91047603302
+     ],
+     "ra": [
+      84337.13944062652,
+      85174.72456604769
+     ],
+     "time_limited_share": 0.9485714285714286
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed60_ws500": {
+   "seed": 60,
+   "policies": {
+    "WS": "ws"
+   },
+   "n": 500,
+   "stream": 1000060,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "ws",
+   "workers": 20,
+   "cfg": {
+    "risk": false,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3
+   },
+   "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+   "results": {
+    "WS": {
+     "status": "done",
+     "rn": [
+      90230.49443969653,
+      93128.71593428185
+     ],
+     "ra": null,
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed60_screen100": {
+   "seed": 60,
+   "policies": {
+    "EV": "ev:E1_policy_benchmarks/train/seed60/EV",
+    "TS-RN": "train:E1_policy_benchmarks/train/seed60/TS-RN",
+    "BO": "train:E1_policy_benchmarks/train/seed60/BO",
+    "TS-CVaR": "train:E1_policy_benchmarks/train/seed60/TS-CVaR"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "EV": {
+     "status": "done",
+     "rn": [
+      84129.03579894519,
+      84847.42700001685
+     ],
+     "ra": [
+      79726.64602118537,
+      80500.68458091009
+     ],
+     "time_limited_share": 0.925
+    },
+    "TS-RN": {
+     "status": "done",
+     "rn": [
+      86116.94568785466,
+      87089.45655492281
+     ],
+     "ra": [
+      81764.8758333449,
+      82736.83390140806
+     ],
+     "time_limited_share": 0.95625
+    },
+    "BO": {
+     "status": "done",
+     "rn": [
+      69572.67294432894,
+      73052.09597334349
+     ],
+     "ra": [
+      64681.40288959478,
+      68382.15450178269
+     ],
+     "time_limited_share": 1.0
+    },
+    "TS-CVaR": {
+     "status": "done",
+     "rn": [
+      85955.26713587974,
+      87196.27495313846
+     ],
+     "ra": [
+      81513.72546122386,
+      82845.82905561724
+     ],
+     "time_limited_share": 0.9625
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed61_confirm500": {
+   "seed": 61,
+   "policies": {
+    "EV": "ev:E1_policy_benchmarks/train/seed61/EV",
+    "TS-RN": "train:E1_policy_benchmarks/train/seed61/TS-RN",
+    "BO": "train:E1_policy_benchmarks/train/seed61/BO",
+    "TS-CVaR": "train:E1_policy_benchmarks/train/seed61/TS-CVaR"
+   },
+   "n": 500,
+   "stream": 1000061,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": null,
+   "results": {
+    "EV": {
+     "status": "not run"
+    },
+    "TS-RN": {
+     "status": "not run"
+    },
+    "BO": {
+     "status": "not run"
+    },
+    "TS-CVaR": {
+     "status": "not run"
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed61_ws500": {
+   "seed": 61,
+   "policies": {
+    "WS": "ws"
+   },
+   "n": 500,
+   "stream": 1000061,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "ws",
+   "workers": 20,
+   "cfg": {
+    "risk": false,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3
+   },
+   "fingerprint": null,
+   "results": {
+    "WS": {
+     "status": "not run"
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed61_screen100": {
+   "seed": 61,
+   "policies": {
+    "EV": "ev:E1_policy_benchmarks/train/seed61/EV",
+    "TS-RN": "train:E1_policy_benchmarks/train/seed61/TS-RN",
+    "BO": "train:E1_policy_benchmarks/train/seed61/BO",
+    "TS-CVaR": "train:E1_policy_benchmarks/train/seed61/TS-CVaR"
+   },
+   "n": 100,
+   "stream": 2000061,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4422307ccd620ee495a4f49ddb9d65af0d6f935cc0019ff34a825aef9df6188b",
+   "results": {
+    "EV": {
+     "status": "done",
+     "rn": [
+      86492.70944827612,
+      87206.79813786497
+     ],
+     "ra": [
+      84365.99086614032,
+      85117.46018116266
+     ],
+     "time_limited_share": 0.94375
+    },
+    "TS-RN": {
+     "status": "done",
+     "rn": [
+      87902.6895315096,
+      89000.02370169053
+     ],
+     "ra": [
+      85699.26595420428,
+      86906.03024153432
+     ],
+     "time_limited_share": 0.95625
+    },
+    "BO": {
+     "status": "done",
+     "rn": [
+      72300.60460942386,
+      75715.79519390108
+     ],
+     "ra": [
+      69509.07413191716,
+      73205.16226880108
+     ],
+     "time_limited_share": 1.0
+    },
+    "TS-CVaR": {
+     "status": "done",
+     "rn": [
+      87892.83089252905,
+      89038.4943746789
+     ],
+     "ra": [
+      85633.30112177784,
+      86941.72795879279
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed62_confirm500": {
+   "seed": 62,
+   "policies": {
+    "EV": "ev:E1_policy_benchmarks/train/seed62/EV",
+    "TS-RN": "train:E1_policy_benchmarks/train/seed62/TS-RN",
+    "BO": "train:E1_policy_benchmarks/train/seed62/BO",
+    "TS-CVaR": "train:E1_policy_benchmarks/train/seed62/TS-CVaR"
+   },
+   "n": 500,
+   "stream": 1000062,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": null,
+   "results": {
+    "EV": {
+     "status": "not run"
+    },
+    "TS-RN": {
+     "status": "not run"
+    },
+    "BO": {
+     "status": "not run"
+    },
+    "TS-CVaR": {
+     "status": "not run"
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed62_ws500": {
+   "seed": 62,
+   "policies": {
+    "WS": "ws"
+   },
+   "n": 500,
+   "stream": 1000062,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "ws",
+   "workers": 20,
+   "cfg": {
+    "risk": false,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3
+   },
+   "fingerprint": null,
+   "results": {
+    "WS": {
+     "status": "not run"
+    }
+   }
+  },
+  "E1_policy_benchmarks/eval/seed62_screen100": {
+   "seed": 62,
+   "policies": {
+    "EV": "ev:E1_policy_benchmarks/train/seed62/EV",
+    "TS-RN": "train:E1_policy_benchmarks/train/seed62/TS-RN",
+    "BO": "train:E1_policy_benchmarks/train/seed62/BO",
+    "TS-CVaR": "train:E1_policy_benchmarks/train/seed62/TS-CVaR"
+   },
+   "n": 100,
+   "stream": 2000062,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "a93880f3343ebf27a409e972175307b7ff52c95e806d00d5ccbd36914eca7096",
+   "results": {
+    "EV": {
+     "status": "done",
+     "rn": [
+      84761.75984643605,
+      85475.45704675639
+     ],
+     "ra": [
+      80544.84582840157,
+      81257.31286811492
+     ],
+     "time_limited_share": 0.89375
+    },
+    "TS-RN": {
+     "status": "done",
+     "rn": [
+      86246.53661723385,
+      87307.50690907499
+     ],
+     "ra": [
+      81988.27572219932,
+      83098.06030785776
+     ],
+     "time_limited_share": 0.9875
+    },
+    "BO": {
+     "status": "done",
+     "rn": [
+      70113.70875542243,
+      73911.69225965798
+     ],
+     "ra": [
+      65233.85300850894,
+      69371.0661581786
+     ],
+     "time_limited_share": 1.0
+    },
+    "TS-CVaR": {
+     "status": "done",
+     "rn": [
+      85599.53516846886,
+      87440.08036888242
+     ],
+     "ra": [
+      80684.14433493554,
+      83230.55339969929
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_theta10": {
+   "seed": 60,
+   "policies": {
+    "theta10": "train:E2_risk_aversion/train/seed60/theta10"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "weight": 10.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "theta10": {
+     "status": "done",
+     "rn": [
+      85924.47284667152,
+      86981.41595292056
+     ],
+     "ra": [
+      83925.72740570368,
+      85005.51153530988
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_theta50": {
+   "seed": 60,
+   "policies": {
+    "theta50": "train:E2_risk_aversion/train/seed60/theta50"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "weight": 50.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "theta50": {
+     "status": "done",
+     "rn": [
+      86211.57259464807,
+      87327.1293429178
+     ],
+     "ra": [
+      76242.88731085496,
+      77478.72620126062
+     ],
+     "time_limited_share": 0.975
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_theta100": {
+   "seed": 60,
+   "policies": {
+    "theta100": "train:E2_risk_aversion/train/seed60/theta100"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "weight": 100.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "theta100": {
+     "status": "done",
+     "rn": [
+      86001.17251741314,
+      87134.76570944708
+     ],
+     "ra": [
+      66097.12176946788,
+      67452.96673564118
+     ],
+     "time_limited_share": 0.95625
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_alpha080": {
+   "seed": 60,
+   "policies": {
+    "alpha080": "train:E2_risk_aversion/train/seed60/alpha080"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "alpha": 0.8
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "alpha080": {
+     "status": "done",
+     "rn": [
+      86007.46959829832,
+      87131.24647765224
+     ],
+     "ra": [
+      82960.87532813783,
+      84151.9532411094
+     ],
+     "time_limited_share": 0.975
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_alpha095": {
+   "seed": 60,
+   "policies": {
+    "alpha095": "train:E2_risk_aversion/train/seed60/alpha095"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "alpha": 0.95
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "alpha095": {
+     "status": "done",
+     "rn": [
+      86149.29446142499,
+      87215.04790454725
+     ],
+     "ra": [
+      79951.26619152864,
+      81140.96310562821
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_omega11": {
+   "seed": 60,
+   "policies": {
+    "omega11": "train:E2_risk_aversion/train/seed60/omega11"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "weight_booked": 1.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "omega11": {
+     "status": "done",
+     "rn": [
+      86042.12897012944,
+      87146.94598980078
+     ],
+     "ra": [
+      81649.35027863452,
+      82799.29068599077
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_omega41": {
+   "seed": 60,
+   "policies": {
+    "omega41": "train:E2_risk_aversion/train/seed60/omega41"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "weight_booked": 4.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 2,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "omega41": {
+     "status": "done",
+     "rn": [
+      86201.12800473653,
+      86986.5632949849
+     ],
+     "ra": [
+      81836.47298065873,
+      82632.37124957859
+     ],
+     "time_limited_share": 0.9888888888888889
+    }
+   }
+  },
+  "E2_risk_aversion/eval/seed60_screen100_theta0": {
+   "seed": 60,
+   "policies": {
+    "theta0": "train:E1_policy_benchmarks/train/seed60/TS-RN"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "cvar": {
+     "weight": 0.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "theta0": {
+     "status": "done",
+     "rn": [
+      84390.22443081813,
+      87080.77592420591
+     ],
+     "ra": null,
+     "time_limited_share": 0.96875
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed60_screen100": {
+   "seed": 60,
+   "policies": {
+    "no_fleet": "train:E4_preparation_ablation/train/seed60/no_fleet",
+    "min_departures": "train:E4_preparation_ablation/train/seed60/min_departures",
+    "no_reservation": "train:E4_preparation_ablation/train/seed60/no_reservation",
+    "full": "train:E1_policy_benchmarks/train/seed60/TS-CVaR"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "no_fleet": {
+     "status": "done",
+     "rn": [
+      82910.38669010047,
+      84256.89006709865
+     ],
+     "ra": [
+      78145.99563074399,
+      79576.24819897288
+     ],
+     "time_limited_share": 0.99375
+    },
+    "min_departures": {
+     "status": "done",
+     "rn": [
+      80083.97004620689,
+      84648.72714709598
+     ],
+     "ra": [
+      74936.07467810149,
+      80303.5580985684
+     ],
+     "time_limited_share": 1.0
+    },
+    "no_reservation": {
+     "status": "done",
+     "rn": [
+      74516.7913293945,
+      75466.12268333383
+     ],
+     "ra": [
+      70143.49936511008,
+      71121.25575973402
+     ],
+     "time_limited_share": 0.975
+    },
+    "full": {
+     "status": "done",
+     "rn": [
+      86079.9425833194,
+      87195.9136305581
+     ],
+     "ra": [
+      81696.12080250331,
+      82846.3615381639
+     ],
+     "time_limited_share": 0.9625
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed60_confirm500": {
+   "seed": 60,
+   "policies": {
+    "no_fleet": "train:E4_preparation_ablation/train/seed60/no_fleet",
+    "min_departures": "train:E4_preparation_ablation/train/seed60/min_departures",
+    "no_reservation": "train:E4_preparation_ablation/train/seed60/no_reservation"
+   },
+   "n": 500,
+   "stream": 1000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "df1adc5c176db7fe4e3236ed54e6612c2c59fb56b55102e219d4edc43d0e71f3",
+   "results": {
+    "no_fleet": {
+     "status": "done",
+     "rn": [
+      84854.26413868301,
+      85874.29627842766
+     ],
+     "ra": [
+      80841.42938408228,
+      81897.49545851792
+     ],
+     "time_limited_share": 0.9728571428571429
+    },
+    "min_departures": {
+     "status": "done",
+     "rn": [
+      82440.32714797897,
+      85804.14887061274
+     ],
+     "ra": [
+      78976.09680844644,
+      82565.10002928125
+     ],
+     "time_limited_share": 1.0
+    },
+    "no_reservation": {
+     "status": "done",
+     "rn": [
+      75840.77034744991,
+      76589.53200438734
+     ],
+     "ra": [
+      72571.9929212634,
+      73348.9134944495
+     ],
+     "time_limited_share": 0.9514285714285714
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed61_screen100": {
+   "seed": 61,
+   "policies": {
+    "no_fleet": "train:E4_preparation_ablation/train/seed61/no_fleet",
+    "min_departures": "train:E4_preparation_ablation/train/seed61/min_departures",
+    "no_reservation": "train:E4_preparation_ablation/train/seed61/no_reservation",
+    "full": "train:E1_policy_benchmarks/train/seed61/TS-CVaR"
+   },
+   "n": 100,
+   "stream": 2000061,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4422307ccd620ee495a4f49ddb9d65af0d6f935cc0019ff34a825aef9df6188b",
+   "results": {
+    "no_fleet": {
+     "status": "done",
+     "rn": [
+      85782.64236589693,
+      87018.2479888139
+     ],
+     "ra": [
+      83204.99858951711,
+      84507.82072245573
+     ],
+     "time_limited_share": 0.99375
+    },
+    "min_departures": {
+     "status": "done",
+     "rn": [
+      82885.05864508772,
+      86490.28787916695
+     ],
+     "ra": [
+      80494.09440113419,
+      84394.16663321287
+     ],
+     "time_limited_share": 1.0
+    },
+    "no_reservation": {
+     "status": "done",
+     "rn": [
+      76251.57390484147,
+      77145.61941651195
+     ],
+     "ra": [
+      74122.2551505929,
+      75050.3702758611
+     ],
+     "time_limited_share": 0.9875
+    },
+    "full": {
+     "status": "done",
+     "rn": [
+      87574.19989405909,
+      89038.93226369568
+     ],
+     "ra": [
+      85012.50617574275,
+      86942.17626618054
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed61_confirm500": {
+   "seed": 61,
+   "policies": {
+    "no_fleet": "train:E4_preparation_ablation/train/seed61/no_fleet",
+    "min_departures": "train:E4_preparation_ablation/train/seed61/min_departures",
+    "no_reservation": "train:E4_preparation_ablation/train/seed61/no_reservation"
+   },
+   "n": 500,
+   "stream": 1000061,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": null,
+   "results": {
+    "no_fleet": {
+     "status": "not run"
+    },
+    "min_departures": {
+     "status": "not run"
+    },
+    "no_reservation": {
+     "status": "not run"
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed62_screen100": {
+   "seed": 62,
+   "policies": {
+    "no_fleet": "train:E4_preparation_ablation/train/seed62/no_fleet",
+    "min_departures": "train:E4_preparation_ablation/train/seed62/min_departures",
+    "no_reservation": "train:E4_preparation_ablation/train/seed62/no_reservation",
+    "full": "train:E1_policy_benchmarks/train/seed62/TS-CVaR"
+   },
+   "n": 100,
+   "stream": 2000062,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "a93880f3343ebf27a409e972175307b7ff52c95e806d00d5ccbd36914eca7096",
+   "results": {
+    "no_fleet": {
+     "status": "done",
+     "rn": [
+      83714.19925736223,
+      85015.90441894672
+     ],
+     "ra": [
+      79100.66132458515,
+      80425.12189555989
+     ],
+     "time_limited_share": 0.98125
+    },
+    "min_departures": {
+     "status": "done",
+     "rn": [
+      80208.49494489086,
+      84877.88781010738
+     ],
+     "ra": [
+      74751.83412448535,
+      80664.188416938
+     ],
+     "time_limited_share": 1.0
+    },
+    "no_reservation": {
+     "status": "done",
+     "rn": [
+      74562.90091602886,
+      75563.23585485954
+     ],
+     "ra": [
+      70343.65356354641,
+      71350.97650079032
+     ],
+     "time_limited_share": 0.9875
+    },
+    "full": {
+     "status": "done",
+     "rn": [
+      86225.6789984238,
+      87441.14529966703
+     ],
+     "ra": [
+      81977.5207589624,
+      83231.62760357452
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed62_confirm500": {
+   "seed": 62,
+   "policies": {
+    "no_fleet": "train:E4_preparation_ablation/train/seed62/no_fleet",
+    "min_departures": "train:E4_preparation_ablation/train/seed62/min_departures",
+    "no_reservation": "train:E4_preparation_ablation/train/seed62/no_reservation"
+   },
+   "n": 500,
+   "stream": 1000062,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": null,
+   "results": {
+    "no_fleet": {
+     "status": "not run"
+    },
+    "min_departures": {
+     "status": "not run"
+    },
+    "no_reservation": {
+     "status": "not run"
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed60_screen100_no_fleet+no_reservation": {
+   "seed": 60,
+   "policies": {
+    "no_fleet+no_reservation": "train:E4_preparation_ablation/train/seed60/no_fleet+no_reservation"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "no_fleet+no_reservation": {
+     "status": "done",
+     "rn": [
+      70060.02788889912,
+      71397.9538271169
+     ],
+     "ra": [
+      65301.04921975303,
+      66725.11071817591
+     ],
+     "time_limited_share": 0.99375
+    }
+   }
+  },
+  "E4_preparation_ablation/eval/seed60_screen100_min_departures+no_reservation": {
+   "seed": 60,
+   "policies": {
+    "min_departures+no_reservation": "train:E4_preparation_ablation/train/seed60/min_departures+no_reservation"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "min_departures+no_reservation": {
+     "status": "done",
+     "rn": [
+      69609.65701143649,
+      72873.02297948854
+     ],
+     "ra": [
+      65079.784847144045,
+      68531.18827090244
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi00_m20": {
+   "seed": 60,
+   "policies": {
+    "phi00_m20": "train:E3_booking_charging/train/seed60/phi00_m20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 20
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "results": {
+    "phi00_m20": {
+     "status": "done",
+     "rn": [
+      80699.75657512229,
+      81761.6362825279
+     ],
+     "ra": [
+      75418.86419367057,
+      76492.86211332145
+     ],
+     "time_limited_share": 0.93125
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi00_m25": {
+   "seed": 60,
+   "policies": {
+    "phi00_m25": "train:E3_booking_charging/train/seed60/phi00_m25"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 25
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "results": {
+    "phi00_m25": {
+     "status": "done",
+     "rn": [
+      81442.12451328334,
+      81930.66674924303
+     ],
+     "ra": [
+      76414.19611033396,
+      76901.17457354028
+     ],
+     "time_limited_share": 0.83125
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi00_m35": {
+   "seed": 60,
+   "policies": {
+    "phi00_m35": "train:E3_booking_charging/train/seed60/phi00_m35"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 35
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "results": {
+    "phi00_m35": {
+     "status": "done",
+     "rn": [
+      80616.9244736745,
+      81828.88788651809
+     ],
+     "ra": [
+      75562.15297006424,
+      76787.19581707727
+     ],
+     "time_limited_share": 0.925
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi00_m45": {
+   "seed": 60,
+   "policies": {
+    "phi00_m45": "train:E3_booking_charging/train/seed60/phi00_m45"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.0,
+    "charging_facilities": 45
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "6e7a53eaca4284947c09f434b0cf8c2de70a55fa662cc863af39da8dda5f5bff",
+   "results": {
+    "phi00_m45": {
+     "status": "done",
+     "rn": [
+      81279.69613075315,
+      81773.45522563107
+     ],
+     "ra": [
+      76232.65355637504,
+      76742.45170934996
+     ],
+     "time_limited_share": 0.775
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi20_m20": {
+   "seed": 60,
+   "policies": {
+    "phi20_m20": "train:E3_booking_charging/train/seed60/phi20_m20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 20
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "results": {
+    "phi20_m20": {
+     "status": "done",
+     "rn": [
+      84811.93061227728,
+      85480.92877417908
+     ],
+     "ra": [
+      81050.60487649812,
+      81739.6471931523
+     ],
+     "time_limited_share": 0.9
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi20_m25": {
+   "seed": 60,
+   "policies": {
+    "phi20_m25": "train:E3_booking_charging/train/seed60/phi20_m25"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 25
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "results": {
+    "phi20_m25": {
+     "status": "done",
+     "rn": [
+      84981.72388534168,
+      85547.33716356709
+     ],
+     "ra": [
+      81474.03204946022,
+      82042.74273325357
+     ],
+     "time_limited_share": 0.88125
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi20_m35": {
+   "seed": 60,
+   "policies": {
+    "phi20_m35": "train:E3_booking_charging/train/seed60/phi20_m35"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 35
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "results": {
+    "phi20_m35": {
+     "status": "done",
+     "rn": [
+      84270.87055908733,
+      85627.47316953551
+     ],
+     "ra": [
+      80708.4711896518,
+      82124.20932436896
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi20_m45": {
+   "seed": 60,
+   "policies": {
+    "phi20_m45": "train:E3_booking_charging/train/seed60/phi20_m45"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.2,
+    "charging_facilities": 45
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "b7cfe4975e41868520fa15dc7c881bc64acc276075b118ccc4653b2fe536416b",
+   "results": {
+    "phi20_m45": {
+     "status": "done",
+     "rn": [
+      84937.534129592,
+      85530.88736878245
+     ],
+     "ra": [
+      81423.44205239655,
+      82029.65676336228
+     ],
+     "time_limited_share": 0.9
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi40_m20": {
+   "seed": 60,
+   "policies": {
+    "phi40_m20": "train:E3_booking_charging/train/seed60/phi40_m20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.4,
+    "charging_facilities": 20
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "results": {
+    "phi40_m20": {
+     "status": "done",
+     "rn": [
+      87797.28734005506,
+      88977.52442865029
+     ],
+     "ra": [
+      85451.29438784225,
+      86704.65449826511
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi40_m25": {
+   "seed": 60,
+   "policies": {
+    "phi40_m25": "train:E3_booking_charging/train/seed60/phi40_m25"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.4,
+    "charging_facilities": 25
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "results": {
+    "phi40_m25": {
+     "status": "done",
+     "rn": [
+      88027.08121947333,
+      89261.99512767234
+     ],
+     "ra": [
+      85990.79562444451,
+      87273.01466689362
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi40_m45": {
+   "seed": 60,
+   "policies": {
+    "phi40_m45": "train:E3_booking_charging/train/seed60/phi40_m45"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.4,
+    "charging_facilities": 45
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "results": {
+    "phi40_m45": {
+     "status": "done",
+     "rn": [
+      88144.77117853763,
+      89184.39132738228
+     ],
+     "ra": [
+      86093.33713053566,
+      87162.9065691563
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi60_m20": {
+   "seed": 60,
+   "policies": {
+    "phi60_m20": "train:E3_booking_charging/train/seed60/phi60_m20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 20
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "results": {
+    "phi60_m20": {
+     "status": "done",
+     "rn": [
+      91168.1579507906,
+      91623.93258520853
+     ],
+     "ra": [
+      90152.98803533494,
+      90673.07031616096
+     ],
+     "time_limited_share": 0.85625
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi60_m25": {
+   "seed": 60,
+   "policies": {
+    "phi60_m25": "train:E3_booking_charging/train/seed60/phi60_m25"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 25
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "results": {
+    "phi60_m25": {
+     "status": "done",
+     "rn": [
+      91403.16950922048,
+      91942.00075206041
+     ],
+     "ra": [
+      90747.73181533857,
+      91332.03734131371
+     ],
+     "time_limited_share": 0.9375
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi60_m35": {
+   "seed": 60,
+   "policies": {
+    "phi60_m35": "train:E3_booking_charging/train/seed60/phi60_m35"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 35
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "results": {
+    "phi60_m35": {
+     "status": "done",
+     "rn": [
+      90964.48236591637,
+      91891.27590344202
+     ],
+     "ra": [
+      90194.20963234628,
+      91222.4504527351
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi60_m45": {
+   "seed": 60,
+   "policies": {
+    "phi60_m45": "train:E3_booking_charging/train/seed60/phi60_m45"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.6,
+    "charging_facilities": 45
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4962da03709e7e5f29f5042cd25a1def2a06ad4d52fdb7b978cf22fdbdf3e6b6",
+   "results": {
+    "phi60_m45": {
+     "status": "done",
+     "rn": [
+      91287.56550060495,
+      91831.36723628345
+     ],
+     "ra": [
+      90602.60460131065,
+      91185.75403937908
+     ],
+     "time_limited_share": 0.94375
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi80_m20": {
+   "seed": 60,
+   "policies": {
+    "phi80_m20": "train:E3_booking_charging/train/seed60/phi80_m20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 20
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "results": {
+    "phi80_m20": {
+     "status": "done",
+     "rn": [
+      92354.44478277909,
+      92759.4287434054
+     ],
+     "ra": [
+      91593.59983993505,
+      92064.75036593636
+     ],
+     "time_limited_share": 0.83125
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi80_m25": {
+   "seed": 60,
+   "policies": {
+    "phi80_m25": "train:E3_booking_charging/train/seed60/phi80_m25"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 25
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "results": {
+    "phi80_m25": {
+     "status": "done",
+     "rn": [
+      92663.31142382487,
+      93056.40013316978
+     ],
+     "ra": [
+      92239.92648975582,
+      92688.49218144138
+     ],
+     "time_limited_share": 0.85
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi80_m35": {
+   "seed": 60,
+   "policies": {
+    "phi80_m35": "train:E3_booking_charging/train/seed60/phi80_m35"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 35
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "results": {
+    "phi80_m35": {
+     "status": "done",
+     "rn": [
+      92389.99263130754,
+      93175.18850986614
+     ],
+     "ra": [
+      91816.09536121855,
+      92762.36103071569
+     ],
+     "time_limited_share": 0.95625
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi80_m45": {
+   "seed": 60,
+   "policies": {
+    "phi80_m45": "train:E3_booking_charging/train/seed60/phi80_m45"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "booking_share": 0.8,
+    "charging_facilities": 45
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "results": {
+    "phi80_m45": {
+     "status": "not run"
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_ratio025": {
+   "seed": 60,
+   "policies": {
+    "ratio025": "train:E5_aircraft_readiness/train/seed60/ratio025"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "aircraft_passenger_ratio": 0.25
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "7c6fc0f673705db6b3a1f1490bafeb9beb68f904beeb6cfe9633dad87b0ed0d2",
+   "results": {
+    "ratio025": {
+     "status": "done",
+     "rn": [
+      84154.28993725916,
+      85541.05999193265
+     ],
+     "ra": [
+      81043.00304432228,
+      82478.51738807907
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_ratio035": {
+   "seed": 60,
+   "policies": {
+    "ratio035": "train:E5_aircraft_readiness/train/seed60/ratio035"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "aircraft_passenger_ratio": 0.35
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "e72977051ee35ac8fcbef310e9e277e64d6bd3dc8f7dc842279974b0cba26ae2",
+   "results": {
+    "ratio035": {
+     "status": "done",
+     "rn": [
+      90002.44036072236,
+      91072.95256819624
+     ],
+     "ra": [
+      87966.88613797413,
+      89055.95878654519
+     ],
+     "time_limited_share": 0.96875
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_fleetcap20": {
+   "seed": 60,
+   "policies": {
+    "fleetcap20": "train:E5_aircraft_readiness/train/seed60/fleetcap20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "max_initial_fleet": 20
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "fleetcap20": {
+     "status": "done",
+     "rn": [
+      85345.8289615881,
+      86776.61854274457
+     ],
+     "ra": [
+      80927.55517042763,
+      82442.78714163323
+     ],
+     "time_limited_share": 0.99375
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_fleetcap60": {
+   "seed": 60,
+   "policies": {
+    "fleetcap60": "train:E5_aircraft_readiness/train/seed60/fleetcap60"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "max_initial_fleet": 60
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "fleetcap60": {
+     "status": "done",
+     "rn": [
+      86129.73400528313,
+      87286.84145847228
+     ],
+     "ra": [
+      81707.30458376354,
+      82945.35039321451
+     ],
+     "time_limited_share": 0.99375
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_fleetcost20": {
+   "seed": 60,
+   "policies": {
+    "fleetcost20": "train:E5_aircraft_readiness/train/seed60/fleetcost20"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "initial_aircraft_cost": 20.0
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "fleetcost20": {
+     "status": "done",
+     "rn": [
+      86659.09265267917,
+      87887.63555202274
+     ],
+     "ra": [
+      81940.92297698958,
+      83532.22468573782
+     ],
+     "time_limited_share": 0.975
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_fleetcost80": {
+   "seed": 60,
+   "policies": {
+    "fleetcost80": "train:E5_aircraft_readiness/train/seed60/fleetcost80"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "initial_aircraft_cost": 80.0
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "fleetcost80": {
+     "status": "done",
+     "rn": [
+      83235.46345322028,
+      86118.28865684762
+     ],
+     "ra": [
+      77230.14903259274,
+      81776.25191583218
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_fleetcost160": {
+   "seed": 60,
+   "policies": {
+    "fleetcost160": "train:E5_aircraft_readiness/train/seed60/fleetcost160"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "initial_aircraft_cost": 160.0
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "fleetcost160": {
+     "status": "done",
+     "rn": [
+      83650.0408823186,
+      84942.10583969198
+     ],
+     "ra": [
+      79240.83032403675,
+      80606.94829484807
+     ],
+     "time_limited_share": 0.99375
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_power90": {
+   "seed": 60,
+   "policies": {
+    "power90": "train:E5_aircraft_readiness/train/seed60/power90"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": [
+    "power",
+    90.0
+   ],
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "power90": {
+     "status": "done",
+     "rn": [
+      82254.18481503768,
+      83303.75051953041
+     ],
+     "ra": [
+      77897.31105528788,
+      78957.33506667371
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E5_aircraft_readiness/eval/seed60_screen100_power180": {
+   "seed": 60,
+   "policies": {
+    "power180": "train:E5_aircraft_readiness/train/seed60/power180"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "original",
+   "dependence": null,
+   "transform": [
+    "power",
+    180.0
+   ],
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "power180": {
+     "status": "done",
+     "rn": [
+      90777.42885820748,
+      91658.81714861357
+     ],
+     "ra": [
+      86411.50604323394,
+      87327.13458950275
+     ],
+     "time_limited_share": 0.94375
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_screen100_own_U0r_independent_raw": {
+   "seed": 60,
+   "policies": {
+    "U0r_independent_raw": "train:E6_dependence/train/seed60/U0r_independent_raw"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "correlation": {
+     "demand_beta": 0.0,
+     "arrival_beta": 0.0
+    },
+    "soc": {
+     "stress_coefficient": 0.0,
+     "factor_coefficient": 0.0
+    }
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "8a9530a8b45f3f3813b41160e9d50986f396a1267d0e2975f82fb8202dfd3e3b",
+   "results": {
+    "U0r_independent_raw": {
+     "status": "done",
+     "rn": [
+      97132.42017148473,
+      97785.21704837604
+     ],
+     "ra": [
+      96975.32193463003,
+      97762.33350375156
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_screen100_own_U0m_independent_marginal": {
+   "seed": 60,
+   "policies": {
+    "U0m_independent_marginal": "train:E6_dependence/train/seed60/U0m_independent_marginal"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "crn",
+   "dependence": {
+    "arrival_factor": "independent",
+    "soc_driver": "shadow"
+   },
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "ec32406a226bb07961bf598ca1e79071c308d7cf06866d7da800de6aad586523",
+   "results": {
+    "U0m_independent_marginal": {
+     "status": "done",
+     "rn": [
+      87833.12583101043,
+      89000.65302526862
+     ],
+     "ra": [
+      85672.60700812977,
+      86896.24772596656
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_screen100_own_U1_arrival_demand_only": {
+   "seed": 60,
+   "policies": {
+    "U1_arrival_demand_only": "train:E6_dependence/train/seed60/U1_arrival_demand_only"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "crn",
+   "dependence": {
+    "arrival_factor": "common",
+    "soc_driver": "shadow"
+   },
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "e8eaa44951ea630e8f53a5c2b536aa87a603bcc24675cf88f8f6f9b17a0cd6bd",
+   "results": {
+    "U1_arrival_demand_only": {
+     "status": "done",
+     "rn": [
+      87814.10078918465,
+      89102.25901260946
+     ],
+     "ra": [
+      85282.29568575147,
+      86989.36483384254
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_screen100_own_U2_full": {
+   "seed": 60,
+   "policies": {
+    "U2_full": "train:E6_dependence/train/seed60/U2_full"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {},
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "88efeb6cf51bf9d18898887342a0b4b383e3f1fae7a5124fcf16c7214c100d69",
+   "results": {
+    "U2_full": {
+     "status": "done",
+     "rn": [
+      88232.14347379301,
+      89213.37484979055
+     ],
+     "ra": [
+      86222.27251913595,
+      87218.53212044171
+     ],
+     "time_limited_share": 0.9625
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_screen100_own_U3_stronger": {
+   "seed": 60,
+   "policies": {
+    "U3_stronger": "train:E6_dependence/train/seed60/U3_stronger"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "correlation": {
+     "demand_beta": 0.5,
+     "arrival_beta": 0.5
+    },
+    "soc": {
+     "stress_coefficient": 12.0,
+     "factor_coefficient": 4.5
+    }
+   },
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "acf77c236c7cb2b239c53b1ce9a7b8a1aa01d99b58aab244acc48cecb9725a4a",
+   "results": {
+    "U3_stronger": {
+     "status": "done",
+     "rn": [
+      80722.4923577012,
+      82037.7431078001
+     ],
+     "ra": [
+      76292.99874836758,
+      77617.0098842354
+     ],
+     "time_limited_share": 0.9875
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_confirm500_truth_U2_full": {
+   "seed": 60,
+   "policies": {
+    "U0r_independent_raw": "train:E6_dependence/train/seed60/U0r_independent_raw",
+    "U0m_independent_marginal": "train:E6_dependence/train/seed60/U0m_independent_marginal",
+    "U1_arrival_demand_only": "train:E6_dependence/train/seed60/U1_arrival_demand_only",
+    "U2_full": "train:E6_dependence/train/seed60/U2_full",
+    "U3_stronger": "train:E6_dependence/train/seed60/U3_stronger"
+   },
+   "n": 500,
+   "stream": 1000060,
+   "overrides": {},
+   "generator": "crn",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": false,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "dc6c82c321932582934e1a200c5d7ae4bf9a2d4a04e77ab7b25ff50b8e9be3d1",
+   "results": {
+    "U0r_independent_raw": {
+     "status": "done",
+     "rn": [
+      83581.13003728101,
+      84302.44956591804
+     ],
+     "ra": [
+      80187.41003728106,
+      null
+     ],
+     "time_limited_share": 0.982
+    },
+    "U0m_independent_marginal": {
+     "status": "done",
+     "rn": [
+      85912.0659472875,
+      88578.39182459103
+     ],
+     "ra": [
+      80049.50594728751,
+      null
+     ],
+     "time_limited_share": 0.962
+    },
+    "U1_arrival_demand_only": {
+     "status": "done",
+     "rn": [
+      87508.69990104486,
+      88484.07424478245
+     ],
+     "ra": [
+      84047.21990104491,
+      null
+     ],
+     "time_limited_share": 0.942
+    },
+    "U2_full": {
+     "status": "done",
+     "rn": [
+      87863.66269966768,
+      88669.0704677515
+     ],
+     "ra": [
+      84586.54269966767,
+      null
+     ],
+     "time_limited_share": 0.94
+    },
+    "U3_stronger": {
+     "status": "done",
+     "rn": [
+      85978.44830449233,
+      88255.37235656516
+     ],
+     "ra": [
+      80855.96830449236,
+      null
+     ],
+     "time_limited_share": 0.954
+    }
+   }
+  },
+  "E6_dependence/eval/seed60_confirm500_truth_U0m_independent_marginal": {
+   "seed": 60,
+   "policies": {
+    "U0r_independent_raw": "train:E6_dependence/train/seed60/U0r_independent_raw",
+    "U0m_independent_marginal": "train:E6_dependence/train/seed60/U0m_independent_marginal",
+    "U1_arrival_demand_only": "train:E6_dependence/train/seed60/U1_arrival_demand_only",
+    "U2_full": "train:E6_dependence/train/seed60/U2_full",
+    "U3_stronger": "train:E6_dependence/train/seed60/U3_stronger"
+   },
+   "n": 500,
+   "stream": 1000060,
+   "overrides": {},
+   "generator": "crn",
+   "dependence": {
+    "arrival_factor": "independent",
+    "soc_driver": "shadow"
+   },
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": false,
+    "t_solve": 150.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 100,
+    "t_reopt": 600.0,
+    "reopt_count": 40,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "c95b3ba5c11b4824bd0eec14585096c9832cd17a8259a0cd6385e6b6d214c11c",
+   "results": {
+    "U0r_independent_raw": {
+     "status": "done",
+     "rn": [
+      80995.69091508184,
+      81666.03652911121
+     ],
+     "ra": [
+      75966.05091508181,
+      null
+     ],
+     "time_limited_share": 0.962
+    },
+    "U0m_independent_marginal": {
+     "status": "done",
+     "rn": [
+      87036.47058160021,
+      87847.52113232668
+     ],
+     "ra": [
+      83373.47058154539,
+      null
+     ],
+     "time_limited_share": 0.954
+    },
+    "U1_arrival_demand_only": {
+     "status": "done",
+     "rn": [
+      86215.12453574446,
+      87236.56566440174
+     ],
+     "ra": [
+      81907.9645357445,
+      null
+     ],
+     "time_limited_share": 0.92
+    },
+    "U2_full": {
+     "status": "done",
+     "rn": [
+      86969.96154817217,
+      87774.15558963455
+     ],
+     "ra": [
+      83200.92154817209,
+      null
+     ],
+     "time_limited_share": 0.952
+    },
+    "U3_stronger": {
+     "status": "done",
+     "rn": [
+      86598.13153063373,
+      87521.19181097443
+     ],
+     "ra": [
+      82957.57153063381,
+      null
+     ],
+     "time_limited_share": 0.956
+    }
+   }
+  },
+  "E7_economic_robustness/eval/seed60_screen100_low": {
+   "seed": 60,
+   "policies": {
+    "EV": "ev:E7_economic_robustness/train/seed60/low_EV",
+    "TS-RN": "train:E7_economic_robustness/train/seed60/low_TS-RN",
+    "TS-CVaR": "train:E7_economic_robustness/train/seed60/low_TS-CVaR",
+    "BO": "train:E7_economic_robustness/train/seed60/low_BO"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 10.0,
+     "commitment": 10.0,
+     "added_departure": 20.0,
+     "cancelled_departure": 20.0,
+     "emergency_capacity": 20.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "EV": {
+     "status": "done",
+     "rn": [
+      96020.75671034452,
+      97297.49265899672
+     ],
+     "ra": [
+      91279.75671034449,
+      92631.00184989102
+     ],
+     "time_limited_share": 0.9875
+    },
+    "TS-RN": {
+     "status": "done",
+     "rn": [
+      99496.52577385928,
+      100927.2441244154
+     ],
+     "ra": [
+      95111.92577385927,
+      96598.59992987831
+     ],
+     "time_limited_share": 0.99375
+    },
+    "TS-CVaR": {
+     "status": "done",
+     "rn": [
+      99634.546003182,
+      100987.31601192364
+     ],
+     "ra": [
+      95236.43540350167,
+      96648.86610884883
+     ],
+     "time_limited_share": 0.99375
+    },
+    "BO": {
+     "status": "done",
+     "rn": [
+      90191.64772708232,
+      93396.45780410746
+     ],
+     "ra": [
+      85250.44772708237,
+      88746.99265075718
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E7_economic_robustness/eval/seed60_screen100_high": {
+   "seed": 60,
+   "policies": {
+    "EV": "ev:E7_economic_robustness/train/seed60/high_EV",
+    "TS-RN": "train:E7_economic_robustness/train/seed60/high_TS-RN",
+    "TS-CVaR": "train:E7_economic_robustness/train/seed60/high_TS-CVaR",
+    "BO": "train:E7_economic_robustness/train/seed60/high_BO"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "costs": {
+     "charging_reservation": 50.0,
+     "commitment": 50.0,
+     "added_departure": 100.0,
+     "cancelled_departure": 100.0,
+     "emergency_capacity": 100.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "EV": {
+     "status": "done",
+     "rn": [
+      43472.644493962696,
+      43964.67000423508
+     ],
+     "ra": [
+      38760.74116457023,
+      39372.798819656964
+     ],
+     "time_limited_share": 0.86875
+    },
+    "TS-RN": {
+     "status": "done",
+     "rn": [
+      47180.73345756338,
+      48245.40538022548
+     ],
+     "ra": [
+      42480.27558815127,
+      43624.38099702415
+     ],
+     "time_limited_share": 0.975
+    },
+    "TS-CVaR": {
+     "status": "done",
+     "rn": [
+      46833.068960365345,
+      47958.98139210858
+     ],
+     "ra": [
+      42188.73448984084,
+      43343.87836108316
+     ],
+     "time_limited_share": 0.9875
+    },
+    "BO": {
+     "status": "done",
+     "rn": [
+      16463.526267697485,
+      20071.836677768893
+     ],
+     "ra": [
+      11534.56216998595,
+      15482.262774322344
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E7_economic_robustness/eval/seed60_screen100_premium_emergency_x1.5": {
+   "seed": 60,
+   "policies": {
+    "emergency_x1.5": "train:E7_economic_robustness/train/seed60/premium_emergency_x1.5"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "costs": {
+     "emergency_capacity": 30.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "emergency_x1.5": {
+     "status": "done",
+     "rn": [
+      86587.27485826143,
+      87568.1072334456
+     ],
+     "ra": [
+      82244.38442807362,
+      83232.00180227878
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E7_economic_robustness/eval/seed60_screen100_premium_emergency_x4": {
+   "seed": 60,
+   "policies": {
+    "emergency_x4": "train:E7_economic_robustness/train/seed60/premium_emergency_x4"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "costs": {
+     "emergency_capacity": 80.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "emergency_x4": {
+     "status": "done",
+     "rn": [
+      85600.31926556616,
+      86795.24540499796
+     ],
+     "ra": [
+      81092.39149007178,
+      82396.83047692617
+     ],
+     "time_limited_share": 0.98125
+    }
+   }
+  },
+  "E7_economic_robustness/eval/seed60_screen100_premium_adjust_x1.5": {
+   "seed": 60,
+   "policies": {
+    "adjust_x1.5": "train:E7_economic_robustness/train/seed60/premium_adjust_x1.5"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "costs": {
+     "added_departure": 30.0,
+     "cancelled_departure": 30.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "adjust_x1.5": {
+     "status": "done",
+     "rn": [
+      87025.4411015198,
+      88375.47222635947
+     ],
+     "ra": [
+      82620.2639256776,
+      84045.7951760432
+     ],
+     "time_limited_share": 1.0
+    }
+   }
+  },
+  "E7_economic_robustness/eval/seed60_screen100_premium_adjust_x4": {
+   "seed": 60,
+   "policies": {
+    "adjust_x4": "train:E7_economic_robustness/train/seed60/premium_adjust_x4"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "costs": {
+     "added_departure": 80.0,
+     "cancelled_departure": 80.0
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": "1b83561862e0a1a98dc3c37c1b30a076394e42816e0cb27b090198875c520948",
+   "results": {
+    "adjust_x4": {
+     "status": "done",
+     "rn": [
+      82757.81417223686,
+      83481.71763701066
+     ],
+     "ra": [
+      78332.48305110972,
+      79088.11101983495
+     ],
+     "time_limited_share": 0.8875
+    }
+   }
+  },
+  "E8_temporal_resolution/eval/seed60_screen100_res10": {
+   "seed": 60,
+   "policies": {
+    "res10": "train:E8_temporal_resolution/train/seed60/res10"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "horizon": {
+     "bin_size": 10
+    },
+    "max_departures_by_period": [
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11,
+     12,
+     11,
+     11
+    ],
+    "costs": {
+     "charging_reservation": 13.333333333333334,
+     "commitment": 20.0,
+     "added_departure": 40.0,
+     "cancelled_departure": 40.0,
+     "emergency_capacity": 26.666666666666668
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": null,
+   "results": {
+    "res10": {
+     "status": "not run"
+    }
+   }
+  },
+  "E8_temporal_resolution/eval/seed60_screen100_res05": {
+   "seed": 60,
+   "policies": {
+    "res05": "train:E8_temporal_resolution/train/seed60/res05"
+   },
+   "n": 100,
+   "stream": 2000060,
+   "overrides": {
+    "horizon": {
+     "bin_size": 5
+    },
+    "max_departures_by_period": [
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5,
+     6,
+     6,
+     5
+    ],
+    "costs": {
+     "charging_reservation": 6.666666666666667,
+     "commitment": 20.0,
+     "added_departure": 40.0,
+     "cancelled_departure": 40.0,
+     "emergency_capacity": 13.333333333333334
+    }
+   },
+   "generator": "original",
+   "dependence": null,
+   "transform": null,
+   "mode": "recourse",
+   "workers": 20,
+   "cfg": {
+    "risk": true,
+    "t_solve": 90.0,
+    "gap": 0.001,
+    "effort": 0.3,
+    "tail": 30,
+    "t_reopt": 300.0,
+    "reopt_count": 10,
+    "reopt_rounds": 0,
+    "references": {
+     "base": [
+      0.9,
+      22.0,
+      [
+       2.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "fingerprint": null,
+   "results": {
+    "res05": {
+     "status": "not run"
+    }
+   }
+  },
+  "E3_booking_charging/eval/seed60_screen100_phi40_m35": {
+   "alias_of": "E6_dependence/eval/seed60_screen100_own_U2_full"
+  }
+ }
+}

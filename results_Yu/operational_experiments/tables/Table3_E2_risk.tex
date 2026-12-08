@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Table 3. Risk aversion: plans trained at each ($\alpha$, $\theta$, $\omega$) (seed 60, 100 paired screening scenarios)}
+\label{tab:Table3_E2_risk}
+\begin{tabular}{llllllllll}
+\toprule
+setting & RN value [LB, UB] & own objective [LB, UB] & base-ref LB & x0 & $\Sigma$n & $\Sigma$b & E profit & CVaR90 & on-demand rate \\
+\midrule
+$\theta$=0 & [86,117, 87,081] & [86,117, 87,081] & 81,765 & 28 & 442 & 650 & 86,117 & 201.6 & 0.9698 \\
+$\theta$=10 & [85,924, 86,981] & [83,926, 85,006] & 81,537 & 28 & 439 & 642 & 85,920 & 199.4 & 0.9699 \\
+$\theta$=22 & [85,955, 87,196] & [81,514, 82,846] & 81,514 & 31 & 436 & 643 & 85,934 & 200.9 & 0.9694 \\
+$\theta$=50 & [86,212, 87,327] & [76,243, 77,479] & 81,815 & 40 & 438 & 628 & 86,193 & 199.0 & 0.9700 \\
+$\theta$=100 & [86,001, 87,135] & [66,097, 67,453] & 81,612 & 40 & 445 & 619 & 85,967 & 198.7 & 0.9699 \\
+$\alpha$=0.80 & [86,007, 87,131] & [82,961, 84,152] & 81,577 & 28 & 437 & 648 & 85,989 & 200.9 & 0.9702 \\
+$\alpha$=0.95 & [86,149, 87,215] & [79,951, 81,141] & 81,715 & 35 & 442 & 637 & 86,138 & 203.4 & 0.9693 \\
+$\omega$=(1,1) & [86,042, 87,147] & [81,649, 82,799] & 81,641 & 31 & 442 & 641 & 86,032 & 199.2 & 0.9695 \\
+$\omega$=(4,1) & [86,201, 86,987] & [81,836, 82,632] & 81,838 & 29 & 442 & 642 & 86,188 & 197.8 & 0.9708 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Base setting (0.9, 22, (2,1)); one parameter varied per row. E profit and CVaR90 are those of the recourse chosen for the plan's own objective; base-ref LB re-coordinates its recourse candidates at the base setting. Monotonicity along $\theta$ was checked, not imposed: 0 violation(s) beyond the optimization bounds.}
+\end{table}
