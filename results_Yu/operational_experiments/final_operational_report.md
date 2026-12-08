@@ -205,7 +205,22 @@ E8 compares 15-, 10- and 5-minute grids.
 - Per-departure costs, fares, the 30-minute level of service and the CVaR settings are unchanged.
 - The coupling is independent, so the resolutions are compared as model-fidelity results, not as paired policy differences.
 
-**Status:** the 10- and 5-minute trainings and screens were running when this report was written. Their results are filled in from `E8_temporal_resolution/analysis_seed60.json` and `tables/E8_analysis.md`. The 15-minute reference is the base TS-CVaR screen: [85,955, 87,196].
+**Results** (`tables/E8_analysis.md`, 100 screening scenarios, RN criterion):
+
+| Grid | Training gap | RN value [LB, UB] | x0 | Σn | Σb (charger-periods) | On-demand rate |
+|---|---|---|---|---|---|---|
+| 15 min (base TS-CVaR) | 2.80% | [85,955, 87,196] | 31 | 436 | 643 | 0.969 |
+| 10 min | 3.78% | [88,643, 90,214] | 24 | 454 | 904 (= 603 at 15 min) | 0.980 |
+| 5 min | no finite gap | [−145,183, 90,092] | 18 | 372 | 1,572 | – |
+
+- **10 minutes:** the value interval lies above the 15-minute one. Because the scenarios differ, this cannot be separated from the effect of re-binning demand and arrivals. It is therefore not a certified gain from finer timing.
+- **5 minutes:** within the fixed computational budget, the run gives no usable result.
+  - All recourse solves stopped at the time limit.
+  - On 69 of the 100 evaluation scenarios, the best recourse found leaves all 800 booked passengers unserved, so the LB is meaningless. The training LB is likewise negative, and its certificate has no finite gap.
+  - Only the UB of 90,092 is valid.
+- **Fallback used:** the first 5-minute training stopped when a hot-started scenario LP hit the 60 s default LP limit at L-shaped iteration 17. The documented fallback raised that limit to 1,800 s for this run only, using the new `ls_lp_time` option, whose default is unchanged.
+- **Not done:** no solver budgets were raised to rescue the 5-minute evaluation, because that would mean tuning per configuration.
+- **Conclusion:** the 15-minute resolution of the paper is the finest at which A2-LD and the fixed-policy evaluation deliver informative bounds within this budget.
 
 ## 10. E9: ground inventory and stand capacity (mandatory)
 
@@ -259,5 +274,6 @@ All of the following are within the reported optimization bounds.
   - Seeds 61 and 62 were replicated on 100 screening scenarios only; no 500-scenario confirmation or WS bound was run for them.
   - E3, E5, E7 and E8 rest on 100 screening scenarios.
 - **E6 confirmations** used the risk-neutral criterion only.
+- **E8 at 5 minutes** gives no informative lower bound within the fixed budget (section 9).
 - **E10** was not run.
 - **Carried over from the previous stage:** the seed-61 out-of-sample replication and the S200 runs remain deferred.

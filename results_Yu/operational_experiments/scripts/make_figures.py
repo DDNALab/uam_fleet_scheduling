@@ -217,13 +217,16 @@ def fig6():
     r5 = J("E5_aircraft_readiness/analysis_seed60.json")
     r7 = J("E7_economic_robustness/analysis_seed60.json")
     r8 = J("E8_temporal_resolution/analysis_seed60.json") if (OPX / "E8_temporal_resolution/analysis_seed60.json").exists() else None
+    dropped = []
     fig, ax = plt.subplots(figsize=(8, 4.8))
     rows = [(x["name"], x["rn"], C[0]) for x in r5["rows"]]
     # premium = adjustment unit cost / first-stage unit cost; the base premium is 2x
     plab = lambda n: "%s premium %s (base 2x)" % tuple(n.split("_x")[0:1] + [n.split("_x")[1] + "x"])
     rows += [(plab(x["name"]), x["rn"], C[1]) for x in r7["premiums"]["rows"][1:]]
     if r8:
-        rows += [("resolution " + x["name"], x["rn"], C[2]) for x in r8["rows"]]
+        # a row without an informative LB (5 min: failed primal recovery) is omitted and named in the title
+        rows += [("resolution " + x["name"], x["rn"], C[2]) for x in r8["rows"] if x["rn"][0] > 0]
+        dropped = [x["name"] for x in r8["rows"] if x["rn"][0] <= 0]
     for y, (n, (lo, hi), c) in enumerate(rows):
         ivl(ax, y, lo / 1e3, hi / 1e3, c)
     ax.set_yticks(range(len(rows)), [n for n, _, _ in rows])
@@ -233,7 +236,8 @@ def fig6():
     for c, t in ((C[0], "E5 readiness / resources"), (C[1], "E7 adjustment premiums"), (C[2], "E8 time resolution")):
         ax.plot([], [], color=c, lw=6, label=t)
     ax.legend(fontsize=8, loc="lower right")
-    ax.set_title("Figure 6. Sensitivity of the optimized plan value (each row its own objective)", loc="left",
+    note = ("\nomitted: resolution %s (no informative LB; see report §9)" % ", ".join(dropped)) if r8 and dropped else ""
+    ax.set_title("Figure 6. Sensitivity of the optimized plan value (each row its own objective)" + note, loc="left",
                  fontsize=10)
     save(fig, "fig6_sensitivity")
 

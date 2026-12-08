@@ -76,6 +76,10 @@ Value changes by $+5.61\%$ $[4.17,\ 6.64]\%$ at $180$ kW and by $-4.31\%$ $[-5.7
 An aircraft--passenger ratio of $0.25$ instead of $0.30$ costs $4.62\%$ $[3.05,\ 5.73]\%$.
 The ready fleet responds to its unit cost: $x_0=36$, $31$, $19$ and $11$ at costs of $20$, $40$, $80$ and $160$.
 Under low and high cost profiles, the stochastic plan still beats EV ($3.62\%$ and $8.53\%$) and BO.
+At a $10$-minute resolution, with hourly capacities and costs held fixed, the plan's value interval is $[88{,}643,\ 90{,}214]$, against $[85{,}955,\ 87{,}196]$ at $15$ minutes.
+The scenarios are re-generated on the finer grid, so this difference is not a paired comparison.
+At $5$ minutes, the time-limited recourse solves fail to recover feasible service on $69$ of $100$ scenarios.
+Only the upper bound ($90{,}092$) is informative, so the $15$-minute grid is the finest resolution that is tractable within the fixed computational budget.
 
 \begin{figure}[htbp]\centering
 \includegraphics[width=\linewidth]{figures/fig4_E3_heatmaps.pdf}

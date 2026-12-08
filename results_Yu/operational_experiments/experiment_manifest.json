@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 23:48",
+ "generated": "2026-12-08 01:43",
  "solver": "HiGHS via highspy (no Gurobi); A2-LD frozen; no scenario reduction",
  "streams": {
   "training": "seed s (original generator) / CRN stream of seed s",
@@ -1841,7 +1841,12 @@
     "t_rec": 120.0,
     "heuristic_effort": 0.3
    },
-   "status": "not run"
+   "status": "done",
+   "lb": 86759.16010649098,
+   "ub": 90034.82813052778,
+   "rel_gap": 0.037755875229960045,
+   "certificate": "valid",
+   "location": "operational_experiments\\E8_temporal_resolution\\train\\seed60\\res10"
   },
   "E8_temporal_resolution/train/seed60/res05": {
    "seed": 60,
@@ -2035,9 +2040,15 @@
    "coupling": "independent",
    "cfg": {
     "t_rec": 120.0,
-    "heuristic_effort": 0.3
+    "heuristic_effort": 0.3,
+    "ls_lp_time": 1800.0
    },
-   "status": "not run"
+   "status": "done",
+   "lb": -187573.14424266637,
+   "ub": 92014.17218419528,
+   "rel_gap": null,
+   "certificate": "valid",
+   "location": "operational_experiments\\E8_temporal_resolution\\train\\seed60\\res05"
   },
   "E3_booking_charging/train/seed60/phi40_m35": {
    "alias_of": "E6_dependence/train/seed60/U2_full"
@@ -4568,7 +4579,16 @@
    "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
    "results": {
     "phi80_m45": {
-     "status": "not run"
+     "status": "done",
+     "rn": [
+      92571.89921798612,
+      93012.14661263696
+     ],
+     "ra": [
+      92085.42357002532,
+      92584.70871666806
+     ],
+     "time_limited_share": 0.9625
     }
    }
   },
@@ -6043,10 +6063,19 @@
      ]
     }
    },
-   "fingerprint": null,
+   "fingerprint": "c72378d9911c23e8db8f28b7af621d22d59a58e1b665f641e637054fe00a8b5b",
    "results": {
     "res10": {
-     "status": "not run"
+     "status": "done",
+     "rn": [
+      88643.089033844,
+      90213.95050793211
+     ],
+     "ra": [
+      85820.75956190689,
+      87493.31387062382
+     ],
+     "time_limited_share": 1.0
     }
    }
   },
@@ -6264,10 +6293,19 @@
      ]
     }
    },
-   "fingerprint": null,
+   "fingerprint": "90e9d9bdf10e4086202dcdad2d6fd5ce0b8d33c0387c9250b63bdc772eeef6d7",
    "results": {
     "res05": {
-     "status": "not run"
+     "status": "done",
+     "rn": [
+      -145182.66973032503,
+      90091.79237269085
+     ],
+     "ra": [
+      -207617.20575335287,
+      87964.19437704109
+     ],
+     "time_limited_share": 1.0
     }
    }
   },
