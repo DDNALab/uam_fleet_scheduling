@@ -223,7 +223,10 @@ def lshaped_lp(pool, ids, probs, block, loss_max, z0, cfg, log, deadline):
     t_start = _now()
     for it in range(max_iter):
         t = _now()
-        res = pool.run([(s, dict(mode="lp_cut", point=z[:P])) for s in ids])
+        # ls_lp_time: scenario-LP time limit (default 60 s, the solve() default used by every
+        # earlier run); raised only where a run documents it (E8 5-minute grid)
+        res = pool.run([(s, dict(mode="lp_cut", point=z[:P], time_limit=cfg.get("ls_lp_time", 60.0)))
+                        for s in ids])
         lp_seconds += _now() - t
         retries = [s for s in ids if res[s].get("retried_after")]
         if retries:

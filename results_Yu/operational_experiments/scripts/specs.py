@@ -194,11 +194,15 @@ for k, c in PREMIUM.items():
 E8_BASE_COSTS = {"charging_reservation": 20.0, "commitment": 20.0, "added_departure": 40.0,
                  "cancelled_departure": 40.0, "emergency_capacity": 40.0}
 E8_PATTERN = {10: [12, 11, 11], 5: [6, 6, 5]}
+S_RECOURSE = RECOURSE
 for b, pat in E8_PATTERN.items():
     L = 840 // b
     c = dict(E8_BASE_COSTS, charging_reservation=20.0 * b / 15, emergency_capacity=40.0 * b / 15)
     ov = {"horizon": {"bin_size": b}, "max_departures_by_period": (pat * L)[:L], "costs": c}
     k = "res%02d" % b
-    T("E8_temporal_resolution/train/seed60/" + k, 60, ov, coupling="independent")
+    # 5 min: the first training stopped at L-shaped iteration 17 when a hot-started scenario LP hit
+    # the 60 s default LP limit (2026-12-08); documented fallback: LP limit 1800 s (bounds unaffected)
+    T("E8_temporal_resolution/train/seed60/" + k, 60, ov, coupling="independent",
+      cfg=dict(S_RECOURSE, ls_lp_time=1800.0) if b == 5 else None)
     E("E8_temporal_resolution/eval/seed60_screen100_" + k, 60, {k: "train:E8_temporal_resolution/train/seed60/" + k},
       100, SCREEN_STREAM(60), overrides=ov)

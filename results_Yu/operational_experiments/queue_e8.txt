@@ -1,0 +1,2 @@
+﻿train E8_temporal_resolution/train/seed60/res05
+eval E8_temporal_resolution/eval/seed60_screen100_res05

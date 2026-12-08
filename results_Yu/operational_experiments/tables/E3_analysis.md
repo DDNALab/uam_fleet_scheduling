@@ -23,6 +23,7 @@ Coupling: CRN: identical underlying random numbers; scenarios identical across m
 | phi80_m20 | 0.8000 | 20.0 | [92,354.4, 92,759.4] | [91,593.6, 92,064.8] | 4.07% | 40 | 494 | 638 | 511.6 | 34.1 | 16.5 | 26.0 | 0.9998 | 0.9897 | 35.2 | 83% |
 | phi80_m25 | 0.8000 | 25.0 | [92,663.3, 93,056.4] | [92,239.9, 92,688.5] | 3.84% | 36 | 493 | 645 | 511.4 | 33.2 | 14.8 | 25.6 | 0.9999 | 0.9917 | 22.8 | 85% |
 | phi80_m35 | 0.8000 | 35.0 | [92,390.0, 93,175.2] | [91,816.1, 92,762.4] | 3.99% | 33 | 492 | 653 | 512.1 | 33.4 | 13.3 | 26.4 | 0.9997 | 0.9899 | 26.7 | 96% |
+| phi80_m45 | 0.8000 | 45.0 | [92,571.9, 93,012.1] | [92,085.4, 92,584.7] | 3.89% | 33 | 491 | 651 | 511.8 | 34.9 | 14.1 | 26.0 | 0.9999 | 0.9913 | 24.0 | 96% |
 
 | comparison | coupling | LB-based point | optimization interval | % of B's LB | paired bootstrap | gap-widened (heuristic) | sign |
 |---|---|---|---|---|---|---|---|
@@ -40,5 +41,6 @@ Coupling: CRN: identical underlying random numbers; scenarios identical across m
 | phi60_m45 - phi60_m35 (chargers, same booking share) | paired (identical scenarios) | 323.1 | [-603.7, 866.9] | 0.36 [-0.66, 0.95] | [227.7, 427.3] | [-699.1, 971.1] | undetermined by optimization bounds |
 | phi80_m20 - phi80_m35 (chargers, same booking share) | paired (identical scenarios) | -35.5 | [-820.7, 369.4] | -0.04 [-0.89, 0.40] | [-312.1, 188.6] | [-1,097.3, 593.6] | undetermined by optimization bounds |
 | phi80_m25 - phi80_m35 (chargers, same booking share) | paired (identical scenarios) | 273.3 | [-511.9, 666.4] | 0.30 [-0.55, 0.72] | [156.2, 394.1] | [-629.0, 787.1] | undetermined by optimization bounds |
+| phi80_m45 - phi80_m35 (chargers, same booking share) | paired (identical scenarios) | 181.9 | [-603.3, 622.2] | 0.20 [-0.65, 0.67] | [92.8, 277.2] | [-692.4, 717.4] | undetermined by optimization bounds |
 
 RN = risk-neutral criterion; RA = plan's own risk-adjusted criterion. Metrics are those of the best risk-neutral recourse found per scenario. 'limited' = share of recourse solves stopped by the time limit (their values enter only through the [LB, UB] bounds). The gap-widened interval is a heuristic, not a rigorous 95% interval.

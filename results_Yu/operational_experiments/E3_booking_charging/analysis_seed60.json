@@ -894,6 +894,53 @@
    },
    "phi": 0.8,
    "m": 35
+  },
+  {
+   "name": "phi80_m45",
+   "folder": "E3_booking_charging/eval/seed60_screen100_phi80_m45",
+   "label": "phi80_m45",
+   "scenarios": 100,
+   "fingerprint": "4183534ba0b124526f4b7fb7c63633c0669398a2a3c2248fa6a96c26305652fc",
+   "rn": [
+    92571.89921798612,
+    93012.14661263696
+   ],
+   "ra": [
+    92085.42357002532,
+    92584.70871666806
+   ],
+   "ra_setting": {
+    "alpha": 0.9,
+    "theta": 22.0
+   },
+   "base_ref_lb": 92085.42357002532,
+   "time_limited_share": 0.9625,
+   "training": {
+    "lb": 92271.12768099291,
+    "ub": 95864.10215756466,
+    "rel_gap": 0.038939314679166656,
+    "status": "valid"
+   },
+   "metrics": {
+    "E_x0": 33.0,
+    "E_planned_departures": 491.0000000000001,
+    "E_reserved_charger_periods": 651.0,
+    "E_departures": 511.79999999999995,
+    "E_added": 34.8500000000185,
+    "E_cancelled": 14.050000000018686,
+    "E_emergency_charger_periods": 26.0199999999998,
+    "booked_service_rate": 0.99989375,
+    "ondemand_service_rate": 0.9912803922559428,
+    "expected_unserved_booked": 0.1699999999999992,
+    "expected_unserved_ondemand": 3.4500000000136977,
+    "cvar_0.9": 24.000000000178918,
+    "expected_net_profit": 92571.89921798612,
+    "E_arrivals": 594.3299999999999,
+    "E_booked_requests": 1600.0,
+    "E_ondemand_requests": 395.66
+   },
+   "phi": 0.8,
+   "m": 45
   }
  ],
  "comparisons": [
@@ -1418,6 +1465,44 @@
    "booked_rate_diff_boot": [
     9.374999999999453e-05,
     0.0002437499999999388
+   ]
+  },
+  {
+   "comparison": "phi80_m45 - phi80_m35 (chargers, same booking share)",
+   "A": "phi80_m45",
+   "B": "phi80_m35",
+   "rn_interval": [
+    -603.2892918800208,
+    622.1539813294221
+   ],
+   "rn_lb_point": 181.90658667858224,
+   "pct_of_B_lb": 0.19688992443640574,
+   "pct_interval": [
+    -0.6529812100835566,
+    0.6733997520837524
+   ],
+   "sign": "undetermined by optimization bounds",
+   "coupling": "paired (identical scenarios)",
+   "boot_ci": [
+    92.77631969400464,
+    277.1530109680534
+   ],
+   "combined": [
+    -692.4195588645983,
+    717.4004056188933
+   ],
+   "cvar_diff": -2.6999999998208004,
+   "cvar_diff_boot": [
+    -4.699999999999729,
+    -0.29999999999972926
+   ],
+   "ondemand_rate_diff_boot": [
+    0.00010199554787676272,
+    0.002542693696911267
+   ],
+   "booked_rate_diff_boot": [
+    7.49999999998853e-05,
+    0.00027499999999977336
    ]
   }
  ],
